@@ -1,0 +1,2350 @@
+.bureaudevisfencoordonneesemail__racine {
+  position:relative;
+  width:1440px;
+  min-height:1264px;
+  display:flex;
+  flex-direction:column;
+  background:#1c1220;
+}
+
+.bureaudevisfencoordonneesemail__entete-table-1 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:103px;
+}
+
+.bureaudevisfencoordonneesemail__lien-1 {
+  position:absolute;
+  left:48px;
+  top:36px;
+  width:101px;
+  height:32px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__icone-aira-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:30px;
+  height:30px;
+  overflow:hidden;
+}
+
+.bureaudevisfencoordonneesemail__group-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+}
+
+.bureaudevisfencoordonneesemail__vector-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__group-2 {
+  position:absolute;
+  left:6.03px;
+  top:6.19px;
+  width:17.95px;
+  height:17.61px;
+}
+
+.bureaudevisfencoordonneesemail__vector-2 {
+  position:absolute;
+  left:7.75px;
+  top:6.19px;
+  width:15px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__vector-3 {
+  position:absolute;
+  left:14.14px;
+  top:7.92px;
+  width:2px;
+  height:3px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__vector-4 {
+  position:absolute;
+  left:11.38px;
+  top:10.17px;
+  width:8px;
+  height:8px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__vector-5 {
+  position:absolute;
+  left:14.05px;
+  top:12.84px;
+  width:2px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__vector-6 {
+  position:absolute;
+  left:8.1px;
+  top:8.96px;
+  width:7px;
+  height:12px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__vector-7 {
+  position:absolute;
+  left:14.14px;
+  top:17.24px;
+  width:2px;
+  height:5px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__vector-8 {
+  position:absolute;
+  left:15px;
+  top:13.79px;
+  width:7px;
+  height:7px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__vector-9 {
+  position:absolute;
+  left:6.03px;
+  top:22.08px;
+  width:18px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__aira-1 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__menu-1 {
+  position:absolute;
+  left:781px;
+  top:42px;
+  width:351px;
+  height:19px;
+}
+
+.bureaudevisfencoordonneesemail__offres-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:44px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__offres-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__travaux-1 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:54px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__travaux-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__a-propos-1 {
+  position:absolute;
+  left:169px;
+  top:0;
+  width:63px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__a-propos-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__mon-espace-1 {
+  position:absolute;
+  left:267px;
+  top:0;
+  width:84px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__mon-espace-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__lien-2 {
+  position:absolute;
+  left:1171px;
+  top:28px;
+  width:197px;
+  height:47px;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__demarrer-mon-projet-1 {
+  position:absolute;
+  left:24px;
+  top:14px;
+  width:149px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:19px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__section-1 {
+  position:absolute;
+  left:12px;
+  top:103px;
+  width:1416px;
+  height:129px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-1 {
+  position:absolute;
+  left:48px;
+  top:20px;
+  width:489px;
+  height:85px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:489px;
+  height:17px;
+}
+
+.bureaudevisfencoordonneesemail__un-site-ou-une-application-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:200px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#cfc8d6;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__un-site-ou-une-application-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__demande-de-devis-etape-2-sur-1 {
+  position:absolute;
+  left:223px;
+  top:0;
+  width:248px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__composez-votre-site-1 {
+  position:absolute;
+  left:0;
+  top:31px;
+  width:489px;
+  font-family:var(--font-serif);
+  font-size:48px;
+  font-weight:400;
+  line-height:54px;
+  letter-spacing:-1px;
+  color:#ffffff;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__voici-notre-proposition-ajus-1 {
+  position:absolute;
+  left:1055px;
+  top:34px;
+  width:313px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:400;
+  line-height:30px;
+  color:#cfc8d6;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__section-2 {
+  position:absolute;
+  left:0;
+  top:232px;
+  width:1440px;
+  height:863px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-3 {
+  position:absolute;
+  left:20px;
+  top:0;
+  width:1400px;
+  height:763px;
+  overflow:hidden;
+  background:radial-gradient(ellipse 63% 50% at 17% 46%, #ffffff 0%, #f7f7fa 50%, #e7e6ee 100%);
+  border-radius:28px;
+  box-shadow:0 0 0 14px rgb(44 34 49 / 1), inset 0 0 120px 0 rgb(255 255 255 / 0.18), 0 33px 120px -24px rgb(0 0 0 / 0.141);
+}
+
+.bureaudevisfencoordonneesemail__grille-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:763px;
+}
+
+.bureaudevisfencoordonneesemail__v-1 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-2 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-3 {
+  position:absolute;
+  left:120px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-4 {
+  position:absolute;
+  left:160px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-5 {
+  position:absolute;
+  left:200px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-6 {
+  position:absolute;
+  left:240px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-7 {
+  position:absolute;
+  left:280px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-8 {
+  position:absolute;
+  left:320px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-9 {
+  position:absolute;
+  left:360px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-10 {
+  position:absolute;
+  left:400px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-11 {
+  position:absolute;
+  left:440px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-12 {
+  position:absolute;
+  left:480px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-13 {
+  position:absolute;
+  left:520px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-14 {
+  position:absolute;
+  left:560px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-15 {
+  position:absolute;
+  left:600px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-16 {
+  position:absolute;
+  left:640px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-17 {
+  position:absolute;
+  left:680px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-18 {
+  position:absolute;
+  left:720px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-19 {
+  position:absolute;
+  left:760px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-20 {
+  position:absolute;
+  left:800px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-21 {
+  position:absolute;
+  left:840px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-22 {
+  position:absolute;
+  left:880px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-23 {
+  position:absolute;
+  left:920px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-24 {
+  position:absolute;
+  left:960px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-25 {
+  position:absolute;
+  left:1000px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-26 {
+  position:absolute;
+  left:1040px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-27 {
+  position:absolute;
+  left:1080px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-28 {
+  position:absolute;
+  left:1120px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-29 {
+  position:absolute;
+  left:1160px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-30 {
+  position:absolute;
+  left:1200px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-31 {
+  position:absolute;
+  left:1240px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-32 {
+  position:absolute;
+  left:1280px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-33 {
+  position:absolute;
+  left:1320px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__v-34 {
+  position:absolute;
+  left:1360px;
+  top:0;
+  width:1px;
+  height:763px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-1 {
+  position:absolute;
+  left:0;
+  top:40px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-2 {
+  position:absolute;
+  left:0;
+  top:80px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-3 {
+  position:absolute;
+  left:0;
+  top:120px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-4 {
+  position:absolute;
+  left:0;
+  top:160px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-5 {
+  position:absolute;
+  left:0;
+  top:200px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-6 {
+  position:absolute;
+  left:0;
+  top:240px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-7 {
+  position:absolute;
+  left:0;
+  top:280px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-8 {
+  position:absolute;
+  left:0;
+  top:320px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-9 {
+  position:absolute;
+  left:0;
+  top:360px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-10 {
+  position:absolute;
+  left:0;
+  top:400px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-11 {
+  position:absolute;
+  left:0;
+  top:440px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-12 {
+  position:absolute;
+  left:0;
+  top:480px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-13 {
+  position:absolute;
+  left:0;
+  top:520px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-14 {
+  position:absolute;
+  left:0;
+  top:560px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-15 {
+  position:absolute;
+  left:0;
+  top:600px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-16 {
+  position:absolute;
+  left:0;
+  top:640px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-17 {
+  position:absolute;
+  left:0;
+  top:680px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-18 {
+  position:absolute;
+  left:0;
+  top:720px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__h-19 {
+  position:absolute;
+  left:0;
+  top:760px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisfencoordonneesemail__bloc-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:763px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-5 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:763px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-6 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:763px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-7 {
+  position:absolute;
+  left:80px;
+  top:96px;
+  width:686px;
+  height:577px;
+}
+
+.bureaudevisfencoordonneesemail__feuille-1 {
+  position:absolute;
+  left:-4.98px;
+  top:6.06px;
+  width:686px;
+  height:577px;
+  background:#ffffff;
+  box-shadow:0 19px 60px -14px rgb(0 0 0 / 0.141);
+  transform:rotate(-1deg);
+}
+
+.bureaudevisfencoordonneesemail__bloc-8 {
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:654px;
+  height:545px;
+  box-shadow:inset 0 0 0 1px #1c1220;
+}
+
+.bureaudevisfencoordonneesemail__vos-pages-1 {
+  position:absolute;
+  left:53px;
+  top:49px;
+  width:99px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__bloc-9 {
+  position:absolute;
+  left:53px;
+  top:83px;
+  width:548px;
+  height:204px;
+}
+
+.bureaudevisfencoordonneesemail__carte-choix-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:171px;
+  height:91px;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px #1c1220;
+}
+
+.bureaudevisfencoordonneesemail__bloc-10 {
+  position:absolute;
+  left:21px;
+  top:19px;
+  width:129px;
+  height:24px;
+}
+
+.bureaudevisfencoordonneesemail__accueil-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:63px;
+  font-family:var(--font-sans);
+  font-size:18px;
+  font-weight:600;
+  line-height:22px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__x-1 {
+  position:absolute;
+  left:111px;
+  top:0;
+  width:17px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:700;
+  line-height:24px;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__50-000-fcfa-1 {
+  position:absolute;
+  left:21px;
+  top:51px;
+  width:81px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:0.3px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__anneau-1 {
+  position:absolute;
+  left:-6px;
+  top:-6px;
+  width:183px;
+  height:103px;
+  border-radius:18px;
+  box-shadow:inset 0 0 0 3px #d81e5b;
+}
+
+.bureaudevisfencoordonneesemail__carte-choix-2 {
+  position:absolute;
+  left:189px;
+  top:0;
+  width:171px;
+  height:91px;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px #1c1220;
+}
+
+.bureaudevisfencoordonneesemail__bloc-11 {
+  position:absolute;
+  left:21px;
+  top:19px;
+  width:129px;
+  height:24px;
+}
+
+.bureaudevisfencoordonneesemail__services-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:73px;
+  font-family:var(--font-sans);
+  font-size:18px;
+  font-weight:600;
+  line-height:22px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__x-2 {
+  position:absolute;
+  left:111px;
+  top:0;
+  width:17px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:700;
+  line-height:24px;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__50-000-fcfa-2 {
+  position:absolute;
+  left:21px;
+  top:51px;
+  width:81px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:0.3px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__anneau-2 {
+  position:absolute;
+  left:-6px;
+  top:-6px;
+  width:183px;
+  height:103px;
+  border-radius:18px;
+  box-shadow:inset 0 0 0 3px #d81e5b;
+}
+
+.bureaudevisfencoordonneesemail__carte-choix-3 {
+  position:absolute;
+  left:377px;
+  top:0;
+  width:171px;
+  height:91px;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px #1c1220;
+}
+
+.bureaudevisfencoordonneesemail__bloc-12 {
+  position:absolute;
+  left:21px;
+  top:19px;
+  width:129px;
+  height:24px;
+}
+
+.bureaudevisfencoordonneesemail__reservation-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:101px;
+  font-family:var(--font-sans);
+  font-size:18px;
+  font-weight:600;
+  line-height:22px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__x-3 {
+  position:absolute;
+  left:111px;
+  top:0;
+  width:17px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:700;
+  line-height:24px;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__90-000-fcfa-1 {
+  position:absolute;
+  left:21px;
+  top:51px;
+  width:81px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:0.3px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__anneau-3 {
+  position:absolute;
+  left:-6px;
+  top:-6px;
+  width:183px;
+  height:103px;
+  border-radius:18px;
+  box-shadow:inset 0 0 0 3px #d81e5b;
+}
+
+.bureaudevisfencoordonneesemail__carte-choix-4 {
+  position:absolute;
+  left:0;
+  top:109px;
+  width:171px;
+  height:95px;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px #b9b4c0;
+}
+
+.bureaudevisfencoordonneesemail__bloc-13 {
+  position:absolute;
+  left:21px;
+  top:19px;
+  width:129px;
+  height:28px;
+}
+
+.bureaudevisfencoordonneesemail__confirmation-1 {
+  position:absolute;
+  left:0;
+  top:3px;
+  width:113px;
+  font-family:var(--font-sans);
+  font-size:18px;
+  font-weight:600;
+  line-height:22px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__bloc-14 {
+  position:absolute;
+  left:113px;
+  top:0;
+  width:16px;
+  height:28px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__x-4 {
+  position:absolute;
+  left:116.7px;
+  top:4.1px;
+  width:9px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:28px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__25-000-fcfa-1 {
+  position:absolute;
+  left:21px;
+  top:55px;
+  width:80px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:0.3px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__carte-choix-5 {
+  position:absolute;
+  left:189px;
+  top:109px;
+  width:171px;
+  height:95px;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px #1c1220;
+}
+
+.bureaudevisfencoordonneesemail__bloc-15 {
+  position:absolute;
+  left:21px;
+  top:19px;
+  width:129px;
+  height:24px;
+}
+
+.bureaudevisfencoordonneesemail__contact-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:70px;
+  font-family:var(--font-sans);
+  font-size:18px;
+  font-weight:600;
+  line-height:22px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__x-5 {
+  position:absolute;
+  left:111px;
+  top:0;
+  width:17px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:700;
+  line-height:24px;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__25-000-fcfa-2 {
+  position:absolute;
+  left:21px;
+  top:51px;
+  width:80px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:0.3px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__anneau-4 {
+  position:absolute;
+  left:-6px;
+  top:-6px;
+  width:183px;
+  height:107px;
+  border-radius:18px;
+  box-shadow:inset 0 0 0 3px #d81e5b;
+}
+
+.bureaudevisfencoordonneesemail__carte-choix-6 {
+  position:absolute;
+  left:377px;
+  top:109px;
+  width:171px;
+  height:95px;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px #b9b4c0;
+}
+
+.bureaudevisfencoordonneesemail__bloc-16 {
+  position:absolute;
+  left:21px;
+  top:19px;
+  width:129px;
+  height:28px;
+}
+
+.bureaudevisfencoordonneesemail__a-propos-2 {
+  position:absolute;
+  left:0;
+  top:3px;
+  width:77px;
+  font-family:var(--font-sans);
+  font-size:18px;
+  font-weight:600;
+  line-height:22px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__bloc-17 {
+  position:absolute;
+  left:101px;
+  top:0;
+  width:28px;
+  height:28px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__x-6 {
+  position:absolute;
+  left:110.8px;
+  top:4.2px;
+  width:9px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:28px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__25-000-fcfa-3 {
+  position:absolute;
+  left:21px;
+  top:55px;
+  width:80px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:0.3px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__bloc-18 {
+  position:absolute;
+  left:53px;
+  top:313px;
+  width:548px;
+  height:20px;
+}
+
+.bureaudevisfencoordonneesemail__une-autre-page-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:126px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__une-autre-page-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__vous-ne-savez-pas-quoi-chois-1 {
+  position:absolute;
+  left:160px;
+  top:0;
+  width:237px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__vous-ne-savez-pas-quoi-chois-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__version-a-dessiner-1 {
+  position:absolute;
+  left:53px;
+  top:367px;
+  width:146px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:20px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__bloc-19 {
+  position:absolute;
+  left:53px;
+  top:399px;
+  width:548px;
+  height:50px;
+}
+
+.bureaudevisfencoordonneesemail__carte-choix-7 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:173px;
+  height:50px;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px #1c1220;
+}
+
+.bureaudevisfencoordonneesemail__anneau-5 {
+  position:absolute;
+  left:-6px;
+  top:-6px;
+  width:185px;
+  height:62px;
+  border-radius:18px;
+  box-shadow:inset 0 0 0 3px #d81e5b;
+}
+
+.bureaudevisfencoordonneesemail__mobile-1 {
+  position:absolute;
+  left:14px;
+  top:14px;
+  width:145px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:#1c1220;
+}
+
+.bureaudevisfencoordonneesemail__carte-choix-8 {
+  position:absolute;
+  left:187px;
+  top:0;
+  width:173px;
+  height:50px;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px #b9b4c0;
+}
+
+.bureaudevisfencoordonneesemail__ordinateur-1 {
+  position:absolute;
+  left:14px;
+  top:14px;
+  width:143px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:#1c1220;
+}
+
+.bureaudevisfencoordonneesemail__carte-choix-9 {
+  position:absolute;
+  left:375px;
+  top:0;
+  width:173px;
+  height:50px;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px #b9b4c0;
+}
+
+.bureaudevisfencoordonneesemail__les-deux-1 {
+  position:absolute;
+  left:14px;
+  top:14px;
+  width:143px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:#1c1220;
+}
+
+.bureaudevisfencoordonneesemail__bloc-20 {
+  position:absolute;
+  left:53px;
+  top:477px;
+  width:548px;
+  height:19px;
+}
+
+.bureaudevisfencoordonneesemail__options-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:57px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:19px;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__options-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__comment-le-prix-est-calcule-1 {
+  position:absolute;
+  left:91px;
+  top:0;
+  width:196px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:19px;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__comment-le-prix-est-calcule-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__ruban-1 {
+  position:absolute;
+  left:74.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureaudevisfencoordonneesemail__ruban-2 {
+  position:absolute;
+  left:516.62px;
+  top:-17.94px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(6deg);
+}
+
+.bureaudevisfencoordonneesemail__bloc-21 {
+  position:absolute;
+  left:830px;
+  top:96px;
+  width:490px;
+  height:458px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-22 {
+  position:absolute;
+  left:6.48px;
+  top:-6.74px;
+  width:490px;
+  height:458px;
+  transform:rotate(1.6deg);
+}
+
+.bureaudevisfencoordonneesemail__ticket-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:458px;
+}
+
+.bureaudevisfencoordonneesemail__corps-du-ticket-1 {
+  position:absolute;
+  left:-36.5px;
+  top:-18px;
+  width:563px;
+  height:532px;
+  flex-shrink:0;
+  display:block;
+  transform:rotate(-1.6deg);
+}
+
+.bureaudevisfencoordonneesemail__bloc-23 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:430px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-24 {
+  position:absolute;
+  left:30px;
+  top:32px;
+  width:430px;
+  height:74px;
+}
+
+.bureaudevisfencoordonneesemail__pointilles-1 {
+  position:absolute;
+  left:0;
+  top:67px;
+  width:430px;
+  height:13px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__aira-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  font-family:var(--font-serif);
+  font-size:26px;
+  font-weight:500;
+  line-height:35px;
+  letter-spacing:-0.5px;
+  text-align:center;
+  color:#1c1220;
+}
+
+.bureaudevisfencoordonneesemail__votre-devis-1 {
+  position:absolute;
+  left:0;
+  top:41px;
+  width:430px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-align:center;
+  text-transform:uppercase;
+  color:#6e6878;
+}
+
+.bureaudevisfencoordonneesemail__bloc-25 {
+  position:absolute;
+  left:30px;
+  top:106px;
+  width:430px;
+  height:316px;
+}
+
+.bureaudevisfencoordonneesemail__4-pages-version-mobile-1-sim-1 {
+  position:absolute;
+  left:0;
+  top:22px;
+  width:430px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:23.3px;
+  color:#6e6878;
+}
+
+.bureaudevisfencoordonneesemail__bloc-26 {
+  position:absolute;
+  left:0;
+  top:85px;
+  width:223px;
+  height:60px;
+}
+
+.bureaudevisfencoordonneesemail__215-000-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:169px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:46px;
+  font-weight:500;
+  line-height:60px;
+  text-transform:uppercase;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__fcfa-1 {
+  position:absolute;
+  left:169px;
+  top:28px;
+  width:47px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:18px;
+  font-weight:500;
+  line-height:23px;
+  letter-spacing:1.4px;
+  text-transform:uppercase;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__anneau-6 {
+  position:absolute;
+  left:-17.28px;
+  top:-5.53px;
+  width:255px;
+  height:78px;
+  transform:rotate(-2deg);
+}
+
+.bureaudevisfencoordonneesemail__cercle-1 {
+  position:absolute;
+  left:0;
+  top:-0.5px;
+  width:255px;
+  height:79px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__bloc-27 {
+  position:absolute;
+  left:0;
+  top:171px;
+  width:430px;
+  height:54px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__bouton-rose-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  height:54px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--marque-rose);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+}
+
+.bureaudevisfencoordonneesemail__bouton-1 {
+  width:276px;
+  max-width:100%;
+  flex-shrink:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:#ffffff;
+}
+
+.bureaudevisfencoordonneesemail__faire-verifier-par-un-design-1 {
+  position:absolute;
+  left:0;
+  top:241px;
+  width:430px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:20px;
+  text-align:center;
+  color:#d81e5b;
+}
+
+.bureaudevisfencoordonneesemail__faire-verifier-par-un-design-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__le-prix-devient-ferme-quand--1 {
+  position:absolute;
+  left:0;
+  top:277px;
+  width:430px;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:19.5px;
+  color:#6e6878;
+}
+
+.bureaudevisfencoordonneesemail__ruban-3 {
+  position:absolute;
+  left:196.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureaudevisfencoordonneesemail__bloc-28 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:763px;
+  background:rgb(28 18 32 / 0.62);
+  border-radius:28px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-29 {
+  position:absolute;
+  left:440px;
+  top:110px;
+  width:520px;
+  height:583px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-30 {
+  position:absolute;
+  left:4.11px;
+  top:-3.61px;
+  width:520px;
+  height:583px;
+  transform:rotate(0.8deg);
+}
+
+.bureaudevisfencoordonneesemail__ticket-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:520px;
+  height:583px;
+}
+
+.bureaudevisfencoordonneesemail__corps-du-ticket-2 {
+  position:absolute;
+  left:-34px;
+  top:-15px;
+  width:588px;
+  height:651px;
+  flex-shrink:0;
+  display:block;
+  transform:rotate(-0.8deg);
+}
+
+.bureaudevisfencoordonneesemail__bloc-31 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:520px;
+  height:555px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-32 {
+  position:absolute;
+  left:30px;
+  top:32px;
+  width:460px;
+  height:74px;
+}
+
+.bureaudevisfencoordonneesemail__pointilles-2 {
+  position:absolute;
+  left:0;
+  top:69.5px;
+  width:460px;
+  height:8px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__aira-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:460px;
+  font-family:var(--font-serif);
+  font-size:26px;
+  font-weight:500;
+  line-height:35px;
+  letter-spacing:-0.5px;
+  text-align:center;
+  color:#1c1220;
+}
+
+.bureaudevisfencoordonneesemail__vos-coordonnees-1 {
+  position:absolute;
+  left:0;
+  top:41px;
+  width:460px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-align:center;
+  text-transform:uppercase;
+  color:#6e6878;
+}
+
+.bureaudevisfencoordonneesemail__bloc-33 {
+  position:absolute;
+  left:30px;
+  top:106px;
+  width:460px;
+  height:441px;
+}
+
+.bureaudevisfencoordonneesemail__vos-coordonnees-2 {
+  position:absolute;
+  left:0;
+  top:22px;
+  width:274px;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:34.6px;
+  letter-spacing:-0.6px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__prenom-1 {
+  position:absolute;
+  left:0;
+  top:71px;
+  width:61px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__champ-1 {
+  position:absolute;
+  left:0;
+  top:99px;
+  width:460px;
+  height:50px;
+  background:#ffffff;
+  border-radius:10px;
+  box-shadow:inset 0 0 0 1px #1c1220;
+}
+
+.bureaudevisfencoordonneesemail__awa-1 {
+  position:absolute;
+  left:16px;
+  top:14px;
+  width:32px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:20px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__awa-1 {
+  background:transparent;
+  border:0;
+  outline:0;
+  padding:0;
+  margin:0;
+  resize:none;
+  color:#1c1220;
+  box-sizing:border-box;
+  width:32px;
+  
+}
+.bureaudevisfencoordonneesemail__awa-1::placeholder {
+  color:#1c1220;
+  opacity:1;
+}
+
+.bureaudevisfencoordonneesemail__repondez-moi-par-1 {
+  position:absolute;
+  left:0;
+  top:167px;
+  width:140px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__bloc-34 {
+  position:absolute;
+  left:0;
+  top:195px;
+  width:460px;
+  height:47px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__carte-choix-10 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:224px;
+  height:47px;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px #b9b4c0;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__whatsapp-1 {
+  position:absolute;
+  left:16.2px;
+  top:13.2px;
+  width:77px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:19px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__carte-choix-11 {
+  position:absolute;
+  left:236px;
+  top:0;
+  width:224px;
+  height:47px;
+  background:#ffffff;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px #1c1220;
+}
+
+.bureaudevisfencoordonneesemail__x-7 {
+  position:absolute;
+  left:194px;
+  top:14px;
+  width:13px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:19px;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__anneau-7 {
+  position:absolute;
+  left:-6px;
+  top:-6px;
+  width:236px;
+  height:59px;
+  border-radius:18px;
+  box-shadow:inset 0 0 0 3px #d81e5b;
+}
+
+.bureaudevisfencoordonneesemail__e-mail-1 {
+  position:absolute;
+  left:16.2px;
+  top:13.2px;
+  width:46px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:18px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__adresse-e-mail-1 {
+  position:absolute;
+  left:0;
+  top:260px;
+  width:114px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__champ-2 {
+  position:absolute;
+  left:0;
+  top:288px;
+  width:460px;
+  height:50px;
+  background:#ffffff;
+  border-radius:10px;
+  box-shadow:inset 0 0 0 1px #1c1220;
+}
+
+.bureaudevisfencoordonneesemail__awa-agence-sn-1 {
+  position:absolute;
+  left:16px;
+  top:14px;
+  width:117px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:20px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__awa-agence-sn-1 {
+  background:transparent;
+  border:0;
+  outline:0;
+  padding:0;
+  margin:0;
+  resize:none;
+  color:#1c1220;
+  box-sizing:border-box;
+  width:117px;
+  
+}
+.bureaudevisfencoordonneesemail__awa-agence-sn-1::placeholder {
+  color:#1c1220;
+  opacity:1;
+}
+
+.bureaudevisfencoordonneesemail__vos-coordonnees-servent-a-ga-1 {
+  position:absolute;
+  left:0;
+  top:352px;
+  width:460px;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:19.5px;
+  text-align:center;
+  color:#6e6878;
+}
+
+.bureaudevisfencoordonneesemail__bloc-35 {
+  position:absolute;
+  left:0;
+  top:387px;
+  width:460px;
+  height:54px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__bouton-rose-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:460px;
+  height:54px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--marque-rose);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+}
+
+.bureaudevisfencoordonneesemail__bouton-2 {
+  width:276px;
+  max-width:100%;
+  flex-shrink:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:#ffffff;
+}
+
+.bureaudevisfencoordonneesemail__ruban-4 {
+  position:absolute;
+  left:211.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureaudevisfencoordonneesemail__pied-de-page-1 {
+  position:absolute;
+  left:0;
+  top:1095px;
+  width:1440px;
+  height:169px;
+}
+
+.bureaudevisfencoordonneesemail__bloc-36 {
+  position:absolute;
+  left:0;
+  top:-12px;
+  overflow:hidden;
+  width:1440px;
+  height:24px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__bloc-37 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:169px;
+}
+
+.bureaudevisfencoordonneesemail__pied-fin-1 {
+  position:absolute;
+  left:48px;
+  top:40px;
+  width:1320px;
+  height:85px;
+}
+
+.bureaudevisfencoordonneesemail__filet-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1320px;
+  height:1px;
+  background:#3a2f40;
+}
+
+.bureaudevisfencoordonneesemail__bloc-38 {
+  position:absolute;
+  left:0;
+  top:29px;
+  width:151px;
+  height:56px;
+}
+
+.bureaudevisfencoordonneesemail__aira-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__design-ui-et-ux-a-dakar-1 {
+  position:absolute;
+  left:0;
+  top:38px;
+  width:151px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#bdb6c4;
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__menu-2 {
+  position:absolute;
+  left:1115px;
+  top:67px;
+  width:205px;
+  height:18px;
+}
+
+.bureaudevisfencoordonneesemail__offres-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:41px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__offres-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__travaux-2 {
+  position:absolute;
+  left:69px;
+  top:0;
+  width:50px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__travaux-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisfencoordonneesemail__a-propos-3 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:59px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisfencoordonneesemail__a-propos-3 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}

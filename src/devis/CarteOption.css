@@ -1,0 +1,164 @@
+.carteoption__carte-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:16px;
+  align-items:flex-start;
+  background:var(--neutres-surface);
+  border-radius:20px;
+  box-shadow:inset 0 0 0 1px var(--mobile-v2-gris-bordure);
+}
+
+.carteoption__rangee-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:row;
+  gap:12px;
+  align-items:center;
+}
+
+.carteoption__bloc-1 {
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  align-items:flex-start;
+}
+
+.carteoption__option-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+}
+
+.carteoption__prix-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+}
+
+.carteoption__interrupteur-1 {
+  width:52px;
+  max-width:100%;
+  height:32px;
+  flex-shrink:0;
+  display:flex;
+  flex-direction:row;
+  padding:4px;
+  justify-content:flex-end;
+  align-items:center;
+  background:var(--marque-rose);
+  border-radius:999px;
+}
+
+.carteoption__pastille-1 {
+  width:24px;
+  max-width:100%;
+  height:24px;
+  flex-shrink:0;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  background:var(--neutres-surface);
+  border-radius:999px;
+}
+
+.carteoption__note-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.carteoption__carte-2 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:16px;
+  align-items:flex-start;
+  background:var(--neutres-surface);
+  border-radius:20px;
+  box-shadow:inset 0 0 0 1px var(--mobile-v2-gris-bordure);
+}
+
+.carteoption__rangee-2 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:row;
+  gap:12px;
+  align-items:center;
+}
+
+.carteoption__bloc-2 {
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  align-items:flex-start;
+}
+
+.carteoption__option-2 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+}
+
+.carteoption__prix-2 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+}
+
+.carteoption__interrupteur-2 {
+  width:52px;
+  max-width:100%;
+  height:32px;
+  flex-shrink:0;
+  display:flex;
+  flex-direction:row;
+  padding:4px;
+  align-items:center;
+  background:var(--mobile-v2-gris-bordure);
+  border-radius:999px;
+}
+
+.carteoption__pastille-2 {
+  width:24px;
+  max-width:100%;
+  height:24px;
+  flex-shrink:0;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  background:var(--neutres-surface);
+  border-radius:999px;
+}
+
+.carteoption__note-2 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-texte-secondaire);
+}

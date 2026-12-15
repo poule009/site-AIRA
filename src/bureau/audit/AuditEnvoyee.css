@@ -1,0 +1,1299 @@
+.bureauauditauditenvoyee__racine {
+  position:relative;
+  width:1440px;
+  min-height:1254px;
+  display:flex;
+  flex-direction:column;
+  background:var(--neutres-encre);
+}
+
+.bureauauditauditenvoyee__section-1 {
+  position:absolute;
+  left:12px;
+  top:103px;
+  width:1416px;
+  height:128px;
+}
+
+.bureauauditauditenvoyee__bloc-1 {
+  position:absolute;
+  left:48px;
+  top:20px;
+  width:438px;
+  height:85px;
+}
+
+.bureauauditauditenvoyee__merci-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:43px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__demande-envoyee-1 {
+  position:absolute;
+  left:0;
+  top:31px;
+  width:438px;
+  font-family:var(--font-serif);
+  font-size:48px;
+  font-weight:400;
+  line-height:54px;
+  letter-spacing:-1.9px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__votre-demande-est-bien-arriv-1 {
+  position:absolute;
+  left:1078px;
+  top:49px;
+  width:291px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:400;
+  line-height:30px;
+  color:#cfc8d6;
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__section-2 {
+  position:absolute;
+  left:0;
+  top:231px;
+  width:1440px;
+  height:854px;
+}
+
+.bureauauditauditenvoyee__bloc-2 {
+  position:absolute;
+  left:20px;
+  top:0;
+  width:1400px;
+  height:754px;
+  overflow:hidden;
+  background:radial-gradient(ellipse 63% 50% at 17% 46%, #ffffff 0%, #f7f7fa 50%, #e7e6ee 100%);
+  border-radius:28px;
+  box-shadow:0 0 0 14px rgb(44 34 49 / 1), inset 0 0 120px 0 rgb(255 255 255 / 0.18), 0 33px 120px -24px rgb(0 0 0 / 0.14);
+}
+
+.bureauauditauditenvoyee__grille-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:754px;
+}
+
+.bureauauditauditenvoyee__v-1 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-2 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-3 {
+  position:absolute;
+  left:120px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-4 {
+  position:absolute;
+  left:160px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-5 {
+  position:absolute;
+  left:200px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-6 {
+  position:absolute;
+  left:240px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-7 {
+  position:absolute;
+  left:280px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-8 {
+  position:absolute;
+  left:320px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-9 {
+  position:absolute;
+  left:360px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-10 {
+  position:absolute;
+  left:400px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-11 {
+  position:absolute;
+  left:440px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-12 {
+  position:absolute;
+  left:480px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-13 {
+  position:absolute;
+  left:520px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-14 {
+  position:absolute;
+  left:560px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-15 {
+  position:absolute;
+  left:600px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-16 {
+  position:absolute;
+  left:640px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-17 {
+  position:absolute;
+  left:680px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-18 {
+  position:absolute;
+  left:720px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-19 {
+  position:absolute;
+  left:760px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-20 {
+  position:absolute;
+  left:800px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-21 {
+  position:absolute;
+  left:840px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-22 {
+  position:absolute;
+  left:880px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-23 {
+  position:absolute;
+  left:920px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-24 {
+  position:absolute;
+  left:960px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-25 {
+  position:absolute;
+  left:1000px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-26 {
+  position:absolute;
+  left:1040px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-27 {
+  position:absolute;
+  left:1080px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-28 {
+  position:absolute;
+  left:1120px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-29 {
+  position:absolute;
+  left:1160px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-30 {
+  position:absolute;
+  left:1200px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-31 {
+  position:absolute;
+  left:1240px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-32 {
+  position:absolute;
+  left:1280px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-33 {
+  position:absolute;
+  left:1320px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__v-34 {
+  position:absolute;
+  left:1360px;
+  top:0;
+  width:1px;
+  height:754px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-1 {
+  position:absolute;
+  left:0;
+  top:40px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-2 {
+  position:absolute;
+  left:0;
+  top:80px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-3 {
+  position:absolute;
+  left:0;
+  top:120px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-4 {
+  position:absolute;
+  left:0;
+  top:160px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-5 {
+  position:absolute;
+  left:0;
+  top:200px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-6 {
+  position:absolute;
+  left:0;
+  top:240px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-7 {
+  position:absolute;
+  left:0;
+  top:280px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-8 {
+  position:absolute;
+  left:0;
+  top:320px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-9 {
+  position:absolute;
+  left:0;
+  top:360px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-10 {
+  position:absolute;
+  left:0;
+  top:400px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-11 {
+  position:absolute;
+  left:0;
+  top:440px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-12 {
+  position:absolute;
+  left:0;
+  top:480px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-13 {
+  position:absolute;
+  left:0;
+  top:520px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-14 {
+  position:absolute;
+  left:0;
+  top:560px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-15 {
+  position:absolute;
+  left:0;
+  top:600px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-16 {
+  position:absolute;
+  left:0;
+  top:640px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-17 {
+  position:absolute;
+  left:0;
+  top:680px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__h-18 {
+  position:absolute;
+  left:0;
+  top:720px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditenvoyee__bloc-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:754px;
+}
+
+.bureauauditauditenvoyee__bloc-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:754px;
+}
+
+.bureauauditauditenvoyee__bloc-5 {
+  position:absolute;
+  left:80px;
+  top:96px;
+  width:784px;
+  height:568px;
+}
+
+.bureauauditauditenvoyee__feuille-1 {
+  position:absolute;
+  left:-5.85px;
+  top:8.25px;
+  width:784px;
+  height:568px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+  transform:rotate(-1.2deg);
+}
+
+.bureauauditauditenvoyee__bloc-6 {
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:752px;
+  height:536px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditenvoyee__bloc-7 {
+  position:absolute;
+  left:61px;
+  top:123px;
+  width:517.65px;
+  height:360px;
+}
+
+.bureauauditauditenvoyee__bloc-8 {
+  position:absolute;
+  left:450.76px;
+  top:205.95px;
+  width:196px;
+  height:62px;
+}
+
+.bureauauditauditenvoyee__tampon-1 {
+  position:absolute;
+  left:-3.04px;
+  top:12.15px;
+  width:193.21px;
+  height:62px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  border-radius:8px;
+  box-shadow:inset 0 0 0 4px var(--marque-rose);
+  transform:rotate(-7deg);
+}
+
+.bureauauditauditenvoyee__tampon-2 {
+  font-family:'Chakra Petch', sans-serif;
+  font-size:26px;
+  font-weight:600;
+  line-height:34px;
+  letter-spacing:3.64px;
+  text-align:center;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__nous-confirmons-sous-24-h-ou-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:630px;
+  font-family:var(--font-serif);
+  font-size:40px;
+  font-weight:400;
+  line-height:46px;
+  letter-spacing:-0.8px;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditenvoyee__vous-n-avez-rien-a-payer-ava-1 {
+  position:absolute;
+  left:0;
+  top:248px;
+  width:395px;
+  font-family:var(--font-sans);
+  font-size:19px;
+  font-weight:400;
+  line-height:28.5px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__bloc-9 {
+  position:absolute;
+  left:0;
+  top:313px;
+  width:630px;
+  height:47px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditenvoyee__bouton-contour-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:194px;
+  height:47px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  border-radius:999px;
+  box-shadow:inset 0 0 0 1.5px var(--neutres-encre);
+  color:inherit;
+  text-decoration:none;
+}
+
+.bureauauditauditenvoyee__bouton-1 {
+  width:276px;
+  max-width:100%;
+  flex-shrink:0;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditenvoyee__ruban-1 {
+  position:absolute;
+  left:92.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditenvoyee__ruban-2 {
+  position:absolute;
+  left:596.62px;
+  top:-17.94px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(6deg);
+}
+
+.bureauauditauditenvoyee__bloc-10 {
+  position:absolute;
+  left:928px;
+  top:96px;
+  width:392px;
+  height:254px;
+}
+
+.bureauauditauditenvoyee__bloc-11 {
+  position:absolute;
+  left:3.62px;
+  top:-5.42px;
+  width:392px;
+  height:254px;
+  transform:rotate(1.6deg);
+}
+
+.bureauauditauditenvoyee__ticket-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:392px;
+  height:254px;
+}
+
+.bureauauditauditenvoyee__corps-du-ticket-1 {
+  position:absolute;
+  left:-27.5px;
+  top:-15.2px;
+  width:447px;
+  height:313px;
+  flex-shrink:0;
+  display:block;
+  transform:rotate(-1.6deg);
+}
+
+.bureauauditauditenvoyee__bloc-12 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:392px;
+  height:226px;
+}
+
+.bureauauditauditenvoyee__bloc-13 {
+  position:absolute;
+  left:30px;
+  top:32px;
+  width:332px;
+  height:74px;
+}
+
+.bureauauditauditenvoyee__pointilles-1 {
+  position:absolute;
+  left:0;
+  top:68px;
+  width:332px;
+  height:11px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditenvoyee__aira-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:332px;
+  font-family:var(--font-serif);
+  font-size:26px;
+  font-weight:500;
+  line-height:35px;
+  letter-spacing:-0.5px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditenvoyee__recu-1 {
+  position:absolute;
+  left:0;
+  top:41px;
+  width:332px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-align:center;
+  text-transform:uppercase;
+  color:#6e6878;
+}
+
+.bureauauditauditenvoyee__bloc-14 {
+  position:absolute;
+  left:30px;
+  top:106px;
+  width:332px;
+  height:112px;
+}
+
+.bureauauditauditenvoyee__simulation-reponse-d-aira-1 {
+  position:absolute;
+  left:0;
+  top:22px;
+  width:195px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__bloc-15 {
+  position:absolute;
+  left:0;
+  top:58px;
+  width:332px;
+  height:54px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditenvoyee__bouton-rose-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:332px;
+  height:54px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--marque-rose);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+}
+
+.bureauauditauditenvoyee__bouton-2 {
+  width:276px;
+  max-width:100%;
+  flex-shrink:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:var(--neutres-surface);
+}
+
+.bureauauditauditenvoyee__ruban-3 {
+  position:absolute;
+  left:147.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditenvoyee__pied-de-page-1 {
+  position:absolute;
+  left:0;
+  top:1085px;
+  width:1440px;
+  height:169px;
+}
+
+.bureauauditauditenvoyee__bloc-16 {
+  position:absolute;
+  left:0;
+  top:-12px;
+  overflow:hidden;
+  width:1440px;
+  height:24px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditenvoyee__bloc-17 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:169px;
+}
+
+.bureauauditauditenvoyee__pied-fin-1 {
+  position:absolute;
+  left:48px;
+  top:40px;
+  width:1320px;
+  height:85px;
+}
+
+.bureauauditauditenvoyee__filet-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1320px;
+  height:1px;
+  background:#3a2f40;
+}
+
+.bureauauditauditenvoyee__bloc-18 {
+  position:absolute;
+  left:0;
+  top:29px;
+  width:151px;
+  height:56px;
+}
+
+.bureauauditauditenvoyee__aira-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__design-ui-et-ux-a-dakar-1 {
+  position:absolute;
+  left:0;
+  top:38px;
+  width:151px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#bdb6c4;
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__menu-1 {
+  position:absolute;
+  left:1115px;
+  top:67px;
+  width:205px;
+  height:18px;
+}
+
+.bureauauditauditenvoyee__offres-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:41px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__offres-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditenvoyee__travaux-1 {
+  position:absolute;
+  left:69px;
+  top:0;
+  width:50px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__travaux-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditenvoyee__a-propos-1 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:59px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__a-propos-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditenvoyee__entete-table-1 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:103px;
+  background:var(--neutres-encre);
+}
+
+.bureauauditauditenvoyee__lien-1 {
+  position:absolute;
+  left:48px;
+  top:36px;
+  width:101px;
+  height:32px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditenvoyee__icone-aira-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:30px;
+  height:30px;
+  overflow:hidden;
+}
+
+.bureauauditauditenvoyee__group-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+}
+
+.bureauauditauditenvoyee__vector-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditenvoyee__group-2 {
+  position:absolute;
+  left:6.03px;
+  top:6.19px;
+  width:17.95px;
+  height:17.61px;
+}
+
+.bureauauditauditenvoyee__vector-2 {
+  position:absolute;
+  left:7.75px;
+  top:6.19px;
+  width:15px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditenvoyee__vector-3 {
+  position:absolute;
+  left:14.14px;
+  top:7.92px;
+  width:2px;
+  height:3px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditenvoyee__vector-4 {
+  position:absolute;
+  left:11.38px;
+  top:10.17px;
+  width:8px;
+  height:8px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditenvoyee__vector-5 {
+  position:absolute;
+  left:14.05px;
+  top:12.84px;
+  width:2px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditenvoyee__vector-6 {
+  position:absolute;
+  left:8.1px;
+  top:8.96px;
+  width:7px;
+  height:12px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditenvoyee__vector-7 {
+  position:absolute;
+  left:14.14px;
+  top:17.24px;
+  width:2px;
+  height:5px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditenvoyee__vector-8 {
+  position:absolute;
+  left:15px;
+  top:13.79px;
+  width:7px;
+  height:7px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditenvoyee__vector-9 {
+  position:absolute;
+  left:6.03px;
+  top:22.08px;
+  width:18px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditenvoyee__aira-3 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__menu-2 {
+  position:absolute;
+  left:781px;
+  top:42px;
+  width:351px;
+  height:19px;
+}
+
+.bureauauditauditenvoyee__offres-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:44px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__offres-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditenvoyee__travaux-2 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:54px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__travaux-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditenvoyee__a-propos-2 {
+  position:absolute;
+  left:169px;
+  top:0;
+  width:63px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__a-propos-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditenvoyee__mon-espace-1 {
+  position:absolute;
+  left:267px;
+  top:0;
+  width:84px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditenvoyee__mon-espace-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditenvoyee__lien-2 {
+  position:absolute;
+  left:1171px;
+  top:28px;
+  width:197px;
+  height:47px;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditenvoyee__demarrer-mon-projet-1 {
+  position:absolute;
+  left:24px;
+  top:14px;
+  width:149px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:19px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}

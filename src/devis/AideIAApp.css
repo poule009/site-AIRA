@@ -1,0 +1,205 @@
+.aideiaapp__racine {
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:stretch;
+  padding:0 0 0 0;
+  background:var(--neutres-surface);
+}
+
+.aideiaapp__barre-du-haut-1 {
+  align-self:stretch;
+  height:64px;
+}
+
+.aideiaapp__progression-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:0 24px 0 24px;
+  align-items:flex-start;
+}
+
+.aideiaapp__vague-1 {
+  overflow:hidden;
+  width:342px;
+  height:16px;
+  flex-shrink:0;
+  display:block;
+}
+
+.aideiaapp__etape-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.aideiaapp__contenu-1 {
+  align-self:stretch;
+  flex:1 1 0;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+  padding:24px 24px 34px 24px;
+  align-items:flex-start;
+}
+
+.aideiaapp__decrivez-votre-projet-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:40px;
+  color:var(--neutres-encre);
+}
+
+.aideiaapp__espace-1 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.aideiaapp__notre-ia-vous-proposera-une--1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.aideiaapp__espace-2 {
+  height:16px;
+  flex-shrink:0;
+}
+
+.aideiaapp__zone-de-texte-1 {
+  align-self:stretch;
+  height:248px;
+  display:flex;
+  flex-direction:column;
+  padding:16px;
+  align-items:flex-start;
+  border-radius:24px;
+  box-shadow:inset 0 0 0 1px var(--neutres-contour-champ);
+}
+
+.aideiaapp__que-doivent-pouvoir-faire-vo-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  color:var(--neutres-texte-secondaire);
+  background:transparent;
+  border:0;
+  outline:0;
+  padding:0;
+  resize:none;
+  color:var(--neutres-encre);
+  flex:1 1 auto;
+  min-height:142px;
+}
+
+.aideiaapp__que-doivent-pouvoir-faire-vo-1::placeholder {
+  color:var(--neutres-texte-secondaire);opacity:1;
+}
+
+.aideiaapp__espace-flexible-1 {
+  align-self:stretch;
+  flex:1 1 0;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.aideiaapp__ajouter-un-lien-1 {
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  gap:10px;
+  padding:0 20px 0 20px;
+  align-items:center;
+  background:var(--mobile-v2-gris-onglet);
+  border-radius:999px;
+}
+
+.aideiaapp__icone-1 {
+  overflow:hidden;
+  width:18px;
+  height:18px;
+  flex-shrink:0;
+  display:block;
+}
+
+.aideiaapp__ajouter-un-lien-2 {
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.aideiaapp__espace-flexible-2 {
+  align-self:stretch;
+  flex:1 1 0;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.aideiaapp__parler-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  align-items:center;
+}
+
+.aideiaapp__micro-1 {
+  width:80px;
+  max-width:100%;
+  height:80px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--neutres-encre);
+  border-radius:999px;
+}
+
+.aideiaapp__icone-2 {
+  overflow:hidden;
+  width:30px;
+  height:30px;
+  flex-shrink:0;
+  display:block;
+}
+
+.aideiaapp__parler-2 {
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.aideiaapp__espace-3 {
+  height:32px;
+  flex-shrink:0;
+}
+
+.aideiaapp__bouton-1 {
+  align-self:stretch;
+  height:56px;
+}

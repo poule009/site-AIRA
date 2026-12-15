@@ -1,0 +1,76 @@
+.detailfacultatif__det-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:center;
+}
+
+.detailfacultatif__titre-1 {
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  gap:10px;
+  align-items:center;
+}
+
+.detailfacultatif__ce-que-vous-recevez-1 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.detailfacultatif__x-1 {
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.detailfacultatif__contenu-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+  background:transparent;
+  border:0;
+  outline:0;
+  padding:0;
+  resize:none;
+  font:inherit;
+  color:var(--neutres-encre);
+  field-sizing:content;
+  min-height:96px;
+  box-sizing:border-box;
+  padding:14px 16px;
+  text-align:left;
+  border-radius:14px;
+  background:var(--neutres-surface);
+  box-shadow:inset 0 0 0 1px #b9b4c0;
+}
+
+.detailfacultatif__contenu-1:focus {
+  box-shadow:inset 0 0 0 2px var(--neutres-encre);
+}
+
+.detailfacultatif__contenu-1::placeholder {
+  color:var(--neutres-texte-secondaire);opacity:1;
+}
+
+.detailfacultatif__det-2 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:center;
+}

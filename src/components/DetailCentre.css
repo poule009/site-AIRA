@@ -1,0 +1,44 @@
+.detailcentre__etat-ouvert-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:center;
+}
+
+.detailcentre__titre-1 {
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  gap:10px;
+  align-items:center;
+}
+
+.detailcentre__ce-que-vous-recevez-1 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.detailcentre__x-1 {
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.detailcentre__contenu-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}

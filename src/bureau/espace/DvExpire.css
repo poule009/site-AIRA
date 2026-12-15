@@ -1,0 +1,330 @@
+.bureauespdvexpire__racine {
+  position:relative;
+  width:1440px;
+  min-height:900px;
+  display:flex;
+  flex-direction:column;
+  background:#ffffff;
+}
+
+.bureauespdvexpire__icone-aira-1 {
+  position:absolute;
+  left:48px;
+  top:36.5px;
+  width:30px;
+  height:30px;
+  overflow:hidden;
+}
+
+.bureauespdvexpire__group-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+}
+
+.bureauespdvexpire__vector-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauespdvexpire__group-2 {
+  position:absolute;
+  left:6.03px;
+  top:6.19px;
+  width:17.95px;
+  height:17.61px;
+}
+
+.bureauespdvexpire__vector-2 {
+  position:absolute;
+  left:7.75px;
+  top:6.19px;
+  width:15px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauespdvexpire__vector-3 {
+  position:absolute;
+  left:14.14px;
+  top:7.92px;
+  width:2px;
+  height:3px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauespdvexpire__vector-4 {
+  position:absolute;
+  left:11.38px;
+  top:10.17px;
+  width:8px;
+  height:8px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauespdvexpire__vector-5 {
+  position:absolute;
+  left:14.05px;
+  top:12.84px;
+  width:2px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauespdvexpire__vector-6 {
+  position:absolute;
+  left:8.1px;
+  top:8.96px;
+  width:7px;
+  height:12px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauespdvexpire__vector-7 {
+  position:absolute;
+  left:14.14px;
+  top:17.24px;
+  width:2px;
+  height:5px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauespdvexpire__vector-8 {
+  position:absolute;
+  left:15px;
+  top:13.79px;
+  width:7px;
+  height:7px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauespdvexpire__vector-9 {
+  position:absolute;
+  left:6.03px;
+  top:22.08px;
+  width:18px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauespdvexpire__aira-1 {
+  position:absolute;
+  left:88px;
+  top:35.5px;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.48px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureauespdvexpire__offres-1 {
+  position:absolute;
+  left:803.2px;
+  top:42px;
+  width:44px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:18px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureauespdvexpire__travaux-1 {
+  position:absolute;
+  left:882.7px;
+  top:42px;
+  width:54px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:18px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureauespdvexpire__a-propos-1 {
+  position:absolute;
+  left:972.3px;
+  top:42px;
+  width:63px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:18px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureauespdvexpire__mon-espace-1 {
+  position:absolute;
+  left:1070.6px;
+  top:42px;
+  width:85px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:18px;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureauespdvexpire__cadre-1 {
+  position:absolute;
+  left:1195.5px;
+  top:28px;
+  width:196.5px;
+  height:47px;
+  background:#1c1220;
+  border-radius:23.5px;
+}
+
+.bureauespdvexpire__demarrer-mon-projet-1 {
+  position:absolute;
+  left:24px;
+  top:14px;
+  width:149px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:18px;
+  color:#ffffff;
+  white-space:nowrap;
+}
+
+.bureauespdvexpire__section-1-1 {
+  position:absolute;
+  left:0;
+  top:103px;
+  width:1440px;
+  height:122px;
+}
+
+.bureauespdvexpire__devis-expire-1 {
+  position:absolute;
+  left:48px;
+  top:20px;
+  width:345px;
+  font-family:var(--font-serif);
+  font-size:56px;
+  font-weight:400;
+  line-height:62px;
+  letter-spacing:-2.4px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureauespdvexpire__trace-1 {
+  position:absolute;
+  left:46.5px;
+  top:86.5px;
+  width:291px;
+  height:13px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauespdvexpire__section-2-1 {
+  position:absolute;
+  left:0;
+  top:225px;
+  width:1440px;
+  height:396.83px;
+}
+
+.bureauespdvexpire__cadre-2 {
+  position:absolute;
+  left:128.64px;
+  top:0;
+  width:1182.72px;
+  height:348.83px;
+  background:#f2f2f7;
+  border-radius:35.2px;
+}
+
+.bureauespdvexpire__cadre-3 {
+  position:absolute;
+  left:28.16px;
+  top:28.16px;
+  width:1126.4px;
+  height:292.51px;
+  background:#ffffff;
+  border-radius:24.64px;
+  box-shadow:0 6px 24px -8px rgb(28 18 32 / 0.09);
+}
+
+.bureauespdvexpire__demandez-un-devis-a-jour-rie-1 {
+  position:absolute;
+  left:56.32px;
+  top:49.28px;
+  width:672.32px;
+  font-family:var(--font-sans);
+  font-size:24.64px;
+  font-weight:400;
+  line-height:34.5px;
+  color:#1c1220;
+}
+
+.bureauespdvexpire__cadre-4 {
+  position:absolute;
+  left:56.32px;
+  top:148.19px;
+  width:265.32px;
+  height:54.56px;
+  background:#d81e5b;
+  border-radius:27.28px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauespdvexpire__demander-un-devis-a-jour-1 {
+  position:absolute;
+  left:38.72px;
+  top:17.6px;
+  width:188px;
+  font-family:var(--font-sans);
+  font-size:15.84px;
+  font-weight:600;
+  line-height:19px;
+  color:#ffffff;
+  white-space:nowrap;
+}
+
+.bureauespdvexpire__besoin-d-aide-1 {
+  position:absolute;
+  left:56.32px;
+  top:225.63px;
+  width:109px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:20px;
+  color:#6b6272;
+  white-space:nowrap;
+}
+
+.bureauespdvexpire__besoin-d-aide-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}

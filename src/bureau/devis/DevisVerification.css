@@ -1,0 +1,1449 @@
+.bureaudevisdevisverification__racine {
+  position:relative;
+  width:1440px;
+  min-height:1127px;
+  display:flex;
+  flex-direction:column;
+  background:#1c1220;
+}
+
+.bureaudevisdevisverification__entete-table-1 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:103px;
+}
+
+.bureaudevisdevisverification__lien-1 {
+  position:absolute;
+  left:48px;
+  top:36px;
+  width:101px;
+  height:32px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureaudevisdevisverification__icone-aira-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:30px;
+  height:30px;
+  overflow:hidden;
+}
+
+.bureaudevisdevisverification__group-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+}
+
+.bureaudevisdevisverification__vector-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__group-2 {
+  position:absolute;
+  left:6.03px;
+  top:6.19px;
+  width:17.95px;
+  height:17.61px;
+}
+
+.bureaudevisdevisverification__vector-2 {
+  position:absolute;
+  left:7.75px;
+  top:6.19px;
+  width:15px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__vector-3 {
+  position:absolute;
+  left:14.14px;
+  top:7.92px;
+  width:2px;
+  height:3px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__vector-4 {
+  position:absolute;
+  left:11.38px;
+  top:10.17px;
+  width:8px;
+  height:8px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__vector-5 {
+  position:absolute;
+  left:14.05px;
+  top:12.84px;
+  width:2px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__vector-6 {
+  position:absolute;
+  left:8.1px;
+  top:8.96px;
+  width:7px;
+  height:12px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__vector-7 {
+  position:absolute;
+  left:14.14px;
+  top:17.24px;
+  width:2px;
+  height:5px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__vector-8 {
+  position:absolute;
+  left:15px;
+  top:13.79px;
+  width:7px;
+  height:7px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__vector-9 {
+  position:absolute;
+  left:6.03px;
+  top:22.08px;
+  width:18px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__aira-1 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__menu-1 {
+  position:absolute;
+  left:781px;
+  top:42px;
+  width:351px;
+  height:19px;
+}
+
+.bureaudevisdevisverification__offres-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:44px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__offres-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisdevisverification__travaux-1 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:54px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__travaux-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisdevisverification__a-propos-1 {
+  position:absolute;
+  left:169px;
+  top:0;
+  width:63px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__a-propos-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisdevisverification__mon-espace-1 {
+  position:absolute;
+  left:267px;
+  top:0;
+  width:84px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__mon-espace-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisdevisverification__lien-2 {
+  position:absolute;
+  left:1171px;
+  top:28px;
+  width:197px;
+  height:47px;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureaudevisdevisverification__demarrer-mon-projet-1 {
+  position:absolute;
+  left:24px;
+  top:14px;
+  width:149px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:19px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__section-1 {
+  position:absolute;
+  left:12px;
+  top:103px;
+  width:1416px;
+  height:129px;
+}
+
+.bureaudevisdevisverification__bloc-1 {
+  position:absolute;
+  left:48px;
+  top:20px;
+  width:451px;
+  height:85px;
+}
+
+.bureaudevisdevisverification__bloc-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:451px;
+  height:17px;
+}
+
+.bureaudevisdevisverification__votre-devis-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:93px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#cfc8d6;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__votre-devis-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisdevisverification__demande-de-devis-1 {
+  position:absolute;
+  left:117px;
+  top:0;
+  width:135px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__demande-envoyee-1 {
+  position:absolute;
+  left:0;
+  top:31px;
+  width:452px;
+  font-family:var(--font-serif);
+  font-size:48px;
+  font-weight:400;
+  line-height:54px;
+  letter-spacing:-1px;
+  color:#ffffff;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__la-reponse-arrivera-sur-what-1 {
+  position:absolute;
+  left:1053px;
+  top:34px;
+  width:316px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:400;
+  line-height:30px;
+  color:#cfc8d6;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__section-2 {
+  position:absolute;
+  left:0;
+  top:232px;
+  width:1440px;
+  height:726px;
+}
+
+.bureaudevisdevisverification__bloc-3 {
+  position:absolute;
+  left:20px;
+  top:0;
+  width:1400px;
+  height:626px;
+  overflow:hidden;
+  background:radial-gradient(ellipse 63% 50% at 17% 46%, #ffffff 0%, #f7f7fa 50%, #e7e6ee 100%);
+  border-radius:28px;
+  box-shadow:0 0 0 14px rgb(44 34 49 / 1), inset 0 0 120px 0 rgb(255 255 255 / 0.18), 0 33px 120px -24px rgb(0 0 0 / 0.141);
+}
+
+.bureaudevisdevisverification__grille-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:626px;
+}
+
+.bureaudevisdevisverification__v-1 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-2 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-3 {
+  position:absolute;
+  left:120px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-4 {
+  position:absolute;
+  left:160px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-5 {
+  position:absolute;
+  left:200px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-6 {
+  position:absolute;
+  left:240px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-7 {
+  position:absolute;
+  left:280px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-8 {
+  position:absolute;
+  left:320px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-9 {
+  position:absolute;
+  left:360px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-10 {
+  position:absolute;
+  left:400px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-11 {
+  position:absolute;
+  left:440px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-12 {
+  position:absolute;
+  left:480px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-13 {
+  position:absolute;
+  left:520px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-14 {
+  position:absolute;
+  left:560px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-15 {
+  position:absolute;
+  left:600px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-16 {
+  position:absolute;
+  left:640px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-17 {
+  position:absolute;
+  left:680px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-18 {
+  position:absolute;
+  left:720px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-19 {
+  position:absolute;
+  left:760px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-20 {
+  position:absolute;
+  left:800px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-21 {
+  position:absolute;
+  left:840px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-22 {
+  position:absolute;
+  left:880px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-23 {
+  position:absolute;
+  left:920px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-24 {
+  position:absolute;
+  left:960px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-25 {
+  position:absolute;
+  left:1000px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-26 {
+  position:absolute;
+  left:1040px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-27 {
+  position:absolute;
+  left:1080px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-28 {
+  position:absolute;
+  left:1120px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-29 {
+  position:absolute;
+  left:1160px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-30 {
+  position:absolute;
+  left:1200px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-31 {
+  position:absolute;
+  left:1240px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-32 {
+  position:absolute;
+  left:1280px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-33 {
+  position:absolute;
+  left:1320px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__v-34 {
+  position:absolute;
+  left:1360px;
+  top:0;
+  width:1px;
+  height:626px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-1 {
+  position:absolute;
+  left:0;
+  top:40px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-2 {
+  position:absolute;
+  left:0;
+  top:80px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-3 {
+  position:absolute;
+  left:0;
+  top:120px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-4 {
+  position:absolute;
+  left:0;
+  top:160px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-5 {
+  position:absolute;
+  left:0;
+  top:200px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-6 {
+  position:absolute;
+  left:0;
+  top:240px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-7 {
+  position:absolute;
+  left:0;
+  top:280px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-8 {
+  position:absolute;
+  left:0;
+  top:320px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-9 {
+  position:absolute;
+  left:0;
+  top:360px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-10 {
+  position:absolute;
+  left:0;
+  top:400px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-11 {
+  position:absolute;
+  left:0;
+  top:440px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-12 {
+  position:absolute;
+  left:0;
+  top:480px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-13 {
+  position:absolute;
+  left:0;
+  top:520px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-14 {
+  position:absolute;
+  left:0;
+  top:560px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__h-15 {
+  position:absolute;
+  left:0;
+  top:600px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureaudevisdevisverification__bloc-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:626px;
+}
+
+.bureaudevisdevisverification__bloc-5 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:626px;
+}
+
+.bureaudevisdevisverification__bloc-6 {
+  position:absolute;
+  left:80px;
+  top:96px;
+  width:686px;
+  height:440px;
+}
+
+.bureaudevisdevisverification__feuille-1 {
+  position:absolute;
+  left:-3.78px;
+  top:6.05px;
+  width:686px;
+  height:440px;
+  background:#ffffff;
+  box-shadow:0 19px 60px -14px rgb(0 0 0 / 0.141);
+  transform:rotate(-1deg);
+}
+
+.bureaudevisdevisverification__bloc-7 {
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:654px;
+  height:408px;
+  box-shadow:inset 0 0 0 1px #1c1220;
+}
+
+.bureaudevisdevisverification__et-maintenant-1 {
+  position:absolute;
+  left:57px;
+  top:49px;
+  width:141px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__bloc-8 {
+  position:absolute;
+  left:57px;
+  top:71px;
+  width:540px;
+  height:96px;
+}
+
+.bureaudevisdevisverification__filet-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:540px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureaudevisdevisverification__bloc-9 {
+  position:absolute;
+  left:0;
+  top:23px;
+  width:36px;
+  height:36px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__x-1 {
+  position:absolute;
+  left:11.1px;
+  top:31.2px;
+  width:14px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:700;
+  line-height:18px;
+  color:#ffffff;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__bloc-10 {
+  position:absolute;
+  left:58px;
+  top:23px;
+  width:224px;
+  height:51px;
+}
+
+.bureaudevisdevisverification__demande-envoyee-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:193px;
+  font-family:var(--font-sans);
+  font-size:22px;
+  font-weight:600;
+  line-height:27px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__un-designer-verifie-votre-de-1 {
+  position:absolute;
+  left:0;
+  top:31px;
+  width:224px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:20px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__bloc-11 {
+  position:absolute;
+  left:57px;
+  top:167px;
+  width:540px;
+  height:96px;
+}
+
+.bureaudevisdevisverification__filet-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:540px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureaudevisdevisverification__bloc-12 {
+  position:absolute;
+  left:0;
+  top:23px;
+  width:36px;
+  height:36px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__2-1 {
+  position:absolute;
+  left:10.7px;
+  top:28.2px;
+  width:10px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:700;
+  line-height:15px;
+  color:#d81e5b;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__bloc-13 {
+  position:absolute;
+  left:58px;
+  top:23px;
+  width:244px;
+  height:51px;
+}
+
+.bureaudevisdevisverification__reponse-sur-whatsapp-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:244px;
+  font-family:var(--font-sans);
+  font-size:22px;
+  font-weight:600;
+  line-height:27px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__nous-vous-repondons-1 {
+  position:absolute;
+  left:0;
+  top:31px;
+  width:163px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:20px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__bloc-14 {
+  position:absolute;
+  left:57px;
+  top:263px;
+  width:540px;
+  height:96px;
+}
+
+.bureaudevisdevisverification__filet-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:540px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureaudevisdevisverification__bloc-15 {
+  position:absolute;
+  left:0;
+  top:23px;
+  width:36px;
+  height:36px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__3-1 {
+  position:absolute;
+  left:11.5px;
+  top:29.2px;
+  width:10px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:700;
+  line-height:16px;
+  color:#8f8698;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__bloc-16 {
+  position:absolute;
+  left:58px;
+  top:23px;
+  width:361px;
+  height:51px;
+}
+
+.bureaudevisdevisverification__votre-accord-avant-tout-dema-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:361px;
+  font-family:var(--font-sans);
+  font-size:22px;
+  font-weight:600;
+  line-height:27px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__rien-ne-commence-sans-votre--1 {
+  position:absolute;
+  left:0;
+  top:31px;
+  width:278px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:20px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__ruban-1 {
+  position:absolute;
+  left:74.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureaudevisdevisverification__ruban-2 {
+  position:absolute;
+  left:516.62px;
+  top:-17.94px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(6deg);
+}
+
+.bureaudevisdevisverification__bloc-17 {
+  position:absolute;
+  left:830px;
+  top:96px;
+  width:490px;
+  height:288px;
+}
+
+.bureaudevisdevisverification__bloc-18 {
+  position:absolute;
+  left:4.12px;
+  top:-6.78px;
+  width:490px;
+  height:288px;
+  transform:rotate(1.6deg);
+}
+
+.bureaudevisdevisverification__ticket-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:288px;
+}
+
+.bureaudevisdevisverification__corps-du-ticket-1 {
+  position:absolute;
+  left:-34px;
+  top:-18px;
+  width:558px;
+  height:362px;
+  flex-shrink:0;
+  display:block;
+  transform:rotate(-1.6deg);
+}
+
+.bureaudevisdevisverification__bloc-19 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:260px;
+}
+
+.bureaudevisdevisverification__bloc-20 {
+  position:absolute;
+  left:30px;
+  top:32px;
+  width:430px;
+  height:74px;
+}
+
+.bureaudevisdevisverification__pointilles-1 {
+  position:absolute;
+  left:0;
+  top:67px;
+  width:430px;
+  height:13px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__aira-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  font-family:var(--font-serif);
+  font-size:26px;
+  font-weight:500;
+  line-height:35px;
+  letter-spacing:-0.5px;
+  text-align:center;
+  color:#1c1220;
+}
+
+.bureaudevisdevisverification__mon-projet-1 {
+  position:absolute;
+  left:0;
+  top:41px;
+  width:430px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-align:center;
+  text-transform:uppercase;
+  color:#6e6878;
+}
+
+.bureaudevisdevisverification__bloc-21 {
+  position:absolute;
+  left:30px;
+  top:106px;
+  width:430px;
+  height:146px;
+}
+
+.bureaudevisdevisverification__votre-devis-2 {
+  position:absolute;
+  left:0;
+  top:22px;
+  width:84px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__bloc-22 {
+  position:absolute;
+  left:0;
+  top:56px;
+  width:430px;
+  height:54px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureaudevisdevisverification__bouton-rose-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  height:54px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--marque-rose);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+}
+
+.bureaudevisdevisverification__bouton-1 {
+  width:276px;
+  max-width:100%;
+  flex-shrink:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:#ffffff;
+}
+
+.bureaudevisdevisverification__besoin-d-aide-1 {
+  position:absolute;
+  left:0;
+  top:126px;
+  width:430px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:20px;
+  text-align:center;
+  color:#d81e5b;
+}
+
+.bureaudevisdevisverification__besoin-d-aide-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisdevisverification__ruban-3 {
+  position:absolute;
+  left:196.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureaudevisdevisverification__pied-de-page-1 {
+  position:absolute;
+  left:0;
+  top:958px;
+  width:1440px;
+  height:169px;
+}
+
+.bureaudevisdevisverification__bloc-23 {
+  position:absolute;
+  left:0;
+  top:-12px;
+  overflow:hidden;
+  width:1440px;
+  height:24px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureaudevisdevisverification__bloc-24 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:169px;
+}
+
+.bureaudevisdevisverification__pied-fin-1 {
+  position:absolute;
+  left:48px;
+  top:40px;
+  width:1320px;
+  height:85px;
+}
+
+.bureaudevisdevisverification__filet-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1320px;
+  height:1px;
+  background:#3a2f40;
+}
+
+.bureaudevisdevisverification__bloc-25 {
+  position:absolute;
+  left:0;
+  top:29px;
+  width:151px;
+  height:56px;
+}
+
+.bureaudevisdevisverification__aira-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__design-ui-et-ux-a-dakar-1 {
+  position:absolute;
+  left:0;
+  top:38px;
+  width:151px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#bdb6c4;
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__menu-2 {
+  position:absolute;
+  left:1115px;
+  top:67px;
+  width:205px;
+  height:18px;
+}
+
+.bureaudevisdevisverification__offres-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:41px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__offres-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisdevisverification__travaux-2 {
+  position:absolute;
+  left:69px;
+  top:0;
+  width:50px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__travaux-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureaudevisdevisverification__a-propos-2 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:59px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureaudevisdevisverification__a-propos-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}

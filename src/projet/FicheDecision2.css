@@ -1,0 +1,377 @@
+.fichedecision2__racine {
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:stretch;
+  padding:0 0 0 0;
+  background:var(--neutres-surface);
+}
+
+.fichedecision2__barre-du-haut-1 {
+  align-self:stretch;
+  height:64px;
+  display:flex;
+  flex-direction:row;
+  padding:0 24px 0 24px;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.fichedecision2__retour-1 {
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  gap:10px;
+  align-items:center;
+}
+
+.fichedecision2__icone-1 {
+  overflow:hidden;
+  width:10px;
+  height:18px;
+  flex-shrink:0;
+  display:block;
+}
+
+.fichedecision2__retour-2 {
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.fichedecision2__contenu-1 {
+  align-self:stretch;
+  flex:1 1 0;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+  padding:16px 24px 34px 24px;
+  align-items:flex-start;
+}
+
+.fichedecision2__point-2-sur-2-important-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:20px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.fichedecision2__espace-1 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.fichedecision2__la-date-choisie-se-voit-mal-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:28px;
+  font-weight:400;
+  line-height:35px;
+  color:var(--neutres-encre);
+}
+
+.fichedecision2__espace-2 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.fichedecision2__on-la-distingue-peu-des-autr-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.fichedecision2__espace-3 {
+  height:16px;
+  flex-shrink:0;
+}
+
+.fichedecision2__capture-de-l-ecran-1 {
+  position:relative;
+  align-self:stretch;
+  height:130px;
+  overflow:hidden;
+  background:#dddde3;
+  border-radius:16px;
+}
+
+.fichedecision2__ecran-teste-1 {
+  position:absolute;
+  left:46px;
+  top:14px;
+  width:250px;
+  height:150px;
+  overflow:hidden;
+  background:#ffffff;
+  border-radius:16px;
+  box-shadow:0 6px 16px 0 rgb(0 0 0 / 0.15);
+}
+
+.fichedecision2__choisir-une-date-1 {
+  position:absolute;
+  left:16px;
+  top:14px;
+  width:104px;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:700;
+  line-height:18px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.fichedecision2__rectangle-1 {
+  position:absolute;
+  left:16px;
+  top:44px;
+  width:48px;
+  height:56px;
+  background:#f5f5f7;
+  border-radius:10px;
+}
+
+.fichedecision2__lun-1 {
+  position:absolute;
+  left:16px;
+  top:54px;
+  width:48px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  text-align:center;
+  color:#4b4b55;
+}
+
+.fichedecision2__14-1 {
+  position:absolute;
+  left:16px;
+  top:72px;
+  width:48px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:700;
+  line-height:20px;
+  text-align:center;
+  color:#1c1220;
+}
+
+.fichedecision2__rectangle-2 {
+  position:absolute;
+  left:72px;
+  top:44px;
+  width:48px;
+  height:56px;
+  background:#eeeef1;
+  border-radius:10px;
+}
+
+.fichedecision2__mar-1 {
+  position:absolute;
+  left:72px;
+  top:54px;
+  width:48px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  text-align:center;
+  color:#4b4b55;
+}
+
+.fichedecision2__15-1 {
+  position:absolute;
+  left:72px;
+  top:72px;
+  width:48px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:700;
+  line-height:20px;
+  text-align:center;
+  color:#1c1220;
+}
+
+.fichedecision2__rectangle-3 {
+  position:absolute;
+  left:128px;
+  top:44px;
+  width:48px;
+  height:56px;
+  background:#f5f5f7;
+  border-radius:10px;
+}
+
+.fichedecision2__mer-1 {
+  position:absolute;
+  left:128px;
+  top:54px;
+  width:48px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  text-align:center;
+  color:#4b4b55;
+}
+
+.fichedecision2__16-1 {
+  position:absolute;
+  left:128px;
+  top:72px;
+  width:48px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:700;
+  line-height:20px;
+  text-align:center;
+  color:#1c1220;
+}
+
+.fichedecision2__rectangle-4 {
+  position:absolute;
+  left:184px;
+  top:44px;
+  width:48px;
+  height:56px;
+  background:#f5f5f7;
+  border-radius:10px;
+}
+
+.fichedecision2__jeu-1 {
+  position:absolute;
+  left:184px;
+  top:54px;
+  width:48px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  text-align:center;
+  color:#4b4b55;
+}
+
+.fichedecision2__17-1 {
+  position:absolute;
+  left:184px;
+  top:72px;
+  width:48px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:700;
+  line-height:20px;
+  text-align:center;
+  color:#1c1220;
+}
+
+.fichedecision2__rectangle-5 {
+  position:absolute;
+  left:16px;
+  top:114px;
+  width:218px;
+  height:20px;
+  background:#f5f5f7;
+  border-radius:8px;
+}
+
+.fichedecision2__espace-4 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.fichedecision2__encart-recommandation-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  padding:16px;
+  align-items:flex-start;
+  overflow:hidden;
+  background:var(--mobile-v2-gris-fond);
+  border-radius:16px;
+}
+
+.fichedecision2__notre-recommandation-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+}
+
+.fichedecision2__marquer-la-date-choisie-avec-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  color:var(--neutres-encre);
+}
+
+.fichedecision2__espace-flexible-1 {
+  align-self:stretch;
+  flex:1 1 0;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  overflow:hidden;
+}
+
+.fichedecision2__bouton-1 {
+  align-self:stretch;
+  height:56px;
+}
+
+.fichedecision2__espace-5 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.fichedecision2__bouton-2 {
+  align-self:stretch;
+  height:56px;
+}
+
+.fichedecision2__espace-6 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.fichedecision2__bouton-3 {
+  align-self:stretch;
+  height:56px;
+}
+
+.fichedecision2__espace-7 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.fichedecision2__bouton-4 {
+  align-self:stretch;
+  height:56px;
+}
+
+.fichedecision2__contenu-1 {
+  flex:1 1 auto;
+  height:auto !important;
+}
+
+.fichedecision2__espace-flexible-1 {
+  flex:1 1 auto;
+  height:auto !important;
+  min-height:47px;
+}

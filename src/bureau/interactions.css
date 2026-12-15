@@ -1,0 +1,98 @@
+/* Interactions des pages publiques (version ordinateur) */
+.bureauaccueil__apres-loupe-1 {
+  overflow: hidden;
+  border-radius: 50%;
+  transition: left 0.14s ease-out, top 0.14s ease-out;
+}
+.bureauaccueil__apres-loupe-1::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 3px solid var(--marque-rose);
+  border-radius: 50%;
+  pointer-events: none;
+  box-sizing: border-box;
+}
+.bureauaccueil__apres-1 { transition: left 0.14s ease-out, top 0.14s ease-out; }
+.bureauaccueil__masque-loupe-1 { display: none !important; }
+.bureauaccueil__anneau-loupe-1 { display: none !important; }
+.bureauaccueil__anneau-loupe-1 { display: none !important; }
+.bureauaccueil__etiquette-apres-1 { transition: left 0.14s ease-out, top 0.14s ease-out; z-index: 2; }
+.bureauaccueil__maquette-avant-apres-1 { cursor: crosshair; }
+
+.bureauaccueil__2026-application-mobile-figm-1,
+.bureauaccueil__une-application-pour-les-adu-1 { pointer-events: none; }
+.ia-lien { position: absolute; display: block; cursor: pointer; border-radius: 6px; text-decoration: none; }
+.ia-lien:hover, .ia-lien:focus-visible { background: rgb(216 30 91 / 0.06); outline: none; }
+.ia-lien--cadre:hover, .ia-lien--cadre:focus-visible { background: transparent; box-shadow: 0 0 0 3px var(--marque-rose); }
+
+.bureautravaux__tirage-jang-ia-1, .bureautravaux__tirage-ker-1, .bureautravaux__tirage-wer-1,
+.bureautravaux__tirage-yoon-1, .bureautravaux__tirage-natt-1, .bureautravaux__tirage-ndawal-1 {
+  cursor: pointer;
+  transition: translate 0.2s ease-out, opacity 0.25s ease-out, filter 0.25s ease-out;
+}
+.bureautravaux__tirage-jang-ia-1:hover, .bureautravaux__tirage-ker-1:hover, .bureautravaux__tirage-wer-1:hover,
+.bureautravaux__tirage-yoon-1:hover, .bureautravaux__tirage-natt-1:hover, .bureautravaux__tirage-ndawal-1:hover,
+.bureautravaux__tirage-jang-ia-1:focus-visible, .bureautravaux__tirage-ker-1:focus-visible, .bureautravaux__tirage-wer-1:focus-visible,
+.bureautravaux__tirage-yoon-1:focus-visible, .bureautravaux__tirage-natt-1:focus-visible, .bureautravaux__tirage-ndawal-1:focus-visible {
+  translate: 0 -8px;
+  outline: none;
+}
+.bureautravaux__scotch-jang-ia-1, .bureautravaux__scotch-ker-1, .bureautravaux__scotch-wer-1,
+.bureautravaux__scotch-yoon-1, .bureautravaux__scotch-natt-1, .bureautravaux__scotch-ndawal-1 { transition: translate 0.2s ease-out, opacity 0.25s ease-out; }
+.ia-masque { opacity: 0.16 !important; filter: grayscale(1); pointer-events: none; }
+.bureautravaux__filtre-tous-6-1, .bureautravaux__filtre-sites-2-1, .bureautravaux__filtre-applications-4-1 { cursor: pointer; box-sizing: border-box; }
+.bureautravaux__filtre-tous-6-1:focus-visible, .bureautravaux__filtre-sites-2-1:focus-visible, .bureautravaux__filtre-applications-4-1:focus-visible { outline: 2px solid var(--marque-rose-sur-sombre); outline-offset: 3px; }
+
+/* Boutons des pages publiques (ordinateur) : même taille partout */
+[class*="__bouton-demarrer-mon-projet-1"] { left:1135px !important; top:20px !important; width:197px !important; height:46px !important; display:flex !important; align-items:center; justify-content:center; }
+[class*="__bouton-demarrer-mon-projet-2"],
+[class*="__bouton-demarrer-mon-projet-3"],
+[class*="__bouton-voir-l-audit-express-1"],
+[class*="__bouton-ecrire-sur-whatsapp-1"] { width:219px !important; height:58px !important; display:flex !important; align-items:center; justify-content:center; box-sizing:border-box; }
+[class*="__bouton-demarrer-mon-projet-"] > *,
+[class*="__bouton-voir-l-audit-express-1"] > *,
+[class*="__bouton-ecrire-sur-whatsapp-1"] > * { position:static !important; left:auto !important; top:auto !important; width:auto !important; margin:0 !important; text-align:center; }
+.bureauaccueil__bouton-voir-l-audit-express-1 { top:633px !important; }
+
+/* Menu de navigation : même position et même taille sur toutes les pages */
+.bureauoffres__icone-aira-1, .bureauapropos__icone-aira-1 { top:28px !important; }
+.bureauoffres__aira-1, .bureauapropos__aira-1 { top:26px !important; }
+.bureauoffres__menu-1, .bureauapropos__menu-1 { left:742px !important; top:34px !important; width:353px !important; gap:36px !important; }
+.bureauoffres__menu-1 > *, .bureauapropos__menu-1 > * { font-weight:400 !important; }
+[class*="__bouton-demarrer-mon-projet-1"] > * { font-size:15px !important; font-weight:600 !important; line-height:20px !important; }
+.bureauoffres__menu-1 > .bureauoffres__offres-1, .bureauapropos__menu-1 > .bureauapropos__a-propos-1 { color:#f49bb8 !important; }
+
+/* Menu de navigation blanc sur toutes les pages publiques (ordinateur) */
+:is([class^="bureauoffres__"],[class^="bureautravaux__"],[class^="bureauapropos__"],[class^="bureauetude"]):is([class*="__aira-1"],[class*="__menu-1"] > *) { color:var(--neutres-encre) !important; }
+:is([class^="bureauoffres__"],[class^="bureautravaux__"],[class^="bureauapropos__"],[class^="bureauetude"])[class*="__bouton-demarrer-mon-projet-1"] { background:var(--neutres-encre) !important; }
+:is([class^="bureauoffres__"],[class^="bureautravaux__"],[class^="bureauapropos__"],[class^="bureauetude"])[class*="__bouton-demarrer-mon-projet-1"] > * { color:#ffffff !important; }
+.bureauoffres__menu-1 > .bureauoffres__offres-1, .bureauapropos__menu-1 > .bureauapropos__a-propos-1,
+[class^="bureautravaux__"][class*="__menu-1"] > [class*="__travaux-1"], [class^="bureauetude"][class*="__menu-1"] > [class*="__travaux-1"] { color:var(--marque-rose) !important; }
+
+.ia-menu-fixe { position:fixed; top:0; left:0; width:100%; height:86px; background:#ffffff; z-index:1000; overflow:hidden; transition:box-shadow .2s; }
+.ia-menu-fixe.ia-ombre { box-shadow:0 2px 14px rgba(30,18,32,.12); }
+.ia-menu-fixe__interieur { position:absolute; left:0; top:0; width:1440px; height:86px; transform-origin:top left; }
+.bureautravaux__racine:has(.bureautravaux__tirage-jang-ia-1:hover) .bureautravaux__scotch-jang-ia-1, .bureautravaux__racine:has(.bureautravaux__tirage-jang-ia-1:focus-visible) .bureautravaux__scotch-jang-ia-1 { translate: 0 -8px; }
+.bureautravaux__racine:has(.bureautravaux__tirage-ker-1:hover) .bureautravaux__scotch-ker-1, .bureautravaux__racine:has(.bureautravaux__tirage-ker-1:focus-visible) .bureautravaux__scotch-ker-1 { translate: 0 -8px; }
+.bureautravaux__racine:has(.bureautravaux__tirage-wer-1:hover) .bureautravaux__scotch-wer-1, .bureautravaux__racine:has(.bureautravaux__tirage-wer-1:focus-visible) .bureautravaux__scotch-wer-1 { translate: 0 -8px; }
+.bureautravaux__racine:has(.bureautravaux__tirage-yoon-1:hover) .bureautravaux__scotch-yoon-1, .bureautravaux__racine:has(.bureautravaux__tirage-yoon-1:focus-visible) .bureautravaux__scotch-yoon-1 { translate: 0 -8px; }
+.bureautravaux__racine:has(.bureautravaux__tirage-natt-1:hover) .bureautravaux__scotch-natt-1, .bureautravaux__racine:has(.bureautravaux__tirage-natt-1:focus-visible) .bureautravaux__scotch-natt-1 { translate: 0 -8px; }
+.bureautravaux__racine:has(.bureautravaux__tirage-ndawal-1:hover) .bureautravaux__scotch-ndawal-1, .bureautravaux__racine:has(.bureautravaux__tirage-ndawal-1:focus-visible) .bureautravaux__scotch-ndawal-1 { translate: 0 -8px; }
+
+/* Nom à côté du logo : Chakra Petch */
+.ia-menu-fixe [class*="__aira-1"] { font-family:'Chakra Petch', sans-serif !important; font-weight:600 !important; font-size:24px !important; letter-spacing:0.08em !important; width:auto !important; line-height:32px !important; }
+
+/* Pages / écrans ajoutés à la main (devis) */
+.ia-extras { position:absolute; display:flex; gap:8px; align-items:center; z-index:3; }
+.ia-extra { display:inline-flex; align-items:baseline; gap:6px; height:26px; padding:0 10px; box-sizing:border-box; border:1px solid #b9b4c0; border-radius:999px; background:#ffffff; font:600 13px/24px 'Instrument Sans', sans-serif; color:var(--neutres-encre); white-space:nowrap; cursor:default; }
+button.ia-extra { cursor:pointer; }
+button.ia-extra:hover { border-color:var(--neutres-encre); }
+.ia-extra small { font:400 11px/24px 'Instrument Sans', sans-serif; color:var(--neutres-encre-douce, #6b6475); }
+.ia-extra b { font-weight:700; color:var(--marque-rose); }
+.ia-extra--plus { padding:0 9px; }
+
+/* Zones « interactives » vides héritées de la maquette : elles recouvraient les onglets et avalaient les clics */
+[class*="__zone-interactive-"] { pointer-events: none; }
+
+.ia-erreur { position: absolute; margin: 0; font: 500 13px/16px var(--font-sans, 'Instrument Sans', sans-serif); color: #d81e5b; z-index: 4; white-space: nowrap; }

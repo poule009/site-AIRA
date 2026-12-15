@@ -1,0 +1,69 @@
+.fenetrehistoriquevide__racine {
+  position:fixed;
+  top:0;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:100%;
+  max-width:430px;
+  z-index:60;
+}
+
+.fenetrehistoriquevide__voile-1 {
+  position:absolute;
+  left:0;
+  border:0;
+  padding:0;
+  cursor:pointer;
+  top:0;
+  width:100%;
+  height:100%;
+  background:var(--neutres-encre);
+  opacity:0.45;
+}
+
+.fenetrehistoriquevide__fenetre-1 {
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:390px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  padding:12px 24px 34px 24px;
+  align-items:flex-start;
+  overflow:hidden;
+  background:var(--neutres-surface);
+  border-radius:24px 24px 0 0;
+}
+
+.fenetrehistoriquevide__poignee-1 {
+  width:36px;
+  max-width:100%;
+  height:4px;
+  background:var(--neutres-contour-champ);
+  border-radius:999px;
+}
+
+.fenetrehistoriquevide__historique-1 {
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:400;
+  line-height:31px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.fenetrehistoriquevide__chaque-etape-de-votre-projet-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.fenetrehistoriquevide__bouton-1 {
+  align-self:stretch;
+  height:56px;
+}

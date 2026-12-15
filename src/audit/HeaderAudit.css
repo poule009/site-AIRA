@@ -1,0 +1,135 @@
+.headeraudit__enteteoui-1 {
+  position:relative;
+  align-self:stretch;
+  height:72px;
+  background:var(--neutres-surface);
+}
+
+.headeraudit__fleche-retour-1 {
+  position:absolute;
+  left:24px;
+  top:14px;
+  width:44px;
+  height:44px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--mobile-v2-gris-fond);
+  border-radius:999px;
+}
+
+.headeraudit__icone-1 {
+  overflow:hidden;
+  width:20px;
+  height:20px;
+  flex-shrink:0;
+  display:block;
+}
+
+.headeraudit__logo-1 {
+  position:absolute;
+  left:80px;
+  top:21px;
+  width:62px;
+  height:31px;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+}
+
+.headeraudit__aira-1 {
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:400;
+  line-height:31px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.headeraudit__bouton-menu-1 {
+  position:absolute;
+  left:277px;
+  top:12px;
+  width:89px;
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--neutres-encre);
+  border-radius:999px;
+}
+
+.headeraudit__menu-1 {
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.headeraudit__entetenon-1 {
+  position:relative;
+  align-self:stretch;
+  height:72px;
+  background:var(--neutres-surface);
+}
+
+.headeraudit__logo-2 {
+  position:absolute;
+  left:24px;
+  top:21px;
+  width:62px;
+  height:31px;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+}
+
+.headeraudit__aira-2 {
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:400;
+  line-height:31px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.headeraudit__bouton-menu-2 {
+  position:absolute;
+  left:277px;
+  top:12px;
+  width:89px;
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--neutres-encre);
+  border-radius:999px;
+}
+
+.headeraudit__menu-2 {
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.headeraudit__enteteoui-1 {
+  position:sticky;
+  top:0;
+  z-index:20;
+}
+
+.headeraudit__entetenon-1 {
+  position:sticky;
+  top:0;
+  z-index:20;
+}

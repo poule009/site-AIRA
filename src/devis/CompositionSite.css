@@ -1,0 +1,291 @@
+.compositionsite__racine {
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:stretch;
+  padding:0 0 0 0;
+  background:var(--neutres-surface);
+}
+
+.compositionsite__barre-du-haut-1 {
+  align-self:stretch;
+  height:64px;
+}
+
+.compositionsite__progression-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:0 24px 0 24px;
+  align-items:flex-start;
+}
+
+.compositionsite__vague-1 {
+  overflow:hidden;
+  width:342px;
+  height:16px;
+  flex-shrink:0;
+  display:block;
+}
+
+.compositionsite__etape-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.compositionsite__contenu-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:8px 24px 0 24px;
+  align-items:flex-start;
+}
+
+.compositionsite__composez-votre-site-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:40px;
+  color:var(--neutres-encre);
+}
+
+.compositionsite__espace-1 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.compositionsite__touchez-les-pages-dont-vous--1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.compositionsite__espace-2 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.compositionsite__compositeur-1 {
+  width:100%;
+  height:599px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.compositionsite__cases-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:0 24px 0 24px;
+  align-items:flex-start;
+  overflow:hidden;
+}
+
+.compositionsite__rangee-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:row;
+  gap:12px;
+  align-items:flex-start;
+}
+
+.compositionsite__page-accueil-1 {
+  width:165px;
+  max-width:100%;
+  height:96px;
+  flex-shrink:0;
+}
+
+.compositionsite__page-services-1 {
+  width:165px;
+  max-width:100%;
+  height:96px;
+  flex-shrink:0;
+}
+
+.compositionsite__espace-3 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.compositionsite__rangee-2 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:row;
+  gap:12px;
+  align-items:flex-start;
+}
+
+.compositionsite__page-reservation-1 {
+  width:165px;
+  max-width:100%;
+  height:96px;
+  flex-shrink:0;
+}
+
+.compositionsite__page-confirmation-1 {
+  width:165px;
+  max-width:100%;
+  height:96px;
+  flex-shrink:0;
+}
+
+.compositionsite__espace-4 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.compositionsite__rangee-3 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:row;
+  gap:12px;
+  align-items:flex-start;
+}
+
+.compositionsite__page-contact-1 {
+  width:165px;
+  max-width:100%;
+  height:96px;
+  flex-shrink:0;
+}
+
+.compositionsite__page-a-propos-1 {
+  width:165px;
+  max-width:100%;
+  height:96px;
+  flex-shrink:0;
+}
+
+.compositionsite__espace-5 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.compositionsite__ajouter-une-autre-page-1 {
+  align-self:stretch;
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+}
+
+.compositionsite__une-autre-page-1 {
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.compositionsite__aide-au-choix-1 {
+  align-self:stretch;
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+}
+
+.compositionsite__vous-ne-savez-pas-quoi-chois-1 {
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.compositionsite__espace-flexible-1 {
+  width:100%;
+  flex:1 1 0;
+  min-height:0;
+  overflow:hidden;
+}
+
+.compositionsite__total-en-direct-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  padding:20px 24px 34px 24px;
+  align-items:flex-start;
+  background:var(--neutres-encre);
+  border-radius:28px 28px 0 0;
+}
+
+.compositionsite__ligne-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.compositionsite__4-pages-1 {
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  color:var(--mobile-v2-sombre-texte);
+  white-space:nowrap;
+}
+
+.compositionsite__montant-1 {
+  display:flex;
+  flex-direction:row;
+  gap:6px;
+  align-items:flex-end;
+}
+
+.compositionsite__215-000-1 {
+  font-family:var(--font-sans);
+  font-size:42px;
+  font-weight:700;
+  line-height:50px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.compositionsite__fcfa-1 {
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--mobile-v2-sombre-texte);
+  white-space:nowrap;
+}
+
+.compositionsite__bouton-1 {
+  align-self:stretch;
+  height:56px;
+}
+
+.compositionsite__compositeur-1 {
+  flex:1 1 auto;
+  height:auto !important;
+  min-height:599px;
+  display:flex;
+  flex-direction:column;
+}
+
+.compositionsite__espace-flexible-1 {
+  flex:1 1 auto;
+  height:auto !important;
+  min-height:9px;
+}

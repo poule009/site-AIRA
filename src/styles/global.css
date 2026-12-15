@@ -1,0 +1,71 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--neutres-fond);
+  color: var(--neutres-encre);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  font-weight: 400;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+}
+
+img {
+  display: block;
+}
+
+/* La maquette est mobile : on la centre dans une colonne de 430px max */
+.app {
+  max-width: 430px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--neutres-surface);
+  overflow-x: clip;
+}
+
+:focus-visible {
+  outline: 2px solid var(--marque-rose);
+  outline-offset: 2px;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+  text-align: inherit;
+}
+
+[id] {
+  scroll-margin-top: 88px;
+}
+
+/* Version ordinateur : pleine largeur (la page est mise à l'échelle de la fenêtre) */
+.app--bureau {
+  max-width: none;
+}

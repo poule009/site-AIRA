@@ -1,0 +1,299 @@
+.devissite__racine {
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:stretch;
+  padding:0 0 0 0;
+  background:var(--neutres-surface);
+}
+
+.devissite__barre-du-haut-1 {
+  align-self:stretch;
+  height:64px;
+}
+
+.devissite__progression-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:0 24px 0 24px;
+  align-items:flex-start;
+}
+
+.devissite__vague-1 {
+  overflow:hidden;
+  width:342px;
+  height:16px;
+  flex-shrink:0;
+  display:block;
+}
+
+.devissite__etape-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.devissite__contenu-1 {
+  align-self:stretch;
+  flex:1 1 0;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+  padding:4px 24px 34px 24px;
+  align-items:flex-start;
+}
+
+.devissite__votre-devis-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:40px;
+  color:var(--neutres-encre);
+}
+
+.devissite__espace-1 {
+  height:4px;
+  flex-shrink:0;
+}
+
+.devissite__total-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  padding:12px 16px 12px 16px;
+  align-items:center;
+  border-radius:28px;
+  box-shadow:inset 0 0 0 1px var(--mobile-v2-gris-bordure), 0 8px 24px 0 rgb(28 18 32 / 0.08);
+}
+
+.devissite__montant-1 {
+  display:flex;
+  flex-direction:row;
+  gap:6px;
+  align-items:flex-end;
+}
+
+.devissite__215-000-1 {
+  font-family:var(--font-sans);
+  font-size:42px;
+  font-weight:700;
+  line-height:50px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.devissite__fcfa-1 {
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+  white-space:nowrap;
+}
+
+.devissite__4-pages-version-mobile-1-sim-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:20px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.devissite__espace-2 {
+  height:4px;
+  flex-shrink:0;
+}
+
+.devissite__bloc-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:flex-start;
+}
+
+.devissite__version-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.devissite__selecteur-3-1 {
+  align-self:stretch;
+  height:52px;
+}
+
+.devissite__espace-3 {
+  height:4px;
+  flex-shrink:0;
+}
+
+.devissite__ligne-detail-1 {
+  align-self:stretch;
+  height:80px;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:center;
+  border-top:1px solid var(--mobile-v2-gris-bordure);
+  box-sizing:border-box;
+}
+
+.devissite__modifier-mes-pages-1 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.devissite__icone-1 {
+  overflow:hidden;
+  width:10px;
+  height:18px;
+  flex-shrink:0;
+  display:block;
+}
+
+.devissite__ligne-options-1 {
+  align-self:stretch;
+  height:80px;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:center;
+  border-top:1px solid var(--mobile-v2-gris-bordure);
+  box-sizing:border-box;
+}
+
+.devissite__options-1 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.devissite__icone-2 {
+  overflow:hidden;
+  width:10px;
+  height:18px;
+  flex-shrink:0;
+  display:block;
+}
+
+.devissite__ligne-prix-1 {
+  align-self:stretch;
+  height:80px;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:center;
+  border-top:1px solid var(--mobile-v2-gris-bordure);
+  box-sizing:border-box;
+}
+
+.devissite__comment-le-prix-est-calcule-1 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.devissite__icone-3 {
+  overflow:hidden;
+  width:10px;
+  height:18px;
+  flex-shrink:0;
+  display:block;
+}
+
+.devissite__espace-flexible-1 {
+  align-self:stretch;
+  flex:1 1 0;
+  min-height:0;
+  overflow:hidden;
+}
+
+.devissite__bouton-1 {
+  align-self:stretch;
+  height:56px;
+}
+
+.devissite__espace-4 {
+  height:4px;
+  flex-shrink:0;
+}
+
+.devissite__faire-verifier-par-un-design-1 {
+  height:56px;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+}
+
+.devissite__faire-verifier-par-un-design-2 {
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  text-decoration:underline;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.devissite__espace-5 {
+  height:4px;
+  flex-shrink:0;
+}
+
+.devissite__le-prix-devient-ferme-quand--1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.devissite__contenu-1 {
+  flex:1 1 auto;
+  height:auto !important;
+  min-height:691px;
+}
+
+.devissite__espace-flexible-1 {
+  flex:1 1 auto;
+  height:auto !important;
+  min-height:3px;
+}
+
+.devissite__ligne-detail-1 { text-align:left; cursor:pointer; }
+
+.devissite__ligne-options-1 { text-align:left; cursor:pointer; }
+
+.devissite__ligne-prix-1 { text-align:left; cursor:pointer; }
+
+.devissite__faire-verifier-par-un-design-1 { text-align:left; cursor:pointer; }
+
+.devissite__faire-verifier-par-un-design-2 { text-align:left; cursor:pointer; }

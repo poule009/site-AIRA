@@ -1,0 +1,283 @@
+.soldeaudit__racine {
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.soldeaudit__section-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:16px 24px 28px 24px;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.soldeaudit__mon-espace-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.soldeaudit__espace-1 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.soldeaudit__votre-rapport-est-pret-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:36px;
+  font-weight:400;
+  line-height:43px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.soldeaudit__trait-en-vague-1 {
+  overflow:hidden;
+  width:180px;
+  height:15px;
+  flex-shrink:0;
+  display:block;
+}
+
+.soldeaudit__espace-2 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.soldeaudit__espace-3 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.soldeaudit__en-bref-2-problemes-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:400;
+  line-height:31px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.soldeaudit__espace-4 {
+  height:16px;
+  flex-shrink:0;
+}
+
+.soldeaudit__liste-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.soldeaudit__etape-1-bloquant-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  gap:14px;
+  padding:12px 0 12px 0;
+  align-items:center;
+}
+
+.soldeaudit__pastille-1 {
+  width:36px;
+  max-width:100%;
+  height:36px;
+  flex-shrink:0;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  box-shadow:inset 0 0 0 2px var(--etats-erreur);
+}
+
+.soldeaudit__x-1 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  text-align:center;
+  color:var(--etats-erreur);
+  white-space:nowrap;
+}
+
+.soldeaudit__texte-1 {
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  align-items:flex-start;
+}
+
+.soldeaudit__1-bloquant-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.soldeaudit__etape-1-important-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  gap:14px;
+  padding:12px 0 12px 0;
+  align-items:center;
+}
+
+.soldeaudit__pastille-2 {
+  width:36px;
+  max-width:100%;
+  height:36px;
+  flex-shrink:0;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  box-shadow:inset 0 0 0 2px #8a4b00;
+}
+
+.soldeaudit__x-2 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  text-align:center;
+  color:#8a4b00;
+  white-space:nowrap;
+}
+
+.soldeaudit__texte-2 {
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  align-items:flex-start;
+}
+
+.soldeaudit__1-important-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.soldeaudit__espace-5 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.soldeaudit__le-detail-s-ouvre-apres-le-s-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.soldeaudit__vague-de-section-1 {
+  position:relative;
+  width:100%;
+  height:40px;
+  overflow:hidden;
+  background:var(--neutres-surface);
+}
+
+.soldeaudit__vector-1 {
+  position:absolute;
+  left:0;
+  top:8.81px;
+  width:390px;
+  height:32px;
+  flex-shrink:0;
+  display:block;
+}
+
+.soldeaudit__section-2 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:16px 24px 0 24px;
+  align-items:center;
+  background:var(--mobile-v2-gris-fond);
+}
+
+.soldeaudit__regler-le-solde-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:28px;
+  font-weight:400;
+  line-height:35px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.soldeaudit__espace-6 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.soldeaudit__100-000-fcfa-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:42px;
+  font-weight:700;
+  line-height:50px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.soldeaudit__espace-7 {
+  height:4px;
+  flex-shrink:0;
+}
+
+.soldeaudit__la-seconde-moitie-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.soldeaudit__paiement-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:24px 0 0 0;
+  align-items:flex-start;
+  background:var(--mobile-v2-gris-fond);
+}
+
+.soldeaudit__paiement-solde-1 {
+  width:100%;
+}

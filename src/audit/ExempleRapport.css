@@ -1,0 +1,1208 @@
+.exemplerapport__racine {
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.exemplerapport__section-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:16px 24px 32px 24px;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.exemplerapport__espace-1 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.exemplerapport__exemple-de-rapport-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:36px;
+  font-weight:400;
+  line-height:43px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__trait-en-vague-1 {
+  overflow:hidden;
+  width:180px;
+  height:15px;
+  flex-shrink:0;
+  display:block;
+}
+
+.exemplerapport__espace-2 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.exemplerapport__application-de-commande-de-r-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__espace-3 {
+  height:28px;
+  flex-shrink:0;
+}
+
+.exemplerapport__la-commande-risque-de-s-arre-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:400;
+  line-height:31px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__vague-de-section-1 {
+  position:relative;
+  width:100%;
+  height:40px;
+  overflow:hidden;
+  background:var(--neutres-surface);
+}
+
+.exemplerapport__vector-1 {
+  position:absolute;
+  left:0;
+  top:8.81px;
+  width:390px;
+  height:32px;
+  flex-shrink:0;
+  display:block;
+}
+
+.exemplerapport__section-2 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:16px 24px 32px 24px;
+  align-items:center;
+  background:var(--mobile-v2-gris-fond);
+}
+
+.exemplerapport__le-parcours-en-un-coup-d-il-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:28px;
+  font-weight:400;
+  line-height:35px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__espace-4 {
+  height:16px;
+  flex-shrink:0;
+}
+
+.exemplerapport__liste-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.exemplerapport__etape-1-choisir-un-plat-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  gap:14px;
+  padding:12px 0 12px 0;
+  align-items:center;
+}
+
+.exemplerapport__pastille-1 {
+  width:36px;
+  max-width:100%;
+  height:36px;
+  flex-shrink:0;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  box-shadow:inset 0 0 0 2px var(--neutres-encre);
+}
+
+.exemplerapport__x-1 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  text-align:center;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.exemplerapport__texte-1 {
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  align-items:flex-start;
+}
+
+.exemplerapport__1-choisir-un-plat-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__ca-marche-bien-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__etape-2-donner-son-adresse-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  gap:14px;
+  padding:12px 0 12px 0;
+  align-items:center;
+}
+
+.exemplerapport__pastille-2 {
+  width:36px;
+  max-width:100%;
+  height:36px;
+  flex-shrink:0;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  box-shadow:inset 0 0 0 2px var(--etats-erreur);
+}
+
+.exemplerapport__x-2 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  text-align:center;
+  color:var(--etats-erreur);
+  white-space:nowrap;
+}
+
+.exemplerapport__texte-2 {
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  align-items:flex-start;
+}
+
+.exemplerapport__2-donner-son-adresse-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__bloquant-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  color:var(--etats-erreur);
+}
+
+.exemplerapport__etape-3-laisser-son-numero-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  gap:14px;
+  padding:12px 0 12px 0;
+  align-items:center;
+}
+
+.exemplerapport__pastille-3 {
+  width:36px;
+  max-width:100%;
+  height:36px;
+  flex-shrink:0;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  box-shadow:inset 0 0 0 2px #8a4b00;
+}
+
+.exemplerapport__x-3 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  text-align:center;
+  color:#8a4b00;
+  white-space:nowrap;
+}
+
+.exemplerapport__texte-3 {
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  align-items:flex-start;
+}
+
+.exemplerapport__3-laisser-son-numero-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__important-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  color:#8a4b00;
+}
+
+.exemplerapport__espace-5 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.exemplerapport__point-fort-le-plat-et-son-pr-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__vague-de-section-2 {
+  position:relative;
+  width:100%;
+  height:40px;
+  overflow:hidden;
+  background:var(--mobile-v2-gris-fond);
+}
+
+.exemplerapport__vector-2 {
+  position:absolute;
+  left:0;
+  top:8.81px;
+  width:390px;
+  height:32px;
+  flex-shrink:0;
+  display:block;
+}
+
+.exemplerapport__probleme-1-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:24px 24px 40px 24px;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.exemplerapport__probleme-1-bloquant-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:var(--etats-erreur);
+}
+
+.exemplerapport__espace-6 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.exemplerapport__le-bouton-est-cache-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:28px;
+  font-weight:400;
+  line-height:35px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__espace-7 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.exemplerapport__quand-on-ecrit-son-adresse-l-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__espace-8 {
+  height:24px;
+  flex-shrink:0;
+}
+
+.exemplerapport__avant-ou-apres-1 {
+  width:100%;
+}
+
+.exemplerapport__espace-9 {
+  height:28px;
+  flex-shrink:0;
+}
+
+.exemplerapport__filet-1 {
+  width:342px;
+  max-width:100%;
+  height:1px;
+  background:var(--mobile-v2-gris-contour);
+}
+
+.exemplerapport__espace-10 {
+  height:24px;
+  flex-shrink:0;
+}
+
+.exemplerapport__pourquoi-c-est-un-probleme-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__espace-11 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.exemplerapport__la-personne-ne-voit-plus-com-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__espace-12 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.exemplerapport__notre-conseil-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__espace-13 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.exemplerapport__garder-continuer-visible-jus-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__espace-14 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.exemplerapport__critere-developpeurs-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:16px;
+  align-items:flex-start;
+  background:var(--neutres-surface);
+  border-radius:16px;
+  box-shadow:inset 0 0 0 1px var(--neutres-contour-champ);
+}
+
+.exemplerapport__pour-vos-developpeurs-c-est--1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__sur-un-petit-telephone-clavi-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__vague-de-section-3 {
+  position:relative;
+  width:100%;
+  height:40px;
+  overflow:hidden;
+  background:var(--neutres-surface);
+}
+
+.exemplerapport__vector-3 {
+  position:absolute;
+  left:0;
+  top:8.81px;
+  width:390px;
+  height:32px;
+  flex-shrink:0;
+  display:block;
+}
+
+.exemplerapport__probleme-2-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:24px 24px 40px 24px;
+  align-items:center;
+  background:var(--mobile-v2-gris-fond);
+}
+
+.exemplerapport__probleme-2-important-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:#8a4b00;
+}
+
+.exemplerapport__espace-15 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.exemplerapport__le-prix-arrive-trop-tard-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:28px;
+  font-weight:400;
+  line-height:35px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__espace-16 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.exemplerapport__on-demande-le-numero-avant-d-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__espace-17 {
+  height:24px;
+  flex-shrink:0;
+}
+
+.exemplerapport__ecran-probleme-2-1 {
+  width:260px;
+  max-width:100%;
+  height:440px;
+  display:flex;
+  flex-direction:column;
+  padding:22px 12px 14px 12px;
+  justify-content:space-between;
+  align-items:center;
+  background:var(--neutres-surface);
+  border-radius:38px;
+  box-shadow:inset 0 0 0 6px var(--neutres-encre);
+}
+
+.exemplerapport__haut-1 {
+  width:224px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:11px;
+  align-items:flex-start;
+}
+
+.exemplerapport__titre-1 {
+  width:224px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:flex-start;
+}
+
+.exemplerapport__votre-commande-1 {
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:pre;
+}
+
+.exemplerapport__etape-3-sur-3-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-texte-secondaire);
+  white-space:nowrap;
+}
+
+.exemplerapport__barre-1 {
+  width:224px;
+  max-width:100%;
+  height:4px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  background:var(--mobile-v2-gris-bordure);
+  border-radius:4px;
+}
+
+.exemplerapport__rectangle-1 {
+  width:224px;
+  max-width:100%;
+  height:4px;
+  background:var(--neutres-encre);
+  border-radius:4px;
+}
+
+.exemplerapport__plat-1 {
+  width:224px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:10px;
+  align-items:flex-start;
+  background:var(--mobile-v2-gris-fond);
+  border-radius:10px;
+}
+
+.exemplerapport__ligne-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:flex-start;
+}
+
+.exemplerapport__thieboudienne-1-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.exemplerapport__2-500-fcfa-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.exemplerapport__champ-1 {
+  width:224px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+  align-items:flex-start;
+}
+
+.exemplerapport__prenom-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-texte-secondaire);
+  white-space:nowrap;
+}
+
+.exemplerapport__zone-1 {
+  width:224px;
+  max-width:100%;
+  height:34px;
+  display:flex;
+  flex-direction:row;
+  padding:0 10px 0 10px;
+  align-items:center;
+  border-radius:8px;
+  box-shadow:inset 0 0 0 1px var(--neutres-contour-champ);
+}
+
+.exemplerapport__awa-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.exemplerapport__champ-2 {
+  width:224px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+  align-items:flex-start;
+}
+
+.exemplerapport__numero-de-telephone-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-texte-secondaire);
+  white-space:nowrap;
+}
+
+.exemplerapport__zone-2 {
+  width:224px;
+  max-width:100%;
+  height:34px;
+  display:flex;
+  flex-direction:row;
+  padding:0 10px 0 10px;
+  align-items:center;
+  border-radius:8px;
+  box-shadow:inset 0 0 0 1px var(--neutres-contour-champ);
+}
+
+.exemplerapport__77-000-00-00-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.exemplerapport__zone-reperee-1 {
+  width:236px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+  padding:6px;
+  align-items:center;
+  border-radius:12px;
+  box-shadow:inset 0 0 0 2px var(--etats-erreur);
+}
+
+.exemplerapport__ligne-2 {
+  width:224px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:flex-start;
+}
+
+.exemplerapport__livraison-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.exemplerapport__affichee-a-la-fin-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.exemplerapport__ligne-3 {
+  width:224px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:flex-start;
+}
+
+.exemplerapport__total-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.exemplerapport__x-4 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.exemplerapport__bas-1 {
+  width:236px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:center;
+}
+
+.exemplerapport__bouton-1 {
+  width:224px;
+  max-width:100%;
+  height:32px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--neutres-encre);
+  border-radius:999px;
+}
+
+.exemplerapport__continuer-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.exemplerapport__espace-18 {
+  height:28px;
+  flex-shrink:0;
+}
+
+.exemplerapport__filet-2 {
+  width:342px;
+  max-width:100%;
+  height:1px;
+  background:var(--mobile-v2-gris-contour);
+}
+
+.exemplerapport__espace-19 {
+  height:24px;
+  flex-shrink:0;
+}
+
+.exemplerapport__pourquoi-c-est-un-probleme-2 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__espace-20 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.exemplerapport__la-personne-ne-sait-pas-comb-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__espace-21 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.exemplerapport__notre-conseil-2 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__espace-22 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.exemplerapport__afficher-la-livraison-et-le--1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__espace-23 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.exemplerapport__critere-developpeurs-2 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:16px;
+  align-items:flex-start;
+  background:var(--neutres-surface);
+  border-radius:16px;
+  box-shadow:inset 0 0 0 1px var(--neutres-contour-champ);
+}
+
+.exemplerapport__pour-vos-developpeurs-c-est--2 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__le-total-livraison-comprise--1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__vague-de-section-4 {
+  position:relative;
+  width:100%;
+  height:40px;
+  overflow:hidden;
+  background:var(--mobile-v2-gris-fond);
+}
+
+.exemplerapport__vector-4 {
+  position:absolute;
+  left:0;
+  top:8.81px;
+  width:390px;
+  height:32px;
+  flex-shrink:0;
+  display:block;
+}
+
+.exemplerapport__section-3 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:24px 24px 40px 24px;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.exemplerapport__votre-plan-d-action-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:28px;
+  font-weight:400;
+  line-height:35px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__espace-24 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.exemplerapport__liste-2 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+}
+
+.exemplerapport__plan-1-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  gap:14px;
+  padding:14px 0 14px 0;
+  align-items:flex-start;
+}
+
+.exemplerapport__1-1 {
+  font-family:var(--font-serif);
+  font-size:28px;
+  font-weight:400;
+  line-height:35px;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.exemplerapport__texte-4 {
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  align-items:flex-start;
+}
+
+.exemplerapport__a-corriger-en-premier-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__garder-continuer-visible-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__plan-2-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  gap:14px;
+  padding:14px 0 14px 0;
+  align-items:flex-start;
+}
+
+.exemplerapport__2-1 {
+  font-family:var(--font-serif);
+  font-size:28px;
+  font-weight:400;
+  line-height:35px;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.exemplerapport__texte-5 {
+  flex:1 1 0;
+  min-width:0;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  align-items:flex-start;
+}
+
+.exemplerapport__ensuite-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__montrer-le-total-plus-tot-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+}
+
+.exemplerapport__espace-25 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.exemplerapport__detail-comment-nous-avons-ju-1 {
+  width:342px;
+  max-width:100%;
+}
+
+.exemplerapport__espace-26 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.exemplerapport__c-est-notre-avis-pas-un-test-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.exemplerapport__vague-de-section-5 {
+  position:relative;
+  width:100%;
+  height:40px;
+  overflow:hidden;
+  background:var(--neutres-surface);
+}
+
+.exemplerapport__vector-5 {
+  position:absolute;
+  left:0;
+  top:8.81px;
+  width:390px;
+  height:32px;
+  flex-shrink:0;
+  display:block;
+}
+
+.exemplerapport__pied-de-page-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:20px 24px 40px 24px;
+  align-items:center;
+  background:var(--neutres-encre);
+}
+
+.exemplerapport__et-sur-votre-produit-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:28px;
+  font-weight:400;
+  line-height:35px;
+  text-align:center;
+  color:var(--neutres-surface);
+}
+
+.exemplerapport__trait-en-vague-2 {
+  overflow:hidden;
+  width:180px;
+  height:15px;
+  flex-shrink:0;
+  display:block;
+}
+
+.exemplerapport__espace-27 {
+  height:24px;
+  flex-shrink:0;
+}
+
+.exemplerapport__bouton-demander-cet-audit-1 {
+  width:342px;
+  max-width:100%;
+  height:56px;
+}
+
+.exemplerapport__espace-28 {
+  height:32px;
+  flex-shrink:0;
+}
+
+.exemplerapport__aira-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:400;
+  line-height:31px;
+  text-align:center;
+  color:var(--neutres-surface);
+}
+
+.exemplerapport__espace-29 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.exemplerapport__design-ui-et-ux-a-dakar-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  text-align:center;
+  color:var(--mobile-v2-sombre-texte);
+}

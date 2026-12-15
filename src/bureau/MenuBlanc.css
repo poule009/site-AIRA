@@ -1,0 +1,24 @@
+.mb { position:fixed; top:0; left:0; width:100%; height:calc(86 * var(--mb-echelle, 1) * 1px); background:#ffffff; z-index:1000; overflow:hidden; transition:box-shadow .2s; }
+.mb--ombre { box-shadow:0 2px 14px rgba(30,18,32,.12); }
+.mb__interieur { position:absolute; left:0; top:0; width:1440px; height:86px; transform-origin:top left; transform:scale(var(--mb-echelle, 1)); font-family:'Instrument Sans', sans-serif; color:var(--neutres-encre); }
+.mb__icone-aira-1{position:absolute;left:108px;top:28px;width:30.00px;height:30.00px}
+.mb__group-1{position:absolute;left:0.00px;top:0.00px;width:30.00px;height:30.00px}
+.mb__vector-1{position:absolute;left:0.00px;top:0.00px;width:30.00px;height:30.00px}
+.mb__group-2{position:absolute;left:0.00px;top:0.00px;width:30.00px;height:30.00px}
+.mb__vector-2{position:absolute;left:7.75px;top:6.19px;width:15.00px;height:2.00px}
+.mb__vector-3{position:absolute;left:14.13px;top:7.91px;width:2.00px;height:3.00px}
+.mb__vector-4{position:absolute;left:11.38px;top:10.16px;width:8.00px;height:8.00px}
+.mb__vector-5{position:absolute;left:14.05px;top:12.83px;width:2.00px;height:2.00px}
+.mb__vector-6{position:absolute;left:8.09px;top:8.95px;width:7.00px;height:12.00px}
+.mb__vector-7{position:absolute;left:14.13px;top:17.23px;width:2.00px;height:5.00px}
+.mb__vector-8{position:absolute;left:15.00px;top:13.78px;width:7.00px;height:7.00px}
+.mb__vector-9{position:absolute;left:6.02px;top:22.08px;width:18.00px;height:2.00px}
+.mb__aira-1 { position:absolute; left:148px; top:26px; font-family:'Chakra Petch', sans-serif; font-weight:600; font-size:24px; letter-spacing:0.08em; line-height:32px; color:var(--neutres-encre); text-decoration:none; white-space:nowrap; }
+.mb__menu-1 { position:absolute; left:742px; top:34px; width:353px; height:18px; display:flex; gap:36px; }
+.mb__lien { font-size:15px; line-height:18px; font-weight:400; color:var(--neutres-encre); text-decoration:none; white-space:nowrap; }
+.mb__lien:hover { color:var(--marque-rose); }
+.mb__lien--actif { color:var(--marque-rose); }
+.mb__bouton { position:absolute; left:1135px; top:20px; width:197px; height:46px; box-sizing:border-box; display:flex; align-items:center; justify-content:center; border-radius:999px; background:var(--neutres-encre); text-decoration:none; }
+.mb__bouton span { color:#ffffff; font-size:15px; font-weight:600; line-height:20px; white-space:nowrap; }
+.mb__bouton:hover { background:var(--marque-rose); }
+.mb a:focus-visible { outline:2px solid var(--marque-rose); outline-offset:3px; border-radius:6px; }

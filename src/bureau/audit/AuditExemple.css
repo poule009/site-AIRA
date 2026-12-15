@@ -1,0 +1,5024 @@
+.bureauauditauditexemple__racine {
+  position:relative;
+  width:1440px;
+  min-height:3903px;
+  display:flex;
+  flex-direction:column;
+  background:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__section-1 {
+  position:absolute;
+  left:12px;
+  top:103px;
+  width:1416px;
+  height:373px;
+}
+
+.bureauauditauditexemple__bloc-1 {
+  position:absolute;
+  left:48px;
+  top:48px;
+  width:880px;
+  height:269px;
+}
+
+.bureauauditauditexemple__retour-a-l-offre-1 {
+  position:absolute;
+  left:0;
+  top:4px;
+  width:129px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#cfc8d6;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__retour-a-l-offre-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditexemple__un-rapport-pour-de-vrai-1 {
+  position:absolute;
+  left:0;
+  top:42px;
+  width:193px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__exemple-de-rapport-1 {
+  position:absolute;
+  left:0;
+  top:81px;
+  width:880px;
+  font-family:var(--font-serif);
+  font-size:48px;
+  font-weight:400;
+  line-height:94px;
+  letter-spacing:-1.9px;
+  color:var(--neutres-surface);
+}
+
+.bureauauditauditexemple__application-de-commande-de-r-1 {
+  position:absolute;
+  left:988px;
+  top:215px;
+  width:380px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:30px;
+  color:#cfc8d6;
+}
+
+.bureauauditauditexemple__section-2 {
+  position:absolute;
+  left:0;
+  top:476px;
+  width:1440px;
+  height:2782px;
+}
+
+.bureauauditauditexemple__bloc-2 {
+  position:absolute;
+  left:20px;
+  top:0;
+  width:1400px;
+  height:2662px;
+  overflow:hidden;
+  background:radial-gradient(ellipse 63% 50% at 17% 46%, #ffffff 0%, #f7f7fa 50%, #e7e6ee 100%);
+  border-radius:28px;
+  box-shadow:0 0 0 14px rgb(44 34 49 / 1), inset 0 0 120px 0 rgb(255 255 255 / 0.18), 0 33px 120px -24px rgb(0 0 0 / 0.14);
+}
+
+.bureauauditauditexemple__grille-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:2662px;
+}
+
+.bureauauditauditexemple__v-1 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-2 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-3 {
+  position:absolute;
+  left:120px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-4 {
+  position:absolute;
+  left:160px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-5 {
+  position:absolute;
+  left:200px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-6 {
+  position:absolute;
+  left:240px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-7 {
+  position:absolute;
+  left:280px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-8 {
+  position:absolute;
+  left:320px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-9 {
+  position:absolute;
+  left:360px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-10 {
+  position:absolute;
+  left:400px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-11 {
+  position:absolute;
+  left:440px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-12 {
+  position:absolute;
+  left:480px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-13 {
+  position:absolute;
+  left:520px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-14 {
+  position:absolute;
+  left:560px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-15 {
+  position:absolute;
+  left:600px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-16 {
+  position:absolute;
+  left:640px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-17 {
+  position:absolute;
+  left:680px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-18 {
+  position:absolute;
+  left:720px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-19 {
+  position:absolute;
+  left:760px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-20 {
+  position:absolute;
+  left:800px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-21 {
+  position:absolute;
+  left:840px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-22 {
+  position:absolute;
+  left:880px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-23 {
+  position:absolute;
+  left:920px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-24 {
+  position:absolute;
+  left:960px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-25 {
+  position:absolute;
+  left:1000px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-26 {
+  position:absolute;
+  left:1040px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-27 {
+  position:absolute;
+  left:1080px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-28 {
+  position:absolute;
+  left:1120px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-29 {
+  position:absolute;
+  left:1160px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-30 {
+  position:absolute;
+  left:1200px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-31 {
+  position:absolute;
+  left:1240px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-32 {
+  position:absolute;
+  left:1280px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-33 {
+  position:absolute;
+  left:1320px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__v-34 {
+  position:absolute;
+  left:1360px;
+  top:0;
+  width:1px;
+  height:2662px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-1 {
+  position:absolute;
+  left:0;
+  top:40px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-2 {
+  position:absolute;
+  left:0;
+  top:80px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-3 {
+  position:absolute;
+  left:0;
+  top:120px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-4 {
+  position:absolute;
+  left:0;
+  top:160px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-5 {
+  position:absolute;
+  left:0;
+  top:200px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-6 {
+  position:absolute;
+  left:0;
+  top:240px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-7 {
+  position:absolute;
+  left:0;
+  top:280px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-8 {
+  position:absolute;
+  left:0;
+  top:320px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-9 {
+  position:absolute;
+  left:0;
+  top:360px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-10 {
+  position:absolute;
+  left:0;
+  top:400px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-11 {
+  position:absolute;
+  left:0;
+  top:440px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-12 {
+  position:absolute;
+  left:0;
+  top:480px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-13 {
+  position:absolute;
+  left:0;
+  top:520px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-14 {
+  position:absolute;
+  left:0;
+  top:560px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-15 {
+  position:absolute;
+  left:0;
+  top:600px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-16 {
+  position:absolute;
+  left:0;
+  top:640px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-17 {
+  position:absolute;
+  left:0;
+  top:680px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-18 {
+  position:absolute;
+  left:0;
+  top:720px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-19 {
+  position:absolute;
+  left:0;
+  top:760px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-20 {
+  position:absolute;
+  left:0;
+  top:800px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-21 {
+  position:absolute;
+  left:0;
+  top:840px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-22 {
+  position:absolute;
+  left:0;
+  top:880px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-23 {
+  position:absolute;
+  left:0;
+  top:920px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-24 {
+  position:absolute;
+  left:0;
+  top:960px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-25 {
+  position:absolute;
+  left:0;
+  top:1000px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-26 {
+  position:absolute;
+  left:0;
+  top:1040px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-27 {
+  position:absolute;
+  left:0;
+  top:1080px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-28 {
+  position:absolute;
+  left:0;
+  top:1120px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-29 {
+  position:absolute;
+  left:0;
+  top:1160px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-30 {
+  position:absolute;
+  left:0;
+  top:1200px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-31 {
+  position:absolute;
+  left:0;
+  top:1240px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-32 {
+  position:absolute;
+  left:0;
+  top:1280px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-33 {
+  position:absolute;
+  left:0;
+  top:1320px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-34 {
+  position:absolute;
+  left:0;
+  top:1360px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-35 {
+  position:absolute;
+  left:0;
+  top:1400px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-36 {
+  position:absolute;
+  left:0;
+  top:1440px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-37 {
+  position:absolute;
+  left:0;
+  top:1480px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-38 {
+  position:absolute;
+  left:0;
+  top:1520px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-39 {
+  position:absolute;
+  left:0;
+  top:1560px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-40 {
+  position:absolute;
+  left:0;
+  top:1600px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-41 {
+  position:absolute;
+  left:0;
+  top:1640px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-42 {
+  position:absolute;
+  left:0;
+  top:1680px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-43 {
+  position:absolute;
+  left:0;
+  top:1720px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-44 {
+  position:absolute;
+  left:0;
+  top:1760px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-45 {
+  position:absolute;
+  left:0;
+  top:1800px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-46 {
+  position:absolute;
+  left:0;
+  top:1840px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-47 {
+  position:absolute;
+  left:0;
+  top:1880px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-48 {
+  position:absolute;
+  left:0;
+  top:1920px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-49 {
+  position:absolute;
+  left:0;
+  top:1960px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-50 {
+  position:absolute;
+  left:0;
+  top:2000px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-51 {
+  position:absolute;
+  left:0;
+  top:2040px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-52 {
+  position:absolute;
+  left:0;
+  top:2080px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-53 {
+  position:absolute;
+  left:0;
+  top:2120px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-54 {
+  position:absolute;
+  left:0;
+  top:2160px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-55 {
+  position:absolute;
+  left:0;
+  top:2200px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-56 {
+  position:absolute;
+  left:0;
+  top:2240px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-57 {
+  position:absolute;
+  left:0;
+  top:2280px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-58 {
+  position:absolute;
+  left:0;
+  top:2320px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-59 {
+  position:absolute;
+  left:0;
+  top:2360px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-60 {
+  position:absolute;
+  left:0;
+  top:2400px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-61 {
+  position:absolute;
+  left:0;
+  top:2440px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-62 {
+  position:absolute;
+  left:0;
+  top:2480px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-63 {
+  position:absolute;
+  left:0;
+  top:2520px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-64 {
+  position:absolute;
+  left:0;
+  top:2560px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-65 {
+  position:absolute;
+  left:0;
+  top:2600px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__h-66 {
+  position:absolute;
+  left:0;
+  top:2640px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditexemple__bloc-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:2662px;
+}
+
+.bureauauditauditexemple__bloc-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:2662px;
+}
+
+.bureauauditauditexemple__bloc-5 {
+  position:absolute;
+  left:80px;
+  top:88px;
+  width:1240px;
+  height:416px;
+}
+
+.bureauauditauditexemple__bloc-6 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:416px;
+}
+
+.bureauauditauditexemple__feuille-1 {
+  position:absolute;
+  left:-4.29px;
+  top:5.16px;
+  width:490px;
+  height:416px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+  transform:rotate(-1.2deg);
+}
+
+.bureauauditauditexemple__bloc-7 {
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:458px;
+  height:384px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditexemple__le-parcours-en-un-coup-d-il-1 {
+  position:absolute;
+  left:41px;
+  top:45px;
+  width:376px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-align:center;
+  text-transform:uppercase;
+  color:var(--marque-rose);
+}
+
+.bureauauditauditexemple__bloc-8 {
+  position:absolute;
+  left:41px;
+  top:83px;
+  width:376px;
+  height:73px;
+}
+
+.bureauauditauditexemple__filet-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:376px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditexemple__texte-1 {
+  position:absolute;
+  left:0;
+  top:22px;
+  width:30px;
+  height:30px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__x-1 {
+  position:absolute;
+  left:8.5px;
+  top:27.7px;
+  width:13px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:700;
+  line-height:15px;
+  color:#1f7a45;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloc-9 {
+  position:absolute;
+  left:46px;
+  top:16px;
+  width:137px;
+  height:42px;
+}
+
+.bureauauditauditexemple__1-choisir-un-plat-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:137px;
+  font-family:var(--font-sans);
+  font-size:18px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__ca-marche-bien-1 {
+  position:absolute;
+  left:0;
+  top:24px;
+  width:101px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloc-10 {
+  position:absolute;
+  left:41px;
+  top:156px;
+  width:376px;
+  height:73px;
+}
+
+.bureauauditauditexemple__filet-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:376px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditexemple__texte-2 {
+  position:absolute;
+  left:0;
+  top:22px;
+  width:30px;
+  height:30px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__x-2 {
+  position:absolute;
+  left:8.8px;
+  top:27.7px;
+  width:13px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:700;
+  line-height:15px;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloc-11 {
+  position:absolute;
+  left:46px;
+  top:16px;
+  width:187px;
+  height:42px;
+}
+
+.bureauauditauditexemple__2-donner-son-adresse-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:187px;
+  font-family:var(--font-sans);
+  font-size:18px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloquant-1 {
+  position:absolute;
+  left:0;
+  top:24px;
+  width:59px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloc-12 {
+  position:absolute;
+  left:41px;
+  top:229px;
+  width:376px;
+  height:73px;
+}
+
+.bureauauditauditexemple__filet-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:376px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditexemple__texte-3 {
+  position:absolute;
+  left:0;
+  top:22px;
+  width:30px;
+  height:30px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__x-3 {
+  position:absolute;
+  left:12.9px;
+  top:27.8px;
+  width:5px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:700;
+  line-height:15px;
+  color:#b26a00;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloc-13 {
+  position:absolute;
+  left:46px;
+  top:16px;
+  width:183px;
+  height:42px;
+}
+
+.bureauauditauditexemple__3-laisser-son-numero-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:183px;
+  font-family:var(--font-sans);
+  font-size:18px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__important-1 {
+  position:absolute;
+  left:0;
+  top:24px;
+  width:65px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__point-fort-le-plat-et-son-pr-1 {
+  position:absolute;
+  left:41px;
+  top:316px;
+  width:347px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22.5px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__ruban-1 {
+  position:absolute;
+  left:196.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditexemple__bloc-14 {
+  position:absolute;
+  left:554px;
+  top:0;
+  width:686px;
+  height:374px;
+}
+
+.bureauauditauditexemple__feuille-2 {
+  position:absolute;
+  left:3.19px;
+  top:12.03px;
+  width:686px;
+  height:356px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+  transform:rotate(1deg);
+}
+
+.bureauauditauditexemple__bloc-15 {
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:654px;
+  height:324px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditexemple__le-resume-1 {
+  position:absolute;
+  left:49px;
+  top:45px;
+  width:100px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__la-commande-risque-de-s-arre-1 {
+  position:absolute;
+  left:49px;
+  top:79px;
+  width:556px;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:49.7px;
+  letter-spacing:-0.9px;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__bloc-16 {
+  position:absolute;
+  left:48.5px;
+  top:188.5px;
+  overflow:hidden;
+  width:131px;
+  height:17px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__application-de-commande-de-r-2 {
+  position:absolute;
+  left:49px;
+  top:222px;
+  width:556px;
+  font-family:var(--font-sans);
+  font-size:19px;
+  font-weight:400;
+  line-height:28.5px;
+  color:#4a4050;
+}
+
+.bureauauditauditexemple__ruban-2 {
+  position:absolute;
+  left:294.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditexemple__bloc-17 {
+  position:absolute;
+  left:80px;
+  top:576px;
+  width:1240px;
+  height:707px;
+}
+
+.bureauauditauditexemple__feuille-3 {
+  position:absolute;
+  left:-3.65px;
+  top:6.55px;
+  width:1240px;
+  height:707px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+  transform:rotate(-0.6deg);
+}
+
+.bureauauditauditexemple__bloc-18 {
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:1208px;
+  height:675px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditexemple__bloc-19 {
+  position:absolute;
+  left:61px;
+  top:57px;
+  width:1086px;
+  height:561px;
+}
+
+.bureauauditauditexemple__bloc-20 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:346px;
+  height:561px;
+}
+
+.bureauauditauditexemple__probleme-1-bloquant-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:159px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__le-bouton-est-cache-1 {
+  position:absolute;
+  left:0;
+  top:30px;
+  width:346px;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:49.7px;
+  letter-spacing:-0.9px;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__bloc-21 {
+  position:absolute;
+  left:0;
+  top:141px;
+  overflow:hidden;
+  width:111px;
+  height:16px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__quand-on-ecrit-son-adresse-l-1 {
+  position:absolute;
+  left:0;
+  top:171px;
+  width:346px;
+  font-family:var(--font-sans);
+  font-size:19px;
+  font-weight:400;
+  line-height:28.5px;
+  color:#4a4050;
+}
+
+.bureauauditauditexemple__bloc-22 {
+  position:absolute;
+  left:0;
+  top:250px;
+  width:346px;
+  height:98px;
+}
+
+.bureauauditauditexemple__pourquoi-c-est-un-probleme-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:186px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__la-personne-ne-voit-plus-com-1 {
+  position:absolute;
+  left:0;
+  top:21px;
+  width:346px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:25.5px;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__bloc-23 {
+  position:absolute;
+  left:0;
+  top:370px;
+  width:346px;
+  height:72px;
+}
+
+.bureauauditauditexemple__notre-conseil-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:93px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__garder-continuer-visible-1 {
+  position:absolute;
+  left:0;
+  top:21px;
+  width:346px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:25.5px;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__bloc-24 {
+  position:absolute;
+  left:0;
+  top:464px;
+  width:346px;
+  height:98px;
+}
+
+.bureauauditauditexemple__pour-vos-developpeurs-c-est-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:309px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__sur-un-petit-telephone-clavi-1 {
+  position:absolute;
+  left:0;
+  top:21px;
+  width:346px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:25.5px;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__bloc-25 {
+  position:absolute;
+  left:394px;
+  top:27px;
+  width:692px;
+  height:508px;
+}
+
+.bureauauditauditexemple__bloc-26 {
+  position:absolute;
+  left:44.22px;
+  top:5.07px;
+  width:282px;
+  height:508px;
+  transform:rotate(-2deg);
+}
+
+.bureauauditauditexemple__feuille-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:282px;
+  height:508px;
+  background:var(--mobile-v2-gris-fond);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+}
+
+.bureauauditauditexemple__avant-1 {
+  position:absolute;
+  left:16px;
+  top:20px;
+  width:250px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-align:center;
+  text-transform:uppercase;
+  color:var(--marque-rose);
+}
+
+.bureauauditauditexemple__telephone-b1-1 {
+  position:absolute;
+  left:16px;
+  top:50px;
+  width:250px;
+  height:440px;
+  background:var(--neutres-surface);
+  border-radius:34px;
+  box-shadow:inset 0 0 0 5px var(--neutres-encre), 0 7.7px 24px -8.4px rgb(28 18 32 / 0.14);
+}
+
+.bureauauditauditexemple__entete-1 {
+  position:absolute;
+  left:19px;
+  top:27px;
+  width:212px;
+  height:14px;
+}
+
+.bureauauditauditexemple__votre-commande-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:97px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:600;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__etape-2-sur-3-1 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:65px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__progression-1 {
+  position:absolute;
+  left:19px;
+  top:49px;
+  width:212px;
+  height:3px;
+  background:#eceaf1;
+  border-radius:2px;
+}
+
+.bureauauditauditexemple__barre-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:140px;
+  height:3px;
+  background:var(--neutres-encre);
+  border-radius:2px;
+}
+
+.bureauauditauditexemple__ligne-produit-1 {
+  position:absolute;
+  left:19px;
+  top:64px;
+  width:212px;
+  height:30px;
+  background:var(--mobile-v2-gris-fond);
+  border-radius:8px;
+}
+
+.bureauauditauditexemple__thieboudienne-1-1 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:92px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__2-500-fcfa-1 {
+  position:absolute;
+  left:142px;
+  top:8px;
+  width:60px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__adresse-de-livraison-1 {
+  position:absolute;
+  left:19px;
+  top:108px;
+  width:92px;
+  font-family:var(--font-sans);
+  font-size:10px;
+  font-weight:400;
+  line-height:13px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__champ-1 {
+  position:absolute;
+  left:19px;
+  top:125px;
+  width:212px;
+  height:32px;
+  border-radius:8px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditexemple__rue-10-porte-24-1 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:83px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__cadre-erreur-1 {
+  position:absolute;
+  left:19px;
+  top:177px;
+  width:212px;
+  height:131px;
+  border-radius:10px;
+  box-shadow:inset 0 0 0 1px var(--marque-rose);
+}
+
+.bureauauditauditexemple__continuer-est-dessous-1 {
+  position:absolute;
+  left:9px;
+  top:9px;
+  width:194px;
+  font-family:var(--font-sans);
+  font-size:10px;
+  font-weight:400;
+  line-height:13px;
+  text-align:center;
+  color:var(--marque-rose);
+}
+
+.bureauauditauditexemple__clavier-1 {
+  position:absolute;
+  left:9px;
+  top:28px;
+  width:194px;
+  height:94px;
+  background:#d1d3d9;
+  border-radius:10px;
+}
+
+.bureauauditauditexemple__rangee-1 {
+  position:absolute;
+  left:4px;
+  top:10px;
+  width:186px;
+  height:22px;
+}
+
+.bureauauditauditexemple__touche-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__a-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-2 {
+  position:absolute;
+  left:19px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__z-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-3 {
+  position:absolute;
+  left:38px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__e-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-4 {
+  position:absolute;
+  left:57px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__r-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-5 {
+  position:absolute;
+  left:76px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__t-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-6 {
+  position:absolute;
+  left:95px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__y-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-7 {
+  position:absolute;
+  left:114px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__u-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-8 {
+  position:absolute;
+  left:133px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__i-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:3px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-9 {
+  position:absolute;
+  left:152px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__o-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:8px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-10 {
+  position:absolute;
+  left:171px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__p-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__rangee-2 {
+  position:absolute;
+  left:4px;
+  top:37px;
+  width:186px;
+  height:22px;
+}
+
+.bureauauditauditexemple__touche-11 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__q-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:8px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-12 {
+  position:absolute;
+  left:19px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__s-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-13 {
+  position:absolute;
+  left:38px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__d-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-14 {
+  position:absolute;
+  left:57px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__f-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-15 {
+  position:absolute;
+  left:76px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__g-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-16 {
+  position:absolute;
+  left:95px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__h-67 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-17 {
+  position:absolute;
+  left:114px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__j-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:5px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-18 {
+  position:absolute;
+  left:133px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__k-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-19 {
+  position:absolute;
+  left:152px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__l-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-20 {
+  position:absolute;
+  left:171px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__m-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:9px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__rangee-3 {
+  position:absolute;
+  left:4px;
+  top:64px;
+  width:186px;
+  height:22px;
+}
+
+.bureauauditauditexemple__touche-21 {
+  position:absolute;
+  left:32px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__w-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:10px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-22 {
+  position:absolute;
+  left:51px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__x-4 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-23 {
+  position:absolute;
+  left:70px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__c-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-24 {
+  position:absolute;
+  left:89px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__v-35 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-25 {
+  position:absolute;
+  left:108px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__b-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-26 {
+  position:absolute;
+  left:127px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__n-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__ruban-3 {
+  position:absolute;
+  left:92.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditexemple__bloc-27 {
+  position:absolute;
+  left:364.14px;
+  top:-3.83px;
+  width:282px;
+  height:508px;
+  transform:rotate(1.6deg);
+}
+
+.bureauauditauditexemple__feuille-5 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:282px;
+  height:508px;
+  background:var(--mobile-v2-gris-fond);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+}
+
+.bureauauditauditexemple__apres-1 {
+  position:absolute;
+  left:16px;
+  top:20px;
+  width:250px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-align:center;
+  text-transform:uppercase;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__telephone-a1-1 {
+  position:absolute;
+  left:16px;
+  top:50px;
+  width:250px;
+  height:440px;
+  background:var(--neutres-surface);
+  border-radius:34px;
+  box-shadow:inset 0 0 0 5px var(--neutres-encre), 0 7.7px 24px -8.4px rgb(28 18 32 / 0.14);
+}
+
+.bureauauditauditexemple__entete-2 {
+  position:absolute;
+  left:19px;
+  top:27px;
+  width:212px;
+  height:14px;
+}
+
+.bureauauditauditexemple__votre-commande-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:97px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:600;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__etape-2-sur-3-2 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:65px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__progression-2 {
+  position:absolute;
+  left:19px;
+  top:49px;
+  width:212px;
+  height:3px;
+  background:#eceaf1;
+  border-radius:2px;
+}
+
+.bureauauditauditexemple__barre-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:140px;
+  height:3px;
+  background:var(--neutres-encre);
+  border-radius:2px;
+}
+
+.bureauauditauditexemple__ligne-produit-2 {
+  position:absolute;
+  left:19px;
+  top:64px;
+  width:212px;
+  height:30px;
+  background:var(--mobile-v2-gris-fond);
+  border-radius:8px;
+}
+
+.bureauauditauditexemple__thieboudienne-1-2 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:92px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__2-500-fcfa-2 {
+  position:absolute;
+  left:142px;
+  top:8px;
+  width:60px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__adresse-de-livraison-2 {
+  position:absolute;
+  left:19px;
+  top:108px;
+  width:92px;
+  font-family:var(--font-sans);
+  font-size:10px;
+  font-weight:400;
+  line-height:13px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__champ-2 {
+  position:absolute;
+  left:19px;
+  top:125px;
+  width:212px;
+  height:32px;
+  border-radius:8px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditexemple__rue-10-porte-24-2 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:83px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__continuer-1 {
+  position:absolute;
+  left:19px;
+  top:177px;
+  width:212px;
+  height:33px;
+  background:var(--marque-rose);
+  border-radius:999px;
+}
+
+.bureauauditauditexemple__continuer-2 {
+  position:absolute;
+  left:9px;
+  top:9px;
+  width:194px;
+  font-family:var(--font-sans);
+  font-size:12px;
+  font-weight:600;
+  line-height:15px;
+  text-align:center;
+  color:var(--neutres-surface);
+}
+
+.bureauauditauditexemple__clavier-2 {
+  position:absolute;
+  left:19px;
+  top:218px;
+  width:212px;
+  height:94px;
+  background:#d1d3d9;
+  border-radius:10px;
+}
+
+.bureauauditauditexemple__rangee-4 {
+  position:absolute;
+  left:4px;
+  top:10px;
+  width:204px;
+  height:22px;
+}
+
+.bureauauditauditexemple__touche-27 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__a-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-28 {
+  position:absolute;
+  left:21px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__z-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-29 {
+  position:absolute;
+  left:42px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__e-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-30 {
+  position:absolute;
+  left:63px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__r-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-31 {
+  position:absolute;
+  left:84px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__t-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-32 {
+  position:absolute;
+  left:105px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__y-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-33 {
+  position:absolute;
+  left:126px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__u-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-34 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__i-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:3px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-35 {
+  position:absolute;
+  left:168px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__o-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:8px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-36 {
+  position:absolute;
+  left:189px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__p-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__rangee-5 {
+  position:absolute;
+  left:4px;
+  top:37px;
+  width:204px;
+  height:22px;
+}
+
+.bureauauditauditexemple__touche-37 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__q-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:8px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-38 {
+  position:absolute;
+  left:21px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__s-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-39 {
+  position:absolute;
+  left:42px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__d-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-40 {
+  position:absolute;
+  left:63px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__f-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-41 {
+  position:absolute;
+  left:84px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__g-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-42 {
+  position:absolute;
+  left:105px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__h-68 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-43 {
+  position:absolute;
+  left:126px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__j-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:5px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-44 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__k-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-45 {
+  position:absolute;
+  left:168px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__l-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-46 {
+  position:absolute;
+  left:189px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__m-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:9px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__rangee-6 {
+  position:absolute;
+  left:4px;
+  top:64px;
+  width:204px;
+  height:22px;
+}
+
+.bureauauditauditexemple__touche-47 {
+  position:absolute;
+  left:41px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__w-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:10px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-48 {
+  position:absolute;
+  left:62px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__x-5 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-49 {
+  position:absolute;
+  left:83px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__c-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-50 {
+  position:absolute;
+  left:104px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__v-36 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-51 {
+  position:absolute;
+  left:125px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__b-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__touche-52 {
+  position:absolute;
+  left:146px;
+  top:0;
+  width:17px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditexemple__n-2 {
+  position:absolute;
+  left:5px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__ruban-4 {
+  position:absolute;
+  left:92.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditexemple__ruban-5 {
+  position:absolute;
+  left:174.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditexemple__ruban-6 {
+  position:absolute;
+  left:970.62px;
+  top:-17.94px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(6deg);
+}
+
+.bureauauditauditexemple__bloc-28 {
+  position:absolute;
+  left:80px;
+  top:1355px;
+  width:1240px;
+  height:656px;
+}
+
+.bureauauditauditexemple__feuille-6 {
+  position:absolute;
+  left:3.51px;
+  top:-6.48px;
+  width:1240px;
+  height:656px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+  transform:rotate(0.6deg);
+}
+
+.bureauauditauditexemple__bloc-29 {
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:1208px;
+  height:624px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditexemple__bloc-30 {
+  position:absolute;
+  left:61px;
+  top:57px;
+  width:1086px;
+  height:510px;
+}
+
+.bureauauditauditexemple__bloc-31 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:346px;
+  height:510px;
+}
+
+.bureauauditauditexemple__probleme-2-important-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:166px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__le-prix-arrive-trop-tard-1 {
+  position:absolute;
+  left:0;
+  top:30px;
+  width:346px;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:49.7px;
+  letter-spacing:-0.9px;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__bloc-32 {
+  position:absolute;
+  left:0;
+  top:141px;
+  overflow:hidden;
+  width:111px;
+  height:16px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__on-demande-le-numero-avant-d-1 {
+  position:absolute;
+  left:0;
+  top:171px;
+  width:346px;
+  font-family:var(--font-sans);
+  font-size:19px;
+  font-weight:400;
+  line-height:28.5px;
+  color:#4a4050;
+}
+
+.bureauauditauditexemple__bloc-33 {
+  position:absolute;
+  left:0;
+  top:250px;
+  width:346px;
+  height:72px;
+}
+
+.bureauauditauditexemple__pourquoi-c-est-un-probleme-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:186px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__la-personne-ne-sait-pas-comb-1 {
+  position:absolute;
+  left:0;
+  top:21px;
+  width:346px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:25.5px;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__bloc-34 {
+  position:absolute;
+  left:0;
+  top:344px;
+  width:346px;
+  height:72px;
+}
+
+.bureauauditauditexemple__notre-conseil-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:93px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__afficher-la-livraison-et-le--1 {
+  position:absolute;
+  left:0;
+  top:21px;
+  width:346px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:25.5px;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__bloc-35 {
+  position:absolute;
+  left:0;
+  top:438px;
+  width:346px;
+  height:72px;
+}
+
+.bureauauditauditexemple__pour-vos-developpeurs-c-est-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:309px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__le-total-livraison-comprise-1 {
+  position:absolute;
+  left:0;
+  top:21px;
+  width:346px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:25.5px;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__bloc-36 {
+  position:absolute;
+  left:394px;
+  top:1px;
+  width:692px;
+  height:508px;
+}
+
+.bureauauditauditexemple__bloc-37 {
+  position:absolute;
+  left:44.22px;
+  top:5.07px;
+  width:282px;
+  height:508px;
+  transform:rotate(-2deg);
+}
+
+.bureauauditauditexemple__feuille-7 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:282px;
+  height:508px;
+  background:var(--mobile-v2-gris-fond);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+}
+
+.bureauauditauditexemple__avant-2 {
+  position:absolute;
+  left:16px;
+  top:20px;
+  width:250px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-align:center;
+  text-transform:uppercase;
+  color:var(--marque-rose);
+}
+
+.bureauauditauditexemple__telephone-b2-1 {
+  position:absolute;
+  left:16px;
+  top:50px;
+  width:250px;
+  height:440px;
+  background:var(--neutres-surface);
+  border-radius:34px;
+  box-shadow:inset 0 0 0 5px var(--neutres-encre), 0 7.7px 24px -8.4px rgb(28 18 32 / 0.14);
+}
+
+.bureauauditauditexemple__entete-3 {
+  position:absolute;
+  left:19px;
+  top:27px;
+  width:212px;
+  height:14px;
+}
+
+.bureauauditauditexemple__votre-commande-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:97px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:600;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__etape-3-sur-3-1 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:65px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__progression-3 {
+  position:absolute;
+  left:19px;
+  top:49px;
+  width:212px;
+  height:3px;
+  background:#eceaf1;
+  border-radius:2px;
+}
+
+.bureauauditauditexemple__barre-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:212px;
+  height:3px;
+  background:var(--neutres-encre);
+  border-radius:2px;
+}
+
+.bureauauditauditexemple__ligne-produit-3 {
+  position:absolute;
+  left:19px;
+  top:64px;
+  width:212px;
+  height:30px;
+  background:var(--mobile-v2-gris-fond);
+  border-radius:8px;
+}
+
+.bureauauditauditexemple__thieboudienne-1-3 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:92px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__2-500-fcfa-3 {
+  position:absolute;
+  left:142px;
+  top:8px;
+  width:60px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__prenom-1 {
+  position:absolute;
+  left:19px;
+  top:108px;
+  width:37px;
+  font-family:var(--font-sans);
+  font-size:10px;
+  font-weight:400;
+  line-height:13px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__champ-3 {
+  position:absolute;
+  left:19px;
+  top:125px;
+  width:212px;
+  height:32px;
+  border-radius:8px;
+  box-shadow:inset 0 0 0 1px #b9b4c0;
+}
+
+.bureauauditauditexemple__awa-1 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:22px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__numero-de-telephone-1 {
+  position:absolute;
+  left:19px;
+  top:167px;
+  width:101px;
+  font-family:var(--font-sans);
+  font-size:10px;
+  font-weight:400;
+  line-height:13px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__champ-4 {
+  position:absolute;
+  left:19px;
+  top:184px;
+  width:212px;
+  height:32px;
+  border-radius:8px;
+  box-shadow:inset 0 0 0 1px #b9b4c0;
+}
+
+.bureauauditauditexemple__77-000-00-00-1 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:71px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__cadre-erreur-2 {
+  position:absolute;
+  left:19px;
+  top:228px;
+  width:212px;
+  height:32px;
+  border-radius:8px;
+  box-shadow:inset 0 0 0 1px var(--marque-rose);
+}
+
+.bureauauditauditexemple__livraison-affichee-a-la-fin-1 {
+  position:absolute;
+  left:11px;
+  top:9px;
+  width:123px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__total-1 {
+  position:absolute;
+  left:167px;
+  top:9px;
+  width:35px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:700;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__continuer-3 {
+  position:absolute;
+  left:19px;
+  top:274px;
+  width:212px;
+  height:33px;
+  background:var(--marque-rose);
+  border-radius:999px;
+}
+
+.bureauauditauditexemple__continuer-4 {
+  position:absolute;
+  left:9px;
+  top:9px;
+  width:194px;
+  font-family:var(--font-sans);
+  font-size:12px;
+  font-weight:600;
+  line-height:15px;
+  text-align:center;
+  color:var(--neutres-surface);
+}
+
+.bureauauditauditexemple__ruban-7 {
+  position:absolute;
+  left:92.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditexemple__bloc-38 {
+  position:absolute;
+  left:364.14px;
+  top:-3.83px;
+  width:282px;
+  height:508px;
+  transform:rotate(1.6deg);
+}
+
+.bureauauditauditexemple__feuille-8 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:282px;
+  height:508px;
+  background:var(--mobile-v2-gris-fond);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+}
+
+.bureauauditauditexemple__apres-2 {
+  position:absolute;
+  left:16px;
+  top:20px;
+  width:250px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-align:center;
+  text-transform:uppercase;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__telephone-a2-1 {
+  position:absolute;
+  left:16px;
+  top:50px;
+  width:250px;
+  height:440px;
+  background:var(--neutres-surface);
+  border-radius:34px;
+  box-shadow:inset 0 0 0 5px var(--neutres-encre), 0 7.7px 24px -8.4px rgb(28 18 32 / 0.14);
+}
+
+.bureauauditauditexemple__entete-4 {
+  position:absolute;
+  left:19px;
+  top:27px;
+  width:212px;
+  height:14px;
+}
+
+.bureauauditauditexemple__votre-commande-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:97px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:600;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__etape-3-sur-3-2 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:65px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__progression-4 {
+  position:absolute;
+  left:19px;
+  top:49px;
+  width:212px;
+  height:3px;
+  background:#eceaf1;
+  border-radius:2px;
+}
+
+.bureauauditauditexemple__barre-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:212px;
+  height:3px;
+  background:var(--neutres-encre);
+  border-radius:2px;
+}
+
+.bureauauditauditexemple__ligne-produit-4 {
+  position:absolute;
+  left:19px;
+  top:64px;
+  width:212px;
+  height:30px;
+  background:var(--mobile-v2-gris-fond);
+  border-radius:8px;
+}
+
+.bureauauditauditexemple__thieboudienne-1-4 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:92px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__2-500-fcfa-4 {
+  position:absolute;
+  left:142px;
+  top:8px;
+  width:60px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__ligne-1 {
+  position:absolute;
+  left:19px;
+  top:104px;
+  width:212px;
+  height:14px;
+}
+
+.bureauauditauditexemple__livraison-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:46px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__comprise-1 {
+  position:absolute;
+  left:165px;
+  top:0;
+  width:48px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__ligne-total-1 {
+  position:absolute;
+  left:19px;
+  top:126px;
+  width:212px;
+  height:16px;
+}
+
+.bureauauditauditexemple__total-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:32px;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:700;
+  line-height:17px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__2-500-fcfa-5 {
+  position:absolute;
+  left:141px;
+  top:0;
+  width:72px;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:700;
+  line-height:17px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__prenom-2 {
+  position:absolute;
+  left:19px;
+  top:156px;
+  width:37px;
+  font-family:var(--font-sans);
+  font-size:10px;
+  font-weight:400;
+  line-height:13px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__champ-5 {
+  position:absolute;
+  left:19px;
+  top:173px;
+  width:212px;
+  height:32px;
+  border-radius:8px;
+  box-shadow:inset 0 0 0 1px #b9b4c0;
+}
+
+.bureauauditauditexemple__awa-2 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:22px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__numero-de-telephone-2 {
+  position:absolute;
+  left:19px;
+  top:215px;
+  width:101px;
+  font-family:var(--font-sans);
+  font-size:10px;
+  font-weight:400;
+  line-height:13px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__champ-6 {
+  position:absolute;
+  left:19px;
+  top:232px;
+  width:212px;
+  height:32px;
+  border-radius:8px;
+  box-shadow:inset 0 0 0 1px #b9b4c0;
+}
+
+.bureauauditauditexemple__77-000-00-00-2 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:71px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__continuer-5 {
+  position:absolute;
+  left:19px;
+  top:278px;
+  width:212px;
+  height:33px;
+  background:var(--marque-rose);
+  border-radius:999px;
+}
+
+.bureauauditauditexemple__continuer-6 {
+  position:absolute;
+  left:9px;
+  top:9px;
+  width:194px;
+  font-family:var(--font-sans);
+  font-size:12px;
+  font-weight:600;
+  line-height:15px;
+  text-align:center;
+  color:var(--neutres-surface);
+}
+
+.bureauauditauditexemple__ruban-8 {
+  position:absolute;
+  left:92.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditexemple__ruban-9 {
+  position:absolute;
+  left:174.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditexemple__ruban-10 {
+  position:absolute;
+  left:970.62px;
+  top:-17.94px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(6deg);
+}
+
+.bureauauditauditexemple__bloc-39 {
+  position:absolute;
+  left:80px;
+  top:2083px;
+  width:1240px;
+  height:507px;
+}
+
+.bureauauditauditexemple__bloc-40 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:507px;
+}
+
+.bureauauditauditexemple__bloc-41 {
+  position:absolute;
+  left:6.26px;
+  top:-5.9px;
+  width:490px;
+  height:507px;
+  transform:rotate(1.4deg);
+}
+
+.bureauauditauditexemple__ticket-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:507px;
+}
+
+.bureauauditauditexemple__corps-du-ticket-1 {
+  position:absolute;
+  left:-30.5px;
+  top:-15.7px;
+  width:551px;
+  height:567px;
+  flex-shrink:0;
+  display:block;
+  transform:rotate(-1.4deg);
+}
+
+.bureauauditauditexemple__bloc-42 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:479px;
+}
+
+.bureauauditauditexemple__bloc-43 {
+  position:absolute;
+  left:30px;
+  top:32px;
+  width:430px;
+  height:74px;
+}
+
+.bureauauditauditexemple__pointilles-1 {
+  position:absolute;
+  left:0;
+  top:67.5px;
+  width:430px;
+  height:12px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__aira-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  font-family:var(--font-serif);
+  font-size:26px;
+  font-weight:500;
+  line-height:35px;
+  letter-spacing:-0.5px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditexemple__plan-d-action-1 {
+  position:absolute;
+  left:0;
+  top:41px;
+  width:430px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-align:center;
+  text-transform:uppercase;
+  color:#6e6878;
+}
+
+.bureauauditauditexemple__bloc-44 {
+  position:absolute;
+  left:30px;
+  top:106px;
+  width:430px;
+  height:365px;
+}
+
+.bureauauditauditexemple__votre-plan-d-action-1 {
+  position:absolute;
+  left:0;
+  top:22px;
+  width:325px;
+  font-family:var(--font-serif);
+  font-size:34px;
+  font-weight:400;
+  line-height:36.7px;
+  letter-spacing:-0.7px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloc-45 {
+  position:absolute;
+  left:0;
+  top:67px;
+  width:430px;
+  height:111px;
+}
+
+.bureauauditauditexemple__filet-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditexemple__1-1 {
+  position:absolute;
+  left:0;
+  top:17px;
+  width:13px;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:59px;
+  letter-spacing:-0.9px;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloc-46 {
+  position:absolute;
+  left:39px;
+  top:52px;
+  width:258px;
+  height:43px;
+}
+
+.bureauauditauditexemple__a-corriger-en-premier-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:146px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__garder-continuer-visible-2 {
+  position:absolute;
+  left:0;
+  top:19px;
+  width:258px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloc-47 {
+  position:absolute;
+  left:0;
+  top:178px;
+  width:430px;
+  height:111px;
+}
+
+.bureauauditauditexemple__filet-5 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditexemple__2-1 {
+  position:absolute;
+  left:0;
+  top:17px;
+  width:21px;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:59px;
+  letter-spacing:-0.9px;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloc-48 {
+  position:absolute;
+  left:50px;
+  top:52px;
+  width:220px;
+  height:43px;
+}
+
+.bureauauditauditexemple__ensuite-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:50px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-transform:uppercase;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__montrer-le-total-plus-tot-1 {
+  position:absolute;
+  left:0;
+  top:19px;
+  width:220px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:600;
+  line-height:24px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloc-49 {
+  position:absolute;
+  left:0;
+  top:289px;
+  width:430px;
+  height:53px;
+}
+
+.bureauauditauditexemple__filet-6 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditexemple__comment-nous-avons-juge-1 {
+  position:absolute;
+  left:0;
+  top:17px;
+  width:212px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__x-6 {
+  position:absolute;
+  left:421px;
+  top:17px;
+  width:10px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__c-est-notre-avis-pas-un-test-1 {
+  position:absolute;
+  left:0;
+  top:344px;
+  width:308px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:21px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__ruban-11 {
+  position:absolute;
+  left:196.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditexemple__bloc-50 {
+  position:absolute;
+  left:554px;
+  top:0;
+  width:686px;
+  height:302px;
+}
+
+.bureauauditauditexemple__feuille-9 {
+  position:absolute;
+  left:-2.34px;
+  top:32.03px;
+  width:686px;
+  height:276px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+  transform:rotate(-1deg);
+}
+
+.bureauauditauditexemple__bloc-51 {
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:654px;
+  height:244px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditexemple__et-sur-votre-produit-1 {
+  position:absolute;
+  left:49px;
+  top:45px;
+  width:330px;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:47.5px;
+  letter-spacing:-0.9px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__bloc-52 {
+  position:absolute;
+  left:49px;
+  top:105px;
+  overflow:hidden;
+  width:111px;
+  height:16px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__bloc-53 {
+  position:absolute;
+  left:49px;
+  top:145px;
+  width:556px;
+  height:54px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditexemple__bouton-rose-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:556px;
+  height:54px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--marque-rose);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+}
+
+.bureauauditauditexemple__bouton-1 {
+  width:276px;
+  max-width:100%;
+  flex-shrink:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:var(--neutres-surface);
+}
+
+.bureauauditauditexemple__ruban-12 {
+  position:absolute;
+  left:294.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditexemple__entete-table-1 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:103px;
+}
+
+.bureauauditauditexemple__lien-1 {
+  position:absolute;
+  left:48px;
+  top:36px;
+  width:101px;
+  height:32px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditexemple__icone-aira-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:30px;
+  height:30px;
+  overflow:hidden;
+}
+
+.bureauauditauditexemple__group-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+}
+
+.bureauauditauditexemple__vector-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__group-2 {
+  position:absolute;
+  left:6.03px;
+  top:6.19px;
+  width:17.95px;
+  height:17.61px;
+}
+
+.bureauauditauditexemple__vector-2 {
+  position:absolute;
+  left:7.75px;
+  top:6.19px;
+  width:15px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__vector-3 {
+  position:absolute;
+  left:14.14px;
+  top:7.92px;
+  width:2px;
+  height:3px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__vector-4 {
+  position:absolute;
+  left:11.38px;
+  top:10.17px;
+  width:8px;
+  height:8px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__vector-5 {
+  position:absolute;
+  left:14.05px;
+  top:12.84px;
+  width:2px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__vector-6 {
+  position:absolute;
+  left:8.1px;
+  top:8.96px;
+  width:7px;
+  height:12px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__vector-7 {
+  position:absolute;
+  left:14.14px;
+  top:17.24px;
+  width:2px;
+  height:5px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__vector-8 {
+  position:absolute;
+  left:15px;
+  top:13.79px;
+  width:7px;
+  height:7px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__vector-9 {
+  position:absolute;
+  left:6.03px;
+  top:22.08px;
+  width:18px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__aira-2 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__menu-1 {
+  position:absolute;
+  left:781px;
+  top:42px;
+  width:351px;
+  height:19px;
+}
+
+.bureauauditauditexemple__offres-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:44px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__offres-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditexemple__travaux-1 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:54px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__travaux-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditexemple__a-propos-1 {
+  position:absolute;
+  left:169px;
+  top:0;
+  width:63px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__a-propos-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditexemple__mon-espace-1 {
+  position:absolute;
+  left:267px;
+  top:0;
+  width:84px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__mon-espace-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditexemple__lien-2 {
+  position:absolute;
+  left:1171px;
+  top:28px;
+  width:197px;
+  height:47px;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditexemple__demarrer-mon-projet-1 {
+  position:absolute;
+  left:24px;
+  top:14px;
+  width:149px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:19px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__pied-de-page-1 {
+  position:absolute;
+  left:0;
+  top:3258px;
+  width:1440px;
+  height:645px;
+}
+
+.bureauauditauditexemple__bloc-54 {
+  position:absolute;
+  left:0;
+  top:-12px;
+  overflow:hidden;
+  width:1440px;
+  height:24px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditexemple__bloc-55 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:645px;
+}
+
+.bureauauditauditexemple__parlons-de-votre-produit-1 {
+  position:absolute;
+  left:48px;
+  top:112px;
+  width:1320px;
+  font-family:var(--font-serif);
+  font-size:48px;
+  font-weight:400;
+  line-height:98.8px;
+  letter-spacing:-2.1px;
+  color:var(--neutres-surface);
+}
+
+.bureauauditauditexemple__bloc-56 {
+  position:absolute;
+  left:48px;
+  top:354px;
+  width:1320px;
+  height:58px;
+}
+
+.bureauauditauditexemple__lien-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:209px;
+  height:58px;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditexemple__demander-cet-audit-1 {
+  position:absolute;
+  left:30px;
+  top:19px;
+  width:150px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__lien-4 {
+  position:absolute;
+  left:223px;
+  top:0;
+  width:213px;
+  height:58px;
+  border-radius:999px;
+  box-shadow:inset 0 0 0 1px var(--neutres-surface);
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditexemple__ecrire-sur-whatsapp-1 {
+  position:absolute;
+  left:28px;
+  top:18px;
+  width:156px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__pied-fin-1 {
+  position:absolute;
+  left:48px;
+  top:516px;
+  width:1320px;
+  height:85px;
+}
+
+.bureauauditauditexemple__filet-7 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1320px;
+  height:1px;
+  background:#3a2f40;
+}
+
+.bureauauditauditexemple__bloc-57 {
+  position:absolute;
+  left:0;
+  top:29px;
+  width:151px;
+  height:56px;
+}
+
+.bureauauditauditexemple__aira-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__design-ui-et-ux-a-dakar-1 {
+  position:absolute;
+  left:0;
+  top:38px;
+  width:151px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#bdb6c4;
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__menu-2 {
+  position:absolute;
+  left:1115px;
+  top:67px;
+  width:205px;
+  height:18px;
+}
+
+.bureauauditauditexemple__offres-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:41px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__offres-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditexemple__travaux-2 {
+  position:absolute;
+  left:69px;
+  top:0;
+  width:50px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__travaux-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditexemple__a-propos-2 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:59px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditexemple__a-propos-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}

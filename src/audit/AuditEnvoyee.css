@@ -1,0 +1,130 @@
+.auditenvoyee__racine {
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.auditenvoyee__section-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:48px 24px 40px 24px;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.auditenvoyee__coche-1 {
+  width:96px;
+  max-width:100%;
+  height:96px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--neutres-encre);
+  border-radius:999px;
+}
+
+.auditenvoyee__icone-1 {
+  overflow:hidden;
+  width:48px;
+  height:48px;
+  flex-shrink:0;
+  display:block;
+}
+
+.auditenvoyee__espace-1 {
+  height:28px;
+  flex-shrink:0;
+}
+
+.auditenvoyee__demande-envoyee-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:36px;
+  font-weight:400;
+  line-height:43px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.auditenvoyee__trait-en-vague-1 {
+  overflow:hidden;
+  width:180px;
+  height:15px;
+  flex-shrink:0;
+  display:block;
+}
+
+.auditenvoyee__espace-2 {
+  height:24px;
+  flex-shrink:0;
+}
+
+.auditenvoyee__votre-devis-arrive-sous-24-h-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.auditenvoyee__espace-3 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.auditenvoyee__vous-n-avez-rien-a-payer-ava-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.auditenvoyee__espace-4 {
+  height:40px;
+  flex-shrink:0;
+}
+
+.auditenvoyee__bouton-retour-a-l-offre-1 {
+  width:342px;
+  max-width:100%;
+  height:56px;
+}
+
+.auditenvoyee__espace-5 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.auditenvoyee__simulation-1 {
+  width:342px;
+  max-width:100%;
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  box-shadow:inset 0 0 0 1px var(--neutres-texte-secondaire);
+}
+
+.auditenvoyee__test-voir-le-devis-1 {
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}

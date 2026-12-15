@@ -1,0 +1,243 @@
+.contactaudit__racine {
+  padding-bottom:112px;
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.contactaudit__progression-1 {
+  width:100%;
+}
+
+.contactaudit__section-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:16px 24px 28px 24px;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.contactaudit__espace-1 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.contactaudit__ou-vous-repondre-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:36px;
+  font-weight:400;
+  line-height:43px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.contactaudit__trait-en-vague-1 {
+  overflow:hidden;
+  width:180px;
+  height:15px;
+  flex-shrink:0;
+  display:block;
+}
+
+.contactaudit__espace-2 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.contactaudit__formulaire-contact-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:0 24px 0 24px;
+  align-items:center;
+}
+
+.contactaudit__champ-prenom-1 {
+  width:342px;
+  max-width:100%;
+}
+
+.contactaudit__espace-3 {
+  height:24px;
+  flex-shrink:0;
+}
+
+.contactaudit__repondez-moi-par-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.contactaudit__espace-4 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.contactaudit__canaux-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  align-items:flex-start;
+}
+
+.contactaudit__choix-whatsapp-1 {
+  width:342px;
+  max-width:100%;
+  height:56px;
+}
+
+.contactaudit__choix-e-mail-1 {
+  width:342px;
+  max-width:100%;
+  height:56px;
+}
+
+.contactaudit__espace-5 {
+  height:24px;
+  flex-shrink:0;
+}
+
+.contactaudit__champ-contact-1 {
+  width:342px;
+  max-width:100%;
+}
+
+.contactaudit__espace-6 {
+  height:28px;
+  flex-shrink:0;
+}
+
+.contactaudit__recapitulatif-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:18px 20px 18px 20px;
+  align-items:center;
+  background:var(--mobile-v2-gris-fond);
+  border-radius:16px;
+}
+
+.contactaudit__audit-ux-express-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.contactaudit__une-tache-verifiee-200-000-f-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.contactaudit__espace-7 {
+  height:24px;
+  flex-shrink:0;
+}
+
+.contactaudit__bouton-envoyer-ma-demande-1 {
+  width:342px;
+  max-width:100%;
+  height:56px;
+}
+
+.contactaudit__msg-erreur-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:var(--etats-erreur);
+}
+
+.contactaudit__espace-8 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.contactaudit__espace-9 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.contactaudit__vos-coordonnees-servent-a-re-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.contactaudit__espace-10 {
+  height:40px;
+  flex-shrink:0;
+}
+
+.contactaudit__barre-fixe-1 {
+  position:absolute;
+  left:0;
+  top:731px;
+  width:390px;
+  height:113px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:12px 24px 20px 24px;
+  align-items:center;
+  overflow:hidden;
+  background:#ffffff;
+  box-shadow:inset 0 0 0 1px #f2f2f7;
+}
+
+.contactaudit__rappel-de-prix-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:16px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.contactaudit__bouton-envoyer-ma-demande-2 {
+  width:342px;
+  max-width:100%;
+  height:56px;
+}
+
+.contactaudit__barre-fixe-1 {
+  position:fixed !important;
+  top:auto !important;
+  bottom:0 !important;
+  left:50% !important;
+  transform:translateX(-50%);
+  width:100%;
+  max-width:430px;
+  z-index:30;
+}
+
+/* Un seul bouton d'action : celui de la barre fixe en bas */
+.contactaudit__bouton-envoyer-ma-demande-1 { display:none !important; }

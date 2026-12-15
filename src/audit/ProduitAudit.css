@@ -1,0 +1,405 @@
+.produitaudit__racine {
+  padding-bottom:112px;
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.produitaudit__progression-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:0 24px 0 24px;
+  align-items:flex-start;
+}
+
+.produitaudit__vague-1 {
+  overflow:hidden;
+  width:342px;
+  height:16px;
+  flex-shrink:0;
+  display:block;
+}
+
+.produitaudit__etape-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.produitaudit__section-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:16px 24px 28px 24px;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.produitaudit__espace-1 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.produitaudit__votre-produit-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:36px;
+  font-weight:400;
+  line-height:43px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.produitaudit__trait-en-vague-1 {
+  overflow:hidden;
+  width:180px;
+  height:15px;
+  flex-shrink:0;
+  display:block;
+}
+
+.produitaudit__espace-2 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.produitaudit__formulaire-produit-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:0 24px 0 24px;
+  align-items:center;
+}
+
+.produitaudit__champ-lien-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:flex-start;
+}
+
+.produitaudit__libelle-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+}
+
+.produitaudit__zone-1 {
+  width:342px;
+  max-width:100%;
+  height:52px;
+  display:flex;
+  flex-direction:row;
+  padding:0 16px 0 16px;
+  align-items:center;
+  background:var(--neutres-surface);
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px var(--neutres-contour-champ);
+}
+
+.produitaudit__valeur-1 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+  white-space:nowrap;
+  background:transparent;
+  border:0;
+  outline:0;
+  padding:0;
+  width:100%;
+  min-width:0;
+  color:var(--neutres-encre);
+}
+
+.produitaudit__valeur-1::placeholder {
+  color:var(--neutres-texte-secondaire);opacity:1;
+}
+
+.produitaudit__espace-3 {
+  height:14px;
+  flex-shrink:0;
+}
+
+.produitaudit__ou-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:20px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.produitaudit__espace-4 {
+  height:14px;
+  flex-shrink:0;
+}
+
+.produitaudit__captures-1 {
+  width:342px;
+  max-width:100%;
+  height:136px;
+}
+
+.produitaudit__espace-5 {
+  height:32px;
+  flex-shrink:0;
+}
+
+.produitaudit__quelle-tache-voulez-vous-qu--1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.produitaudit__espace-6 {
+  height:4px;
+  flex-shrink:0;
+}
+
+.produitaudit__choisissez-en-une-seule-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:20px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.produitaudit__espace-7 {
+  height:14px;
+  flex-shrink:0;
+}
+
+.produitaudit__taches-1 {
+  width:342px;
+  max-width:100%;
+}
+
+.produitaudit__taches-2 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  align-items:flex-start;
+}
+
+.produitaudit__rangee-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  gap:10px;
+  align-items:flex-start;
+}
+
+.produitaudit__tache-s-inscrire-1 {
+  width:166px;
+  max-width:100%;
+  height:92px;
+  flex-shrink:0;
+}
+
+.produitaudit__tache-payer-1 {
+  width:166px;
+  max-width:100%;
+  height:92px;
+  flex-shrink:0;
+}
+
+.produitaudit__rangee-2 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:row;
+  gap:10px;
+  align-items:flex-start;
+}
+
+.produitaudit__tache-commander-1 {
+  width:166px;
+  max-width:100%;
+  height:92px;
+  flex-shrink:0;
+}
+
+.produitaudit__tache-autre-1 {
+  width:166px;
+  max-width:100%;
+  height:92px;
+  flex-shrink:0;
+}
+
+.produitaudit__espace-8 {
+  height:14px;
+  flex-shrink:0;
+}
+
+.produitaudit__champ-autre-1 {
+  width:342px;
+  max-width:100%;
+}
+
+.produitaudit__espace-9 {
+  height:32px;
+  flex-shrink:0;
+}
+
+.produitaudit__sur-quel-appareil-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:24px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.produitaudit__espace-10 {
+  height:14px;
+  flex-shrink:0;
+}
+
+.produitaudit__appareils-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  align-items:flex-start;
+}
+
+.produitaudit__choix-telephone-1 {
+  width:342px;
+  max-width:100%;
+  height:56px;
+}
+
+.produitaudit__choix-ordinateur-1 {
+  width:342px;
+  max-width:100%;
+  height:56px;
+}
+
+.produitaudit__espace-11 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.produitaudit__detail-facultatif-1 {
+  width:342px;
+  max-width:100%;
+}
+
+.produitaudit__espace-12 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.produitaudit__ne-saisissez-aucun-mot-de-pa-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:18px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.produitaudit__espace-13 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.produitaudit__bouton-continuer-1 {
+  width:342px;
+  max-width:100%;
+  height:56px;
+}
+
+.produitaudit__msg-erreur-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:var(--etats-erreur);
+}
+
+.produitaudit__espace-14 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.produitaudit__espace-15 {
+  height:40px;
+  flex-shrink:0;
+}
+
+.produitaudit__barre-fixe-1 {
+  position:absolute;
+  left:0;
+  top:731px;
+  width:390px;
+  height:113px;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  padding:12px 24px 20px 24px;
+  align-items:center;
+  overflow:hidden;
+  background:#ffffff;
+  box-shadow:inset 0 0 0 1px #f2f2f7;
+}
+
+.produitaudit__rappel-de-prix-1 {
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:400;
+  line-height:16px;
+  color:#1c1220;
+  white-space:nowrap;
+}
+
+.produitaudit__bouton-continuer-2 {
+  width:342px;
+  max-width:100%;
+  height:56px;
+}
+
+.produitaudit__barre-fixe-1 {
+  position:fixed !important;
+  top:auto !important;
+  bottom:0 !important;
+  left:50% !important;
+  transform:translateX(-50%);
+  width:100%;
+  max-width:430px;
+  z-index:30;
+}
+
+/* Un seul bouton d'action : celui de la barre fixe en bas */
+.produitaudit__bouton-continuer-1 { display:none !important; }

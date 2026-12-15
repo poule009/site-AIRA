@@ -1,0 +1,1400 @@
+.bureauauditauditacompteerreur__racine {
+  position:relative;
+  width:1440px;
+  min-height:1146px;
+  display:flex;
+  flex-direction:column;
+  background:var(--neutres-encre);
+}
+
+.bureauauditauditacompteerreur__section-1 {
+  position:absolute;
+  left:12px;
+  top:103px;
+  width:1416px;
+  height:128px;
+}
+
+.bureauauditauditacompteerreur__bloc-1 {
+  position:absolute;
+  left:48px;
+  top:20px;
+  width:397px;
+  height:85px;
+}
+
+.bureauauditauditacompteerreur__votre-devis-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:93px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#cfc8d6;
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__votre-devis-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__mon-espace-audit-ux-express-1 {
+  position:absolute;
+  left:117px;
+  top:0;
+  width:232px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__regler-l-acompte-1 {
+  position:absolute;
+  left:0;
+  top:31px;
+  width:397px;
+  font-family:var(--font-serif);
+  font-size:48px;
+  font-weight:400;
+  line-height:54px;
+  letter-spacing:-1.9px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__la-premiere-moitie-pour-dema-1 {
+  position:absolute;
+  left:1052px;
+  top:49px;
+  width:317px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:400;
+  line-height:30px;
+  color:#cfc8d6;
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__section-2 {
+  position:absolute;
+  left:0;
+  top:231px;
+  width:1440px;
+  height:746px;
+}
+
+.bureauauditauditacompteerreur__bloc-2 {
+  position:absolute;
+  left:20px;
+  top:0;
+  width:1400px;
+  height:646px;
+  overflow:hidden;
+  background:radial-gradient(ellipse 63% 50% at 17% 46%, #ffffff 0%, #f7f7fa 50%, #e7e6ee 100%);
+  border-radius:28px;
+  box-shadow:0 0 0 14px rgb(44 34 49 / 1), inset 0 0 120px 0 rgb(255 255 255 / 0.18), 0 33px 120px -24px rgb(0 0 0 / 0.14);
+}
+
+.bureauauditauditacompteerreur__grille-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:646px;
+}
+
+.bureauauditauditacompteerreur__v-1 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-2 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-3 {
+  position:absolute;
+  left:120px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-4 {
+  position:absolute;
+  left:160px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-5 {
+  position:absolute;
+  left:200px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-6 {
+  position:absolute;
+  left:240px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-7 {
+  position:absolute;
+  left:280px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-8 {
+  position:absolute;
+  left:320px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-9 {
+  position:absolute;
+  left:360px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-10 {
+  position:absolute;
+  left:400px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-11 {
+  position:absolute;
+  left:440px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-12 {
+  position:absolute;
+  left:480px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-13 {
+  position:absolute;
+  left:520px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-14 {
+  position:absolute;
+  left:560px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-15 {
+  position:absolute;
+  left:600px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-16 {
+  position:absolute;
+  left:640px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-17 {
+  position:absolute;
+  left:680px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-18 {
+  position:absolute;
+  left:720px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-19 {
+  position:absolute;
+  left:760px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-20 {
+  position:absolute;
+  left:800px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-21 {
+  position:absolute;
+  left:840px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-22 {
+  position:absolute;
+  left:880px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-23 {
+  position:absolute;
+  left:920px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-24 {
+  position:absolute;
+  left:960px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-25 {
+  position:absolute;
+  left:1000px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-26 {
+  position:absolute;
+  left:1040px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-27 {
+  position:absolute;
+  left:1080px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-28 {
+  position:absolute;
+  left:1120px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-29 {
+  position:absolute;
+  left:1160px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-30 {
+  position:absolute;
+  left:1200px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-31 {
+  position:absolute;
+  left:1240px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-32 {
+  position:absolute;
+  left:1280px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-33 {
+  position:absolute;
+  left:1320px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__v-34 {
+  position:absolute;
+  left:1360px;
+  top:0;
+  width:1px;
+  height:646px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-1 {
+  position:absolute;
+  left:0;
+  top:40px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-2 {
+  position:absolute;
+  left:0;
+  top:80px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-3 {
+  position:absolute;
+  left:0;
+  top:120px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-4 {
+  position:absolute;
+  left:0;
+  top:160px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-5 {
+  position:absolute;
+  left:0;
+  top:200px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-6 {
+  position:absolute;
+  left:0;
+  top:240px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-7 {
+  position:absolute;
+  left:0;
+  top:280px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-8 {
+  position:absolute;
+  left:0;
+  top:320px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-9 {
+  position:absolute;
+  left:0;
+  top:360px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-10 {
+  position:absolute;
+  left:0;
+  top:400px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-11 {
+  position:absolute;
+  left:0;
+  top:440px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-12 {
+  position:absolute;
+  left:0;
+  top:480px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-13 {
+  position:absolute;
+  left:0;
+  top:520px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-14 {
+  position:absolute;
+  left:0;
+  top:560px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-15 {
+  position:absolute;
+  left:0;
+  top:600px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__h-16 {
+  position:absolute;
+  left:0;
+  top:640px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditacompteerreur__bloc-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:646px;
+}
+
+.bureauauditauditacompteerreur__bloc-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:646px;
+}
+
+.bureauauditauditacompteerreur__bloc-5 {
+  position:absolute;
+  left:80px;
+  top:96px;
+  width:686px;
+  height:341px;
+}
+
+.bureauauditauditacompteerreur__feuille-1 {
+  position:absolute;
+  left:-2.92px;
+  top:6.04px;
+  width:686px;
+  height:341px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+  transform:rotate(-1deg);
+}
+
+.bureauauditauditacompteerreur__bloc-6 {
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:654px;
+  height:309px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditacompteerreur__acompte-1 {
+  position:absolute;
+  left:61px;
+  top:57px;
+  width:88px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__bloc-7 {
+  position:absolute;
+  left:61px;
+  top:89px;
+  width:408px;
+  height:64px;
+}
+
+.bureauauditauditacompteerreur__100-000-fcfa-1 {
+  position:absolute;
+  left:0;
+  top:-10px;
+  width:409px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:64px;
+  font-weight:500;
+  line-height:64px;
+  text-transform:uppercase;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__anneau-1 {
+  position:absolute;
+  left:-21.14px;
+  top:-8.11px;
+  width:448px;
+  height:92px;
+  transform:rotate(-1.5deg);
+}
+
+.bureauauditauditacompteerreur__cercle-1 {
+  position:absolute;
+  left:0;
+  top:-1px;
+  width:448px;
+  height:94px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__la-premiere-moitie-pour-dema-2 {
+  position:absolute;
+  left:61px;
+  top:187px;
+  width:332px;
+  font-family:var(--font-sans);
+  font-size:21px;
+  font-weight:400;
+  line-height:31.5px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__les-100-000-fcfa-restants-qu-1 {
+  position:absolute;
+  left:61px;
+  top:227px;
+  width:412px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:25.5px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__ruban-1 {
+  position:absolute;
+  left:74.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditacompteerreur__ruban-2 {
+  position:absolute;
+  left:516.62px;
+  top:-17.94px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(6deg);
+}
+
+.bureauauditauditacompteerreur__bloc-8 {
+  position:absolute;
+  left:830px;
+  top:96px;
+  width:490px;
+  height:460px;
+}
+
+.bureauauditauditacompteerreur__bloc-9 {
+  position:absolute;
+  left:6.52px;
+  top:-6.74px;
+  width:490px;
+  height:460px;
+  transform:rotate(1.6deg);
+}
+
+.bureauauditauditacompteerreur__ticket-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:460px;
+}
+
+.bureauauditauditacompteerreur__corps-du-ticket-1 {
+  position:absolute;
+  left:-30.5px;
+  top:-16.7px;
+  width:551px;
+  height:522px;
+  flex-shrink:0;
+  display:block;
+  transform:rotate(-1.6deg);
+}
+
+.bureauauditauditacompteerreur__bloc-10 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:432px;
+}
+
+.bureauauditauditacompteerreur__bloc-11 {
+  position:absolute;
+  left:30px;
+  top:32px;
+  width:430px;
+  height:74px;
+}
+
+.bureauauditauditacompteerreur__pointilles-1 {
+  position:absolute;
+  left:0;
+  top:67px;
+  width:430px;
+  height:13px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__aira-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  font-family:var(--font-serif);
+  font-size:26px;
+  font-weight:500;
+  line-height:35px;
+  letter-spacing:-0.5px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditacompteerreur__paiement-1 {
+  position:absolute;
+  left:0;
+  top:41px;
+  width:430px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-align:center;
+  text-transform:uppercase;
+  color:#6e6878;
+}
+
+.bureauauditauditacompteerreur__bloc-12 {
+  position:absolute;
+  left:30px;
+  top:106px;
+  width:430px;
+  height:318px;
+}
+
+.bureauauditauditacompteerreur__comment-payer-1 {
+  position:absolute;
+  left:0;
+  top:22px;
+  width:265px;
+  font-family:var(--font-serif);
+  font-size:30px;
+  font-weight:400;
+  line-height:32.4px;
+  letter-spacing:-0.6px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__bloc-13 {
+  position:absolute;
+  left:0;
+  top:64px;
+  width:430px;
+  height:52px;
+  background:var(--neutres-surface);
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__wave-1 {
+  position:absolute;
+  left:19px;
+  top:16px;
+  width:43px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__bloc-14 {
+  position:absolute;
+  left:391px;
+  top:16px;
+  width:20px;
+  height:20px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__bloc-15 {
+  position:absolute;
+  left:0;
+  top:126px;
+  width:430px;
+  height:52px;
+  background:var(--neutres-surface);
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__orange-money-1 {
+  position:absolute;
+  left:19px;
+  top:16px;
+  width:111px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__bloc-16 {
+  position:absolute;
+  left:391px;
+  top:16px;
+  width:20px;
+  height:20px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__bloc-17 {
+  position:absolute;
+  left:0;
+  top:188px;
+  width:430px;
+  height:52px;
+  background:var(--neutres-surface);
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__virement-1 {
+  position:absolute;
+  left:19px;
+  top:16px;
+  width:72px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__bloc-18 {
+  position:absolute;
+  left:391px;
+  top:16px;
+  width:20px;
+  height:20px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__bloc-19 {
+  position:absolute;
+  left:0;
+  top:264px;
+  width:430px;
+  height:54px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__bouton-rose-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  height:54px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--marque-rose);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+}
+
+.bureauauditauditacompteerreur__bouton-1 {
+  width:276px;
+  max-width:100%;
+  flex-shrink:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:var(--neutres-surface);
+}
+
+.bureauauditauditacompteerreur__erreur-paiement-1 {
+  position:absolute;
+  left:0;
+  top:244px;
+  width:430px;
+  font-family:var(--font-sans);
+  font-size:13px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:#b22417;
+}
+
+.bureauauditauditacompteerreur__ruban-3 {
+  position:absolute;
+  left:196.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditacompteerreur__pied-de-page-1 {
+  position:absolute;
+  left:0;
+  top:977px;
+  width:1440px;
+  height:169px;
+}
+
+.bureauauditauditacompteerreur__bloc-20 {
+  position:absolute;
+  left:0;
+  top:-12px;
+  overflow:hidden;
+  width:1440px;
+  height:24px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__bloc-21 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:169px;
+}
+
+.bureauauditauditacompteerreur__pied-fin-1 {
+  position:absolute;
+  left:48px;
+  top:40px;
+  width:1320px;
+  height:85px;
+}
+
+.bureauauditauditacompteerreur__filet-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1320px;
+  height:1px;
+  background:#3a2f40;
+}
+
+.bureauauditauditacompteerreur__bloc-22 {
+  position:absolute;
+  left:0;
+  top:29px;
+  width:151px;
+  height:56px;
+}
+
+.bureauauditauditacompteerreur__aira-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__design-ui-et-ux-a-dakar-1 {
+  position:absolute;
+  left:0;
+  top:38px;
+  width:151px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#bdb6c4;
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__menu-1 {
+  position:absolute;
+  left:1115px;
+  top:67px;
+  width:205px;
+  height:18px;
+}
+
+.bureauauditauditacompteerreur__offres-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:41px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__offres-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__travaux-1 {
+  position:absolute;
+  left:69px;
+  top:0;
+  width:50px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__travaux-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__a-propos-1 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:59px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__a-propos-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__entete-table-1 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:103px;
+  background:var(--neutres-encre);
+}
+
+.bureauauditauditacompteerreur__lien-1 {
+  position:absolute;
+  left:48px;
+  top:36px;
+  width:101px;
+  height:32px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__icone-aira-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:30px;
+  height:30px;
+  overflow:hidden;
+}
+
+.bureauauditauditacompteerreur__group-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+}
+
+.bureauauditauditacompteerreur__vector-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__group-2 {
+  position:absolute;
+  left:6.03px;
+  top:6.19px;
+  width:17.95px;
+  height:17.61px;
+}
+
+.bureauauditauditacompteerreur__vector-2 {
+  position:absolute;
+  left:7.75px;
+  top:6.19px;
+  width:15px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__vector-3 {
+  position:absolute;
+  left:14.14px;
+  top:7.92px;
+  width:2px;
+  height:3px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__vector-4 {
+  position:absolute;
+  left:11.38px;
+  top:10.17px;
+  width:8px;
+  height:8px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__vector-5 {
+  position:absolute;
+  left:14.05px;
+  top:12.84px;
+  width:2px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__vector-6 {
+  position:absolute;
+  left:8.1px;
+  top:8.96px;
+  width:7px;
+  height:12px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__vector-7 {
+  position:absolute;
+  left:14.14px;
+  top:17.24px;
+  width:2px;
+  height:5px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__vector-8 {
+  position:absolute;
+  left:15px;
+  top:13.79px;
+  width:7px;
+  height:7px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__vector-9 {
+  position:absolute;
+  left:6.03px;
+  top:22.08px;
+  width:18px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__aira-3 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__menu-2 {
+  position:absolute;
+  left:781px;
+  top:42px;
+  width:351px;
+  height:19px;
+}
+
+.bureauauditauditacompteerreur__offres-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:44px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__offres-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__travaux-2 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:54px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__travaux-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__a-propos-2 {
+  position:absolute;
+  left:169px;
+  top:0;
+  width:63px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__a-propos-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__mon-espace-1 {
+  position:absolute;
+  left:267px;
+  top:0;
+  width:84px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditacompteerreur__mon-espace-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__lien-2 {
+  position:absolute;
+  left:1171px;
+  top:28px;
+  width:197px;
+  height:47px;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditacompteerreur__demarrer-mon-projet-1 {
+  position:absolute;
+  left:24px;
+  top:14px;
+  width:149px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:19px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}

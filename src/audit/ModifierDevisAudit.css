@@ -1,0 +1,139 @@
+.modifierdevisaudit__racine {
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.modifierdevisaudit__section-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:16px 24px 28px 24px;
+  align-items:center;
+  background:var(--neutres-surface);
+}
+
+.modifierdevisaudit__mon-espace-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:22px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.modifierdevisaudit__espace-1 {
+  height:12px;
+  flex-shrink:0;
+}
+
+.modifierdevisaudit__modifier-le-devis-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:36px;
+  font-weight:400;
+  line-height:43px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.modifierdevisaudit__trait-en-vague-1 {
+  overflow:hidden;
+  width:180px;
+  height:15px;
+  flex-shrink:0;
+  display:block;
+}
+
+.modifierdevisaudit__espace-2 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.modifierdevisaudit__dites-nous-ce-qu-il-faut-cha-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  text-align:center;
+  color:var(--neutres-texte-secondaire);
+}
+
+.modifierdevisaudit__formulaire-modification-1 {
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  padding:0 24px 0 24px;
+  align-items:center;
+}
+
+.modifierdevisaudit__zone-1 {
+  width:342px;
+  max-width:100%;
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  align-items:flex-start;
+}
+
+.modifierdevisaudit__libelle-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+}
+
+.modifierdevisaudit__zone-saisie-1 {
+  width:342px;
+  max-width:100%;
+  height:150px;
+  display:flex;
+  flex-direction:column;
+  padding:14px 16px 14px 16px;
+  align-items:flex-start;
+  background:var(--neutres-surface);
+  border-radius:12px;
+  box-shadow:inset 0 0 0 1px var(--neutres-contour-champ);
+}
+
+.modifierdevisaudit__valeur-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.modifierdevisaudit__aide-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:20px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.modifierdevisaudit__espace-3 {
+  height:28px;
+  flex-shrink:0;
+}
+
+.modifierdevisaudit__bouton-envoyer-ma-demande-1 {
+  width:342px;
+  max-width:100%;
+  height:56px;
+}
+
+.modifierdevisaudit__espace-4 {
+  height:40px;
+  flex-shrink:0;
+}

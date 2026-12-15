@@ -1,0 +1,293 @@
+.bilanaudit__racine {
+  width:100%;
+  min-height:100vh;
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+  align-items:stretch;
+  padding:0 0 0 0;
+  background:var(--neutres-surface);
+}
+
+.bilanaudit__barre-du-haut-1 {
+  align-self:stretch;
+  height:64px;
+  display:flex;
+  flex-direction:row;
+  padding:0 24px 0 24px;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.bilanaudit__retour-1 {
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  gap:10px;
+  align-items:center;
+}
+
+.bilanaudit__icone-1 {
+  overflow:hidden;
+  width:10px;
+  height:18px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bilanaudit__retour-2 {
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bilanaudit__contenu-1 {
+  align-self:stretch;
+  flex:1 1 0;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+  padding:16px 24px 34px 24px;
+  align-items:flex-start;
+}
+
+.bilanaudit__votre-bilan-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:40px;
+  color:var(--neutres-encre);
+}
+
+.bilanaudit__espace-1 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.bilanaudit__apres-la-correction-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.bilanaudit__espace-2 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.bilanaudit__resultats-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:column;
+  padding:4px 16px 4px 16px;
+  align-items:flex-start;
+  overflow:hidden;
+  background:var(--mobile-v2-gris-fond);
+  border-radius:16px;
+}
+
+.bilanaudit__ligne-1 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:row;
+  padding:12px 0 12px 0;
+  align-items:flex-start;
+  overflow:hidden;
+}
+
+.bilanaudit__resolus-1 {
+  flex:1 1 0;
+  min-width:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.bilanaudit__1-1 {
+  flex:1 1 0;
+  min-width:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  text-align:right;
+  color:var(--neutres-encre);
+}
+
+.bilanaudit__ligne-2 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:row;
+  padding:12px 0 12px 0;
+  align-items:flex-start;
+  overflow:hidden;
+}
+
+.bilanaudit__reportes-1 {
+  flex:1 1 0;
+  min-width:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.bilanaudit__1-2 {
+  flex:1 1 0;
+  min-width:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  text-align:right;
+  color:var(--neutres-encre);
+}
+
+.bilanaudit__ligne-3 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:row;
+  padding:12px 0 12px 0;
+  align-items:flex-start;
+  overflow:hidden;
+}
+
+.bilanaudit__non-appliques-1 {
+  flex:1 1 0;
+  min-width:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.bilanaudit__0-1 {
+  flex:1 1 0;
+  min-width:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  text-align:right;
+  color:var(--neutres-encre);
+}
+
+.bilanaudit__ligne-4 {
+  align-self:stretch;
+  display:flex;
+  flex-direction:row;
+  padding:12px 0 12px 0;
+  align-items:flex-start;
+  overflow:hidden;
+}
+
+.bilanaudit__encore-ouverts-1 {
+  flex:1 1 0;
+  min-width:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.bilanaudit__0-2 {
+  flex:1 1 0;
+  min-width:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  text-align:right;
+  color:var(--neutres-encre);
+}
+
+.bilanaudit__espace-3 {
+  height:16px;
+  flex-shrink:0;
+}
+
+.bilanaudit__ce-qu-il-reste-a-faire-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  color:var(--neutres-encre);
+}
+
+.bilanaudit__espace-4 {
+  height:4px;
+  flex-shrink:0;
+}
+
+.bilanaudit__revoir-le-point-reporte-la-d-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.bilanaudit__espace-flexible-1 {
+  align-self:stretch;
+  flex:1 1 0;
+  min-height:0;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  overflow:hidden;
+}
+
+.bilanaudit__bouton-1 {
+  align-self:stretch;
+  height:56px;
+}
+
+.bilanaudit__espace-5 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.bilanaudit__partager-le-bilan-1 {
+  align-self:stretch;
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+}
+
+.bilanaudit__partager-le-bilan-2 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  text-decoration:underline;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bilanaudit__contenu-1 {
+  flex:1 1 auto;
+  height:auto !important;
+}
+
+.bilanaudit__espace-flexible-1 {
+  flex:1 1 auto;
+  height:auto !important;
+  min-height:213px;
+}

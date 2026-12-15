@@ -1,0 +1,79 @@
+.fenetredevisaccepte__racine {
+  position:fixed;
+  top:0;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:100%;
+  max-width:430px;
+  z-index:60;
+}
+
+.fenetredevisaccepte__voile-1 {
+  position:absolute;
+  left:0;
+  border:0;
+  padding:0;
+  cursor:pointer;
+  top:0;
+  width:100%;
+  height:100%;
+  background:var(--neutres-encre);
+  opacity:0.45;
+}
+
+.fenetredevisaccepte__fenetre-1 {
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:390px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  padding:12px 24px 34px 24px;
+  align-items:flex-start;
+  overflow:hidden;
+  background:var(--neutres-surface);
+  border-radius:24px 24px 0 0;
+}
+
+.fenetredevisaccepte__poignee-1 {
+  width:36px;
+  max-width:100%;
+  height:4px;
+  background:var(--neutres-contour-champ);
+  border-radius:999px;
+}
+
+.fenetredevisaccepte__devis-accepte-1 {
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:400;
+  line-height:31px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.fenetredevisaccepte__avant-le-demarrage-il-reste--1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.fenetredevisaccepte__bouton-1 {
+  align-self:stretch;
+  height:56px;
+}
+
+.fenetredevisaccepte__bouton-2 {
+  align-self:stretch;
+  height:56px;
+}
+
+.fenetredevisaccepte__bouton-3 {
+  align-self:stretch;
+  height:56px;
+}

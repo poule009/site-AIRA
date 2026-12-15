@@ -1,0 +1,3188 @@
+.bureauauditauditoffre__racine {
+  position:relative;
+  width:1440px;
+  min-height:3147px;
+  display:flex;
+  flex-direction:column;
+  background:var(--neutres-encre);
+}
+
+.bureauauditauditoffre__section-1 {
+  position:absolute;
+  left:12px;
+  top:103px;
+  width:1416px;
+  height:489px;
+}
+
+.bureauauditauditoffre__bloc-1 {
+  position:absolute;
+  left:48px;
+  top:48px;
+  width:880px;
+  height:385px;
+}
+
+.bureauauditauditoffre__audit-ux-express-200-000-fcf-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:241px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:17px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__vos-utilisateurs-bloquent-qu-1 {
+  position:absolute;
+  left:0;
+  top:39px;
+  width:880px;
+  font-family:var(--font-serif);
+  font-size:48px;
+  font-weight:400;
+  line-height:84px;
+  letter-spacing:-1.7px;
+  color:var(--neutres-surface);
+}
+
+.bureauauditauditoffre__bloc-2 {
+  position:absolute;
+  left:0;
+  top:327px;
+  width:880px;
+  height:58px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditoffre__lien-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:209px;
+  height:58px;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditoffre__demander-cet-audit-1 {
+  position:absolute;
+  left:30px;
+  top:19px;
+  width:150px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__lien-2 {
+  position:absolute;
+  left:223px;
+  top:0;
+  width:261px;
+  height:58px;
+  border-radius:999px;
+  box-shadow:inset 0 0 0 1px var(--neutres-surface);
+}
+
+.bureauauditauditoffre__voir-un-exemple-de-rapport-1 {
+  position:absolute;
+  left:28px;
+  top:18px;
+  width:204px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__nous-examinons-une-action-de-1 {
+  position:absolute;
+  left:988px;
+  top:331px;
+  width:380px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:30px;
+  color:#cfc8d6;
+}
+
+.bureauauditauditoffre__section-2 {
+  position:absolute;
+  left:0;
+  top:592px;
+  width:1440px;
+  height:1910px;
+}
+
+.bureauauditauditoffre__bloc-3 {
+  position:absolute;
+  left:20px;
+  top:0;
+  width:1400px;
+  height:1790px;
+  overflow:hidden;
+  background:radial-gradient(ellipse 63% 50% at 17% 46%, #ffffff 0%, #f7f7fa 50%, #e7e6ee 100%);
+  border-radius:28px;
+  box-shadow:0 0 0 14px rgb(44 34 49 / 1), inset 0 0 120px 0 rgb(255 255 255 / 0.18), 0 33px 120px -24px rgb(0 0 0 / 0.14);
+}
+
+.bureauauditauditoffre__grille-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:1790px;
+}
+
+.bureauauditauditoffre__v-1 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-2 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-3 {
+  position:absolute;
+  left:120px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-4 {
+  position:absolute;
+  left:160px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-5 {
+  position:absolute;
+  left:200px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-6 {
+  position:absolute;
+  left:240px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-7 {
+  position:absolute;
+  left:280px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-8 {
+  position:absolute;
+  left:320px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-9 {
+  position:absolute;
+  left:360px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-10 {
+  position:absolute;
+  left:400px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-11 {
+  position:absolute;
+  left:440px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-12 {
+  position:absolute;
+  left:480px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-13 {
+  position:absolute;
+  left:520px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-14 {
+  position:absolute;
+  left:560px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-15 {
+  position:absolute;
+  left:600px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-16 {
+  position:absolute;
+  left:640px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-17 {
+  position:absolute;
+  left:680px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-18 {
+  position:absolute;
+  left:720px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-19 {
+  position:absolute;
+  left:760px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-20 {
+  position:absolute;
+  left:800px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-21 {
+  position:absolute;
+  left:840px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-22 {
+  position:absolute;
+  left:880px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-23 {
+  position:absolute;
+  left:920px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-24 {
+  position:absolute;
+  left:960px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-25 {
+  position:absolute;
+  left:1000px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-26 {
+  position:absolute;
+  left:1040px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-27 {
+  position:absolute;
+  left:1080px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-28 {
+  position:absolute;
+  left:1120px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-29 {
+  position:absolute;
+  left:1160px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-30 {
+  position:absolute;
+  left:1200px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-31 {
+  position:absolute;
+  left:1240px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-32 {
+  position:absolute;
+  left:1280px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-33 {
+  position:absolute;
+  left:1320px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__v-34 {
+  position:absolute;
+  left:1360px;
+  top:0;
+  width:1px;
+  height:1790px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-1 {
+  position:absolute;
+  left:0;
+  top:40px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-2 {
+  position:absolute;
+  left:0;
+  top:80px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-3 {
+  position:absolute;
+  left:0;
+  top:120px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-4 {
+  position:absolute;
+  left:0;
+  top:160px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-5 {
+  position:absolute;
+  left:0;
+  top:200px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-6 {
+  position:absolute;
+  left:0;
+  top:240px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-7 {
+  position:absolute;
+  left:0;
+  top:280px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-8 {
+  position:absolute;
+  left:0;
+  top:320px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-9 {
+  position:absolute;
+  left:0;
+  top:360px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-10 {
+  position:absolute;
+  left:0;
+  top:400px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-11 {
+  position:absolute;
+  left:0;
+  top:440px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-12 {
+  position:absolute;
+  left:0;
+  top:480px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-13 {
+  position:absolute;
+  left:0;
+  top:520px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-14 {
+  position:absolute;
+  left:0;
+  top:560px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-15 {
+  position:absolute;
+  left:0;
+  top:600px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-16 {
+  position:absolute;
+  left:0;
+  top:640px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-17 {
+  position:absolute;
+  left:0;
+  top:680px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-18 {
+  position:absolute;
+  left:0;
+  top:720px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-19 {
+  position:absolute;
+  left:0;
+  top:760px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-20 {
+  position:absolute;
+  left:0;
+  top:800px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-21 {
+  position:absolute;
+  left:0;
+  top:840px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-22 {
+  position:absolute;
+  left:0;
+  top:880px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-23 {
+  position:absolute;
+  left:0;
+  top:920px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-24 {
+  position:absolute;
+  left:0;
+  top:960px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-25 {
+  position:absolute;
+  left:0;
+  top:1000px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-26 {
+  position:absolute;
+  left:0;
+  top:1040px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-27 {
+  position:absolute;
+  left:0;
+  top:1080px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-28 {
+  position:absolute;
+  left:0;
+  top:1120px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-29 {
+  position:absolute;
+  left:0;
+  top:1160px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-30 {
+  position:absolute;
+  left:0;
+  top:1200px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-31 {
+  position:absolute;
+  left:0;
+  top:1240px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-32 {
+  position:absolute;
+  left:0;
+  top:1280px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-33 {
+  position:absolute;
+  left:0;
+  top:1320px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-34 {
+  position:absolute;
+  left:0;
+  top:1360px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-35 {
+  position:absolute;
+  left:0;
+  top:1400px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-36 {
+  position:absolute;
+  left:0;
+  top:1440px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-37 {
+  position:absolute;
+  left:0;
+  top:1480px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-38 {
+  position:absolute;
+  left:0;
+  top:1520px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-39 {
+  position:absolute;
+  left:0;
+  top:1560px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-40 {
+  position:absolute;
+  left:0;
+  top:1600px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-41 {
+  position:absolute;
+  left:0;
+  top:1640px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-42 {
+  position:absolute;
+  left:0;
+  top:1680px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-43 {
+  position:absolute;
+  left:0;
+  top:1720px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__h-44 {
+  position:absolute;
+  left:0;
+  top:1760px;
+  width:1400px;
+  height:1px;
+  background:rgb(28 18 32 / 0.05);
+}
+
+.bureauauditauditoffre__bloc-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:1790px;
+}
+
+.bureauauditauditoffre__bloc-5 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1400px;
+  height:1373px;
+}
+
+.bureauauditauditoffre__bloc-6 {
+  position:absolute;
+  left:80px;
+  top:96px;
+  width:686px;
+  height:696px;
+}
+
+.bureauauditauditoffre__feuille-1 {
+  position:absolute;
+  left:-7.21px;
+  top:7.24px;
+  width:686px;
+  height:696px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+  transform:rotate(-1.2deg);
+}
+
+.bureauauditauditoffre__bloc-7 {
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:654px;
+  height:664px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditoffre__aira-audit-ux-express-1 {
+  position:absolute;
+  left:69px;
+  top:61px;
+  width:516px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-align:center;
+  text-transform:uppercase;
+  color:#6e6878;
+}
+
+.bureauauditauditoffre__vous-recevez-1 {
+  position:absolute;
+  left:69px;
+  top:89px;
+  width:516px;
+  font-family:var(--font-serif);
+  font-size:36px;
+  font-weight:400;
+  line-height:56px;
+  letter-spacing:-1.1px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditoffre__bloc-8 {
+  position:absolute;
+  left:69px;
+  top:145px;
+  width:516px;
+  height:26px;
+}
+
+.bureauauditauditoffre__bloc-9 {
+  position:absolute;
+  left:197.5px;
+  top:10.5px;
+  overflow:hidden;
+  width:121px;
+  height:17px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__bloc-10 {
+  position:absolute;
+  left:69px;
+  top:207px;
+  width:516px;
+  height:353px;
+}
+
+.bureauauditauditoffre__bloc-11 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:516px;
+  height:49px;
+}
+
+.bureauauditauditoffre__filet-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:516px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditoffre__x-1 {
+  position:absolute;
+  left:0;
+  top:14px;
+  width:15px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:700;
+  line-height:22.1px;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__bloc-12 {
+  position:absolute;
+  left:29px;
+  top:14px;
+  width:123px;
+  height:22px;
+}
+
+.bureauauditauditoffre__les-points-forts-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:123px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__bloc-13 {
+  position:absolute;
+  left:0;
+  top:49px;
+  width:516px;
+  height:49px;
+}
+
+.bureauauditauditoffre__filet-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:516px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditoffre__x-2 {
+  position:absolute;
+  left:0;
+  top:14px;
+  width:15px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:700;
+  line-height:22.1px;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__bloc-14 {
+  position:absolute;
+  left:29px;
+  top:14px;
+  width:209px;
+  height:22px;
+}
+
+.bureauauditauditoffre__les-problemes-par-priorite-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:209px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__bloc-15 {
+  position:absolute;
+  left:0;
+  top:98px;
+  width:516px;
+  height:68px;
+}
+
+.bureauauditauditoffre__filet-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:516px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditoffre__x-3 {
+  position:absolute;
+  left:0;
+  top:14px;
+  width:15px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:700;
+  line-height:22.1px;
+  color:var(--marque-rose);
+}
+
+.bureauauditauditoffre__bloc-16 {
+  position:absolute;
+  left:29px;
+  top:14px;
+  width:247px;
+  height:41px;
+}
+
+.bureauauditauditoffre__des-captures-annotees-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:184px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__avec-la-gene-et-la-correctio-1 {
+  position:absolute;
+  left:0;
+  top:23px;
+  width:248px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__bloc-17 {
+  position:absolute;
+  left:0;
+  top:166px;
+  width:516px;
+  height:68px;
+}
+
+.bureauauditauditoffre__filet-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:516px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditoffre__x-4 {
+  position:absolute;
+  left:0;
+  top:14px;
+  width:15px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:700;
+  line-height:22.1px;
+  color:var(--marque-rose);
+}
+
+.bureauauditauditoffre__bloc-18 {
+  position:absolute;
+  left:29px;
+  top:14px;
+  width:201px;
+  height:41px;
+}
+
+.bureauauditauditoffre__une-proposition-apres-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:202px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__pour-le-probleme-principal-1 {
+  position:absolute;
+  left:0;
+  top:23px;
+  width:169px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__bloc-19 {
+  position:absolute;
+  left:0;
+  top:234px;
+  width:516px;
+  height:68px;
+}
+
+.bureauauditauditoffre__filet-5 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:516px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditoffre__x-5 {
+  position:absolute;
+  left:0;
+  top:14px;
+  width:15px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:700;
+  line-height:22.1px;
+  color:var(--marque-rose);
+}
+
+.bureauauditauditoffre__bloc-20 {
+  position:absolute;
+  left:29px;
+  top:14px;
+  width:262px;
+  height:41px;
+}
+
+.bureauauditauditoffre__un-suivi-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:62px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__1-vocal-et-1-serie-de-questi-1 {
+  position:absolute;
+  left:0;
+  top:23px;
+  width:263px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__bloc-21 {
+  position:absolute;
+  left:0;
+  top:302px;
+  width:516px;
+  height:51px;
+}
+
+.bureauauditauditoffre__filet-6 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:516px;
+  height:1px;
+  background:#e4e2ea;
+}
+
+.bureauauditauditoffre__ce-qui-n-est-pas-compris-1 {
+  position:absolute;
+  left:0;
+  top:16px;
+  width:181px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__x-6 {
+  position:absolute;
+  left:507px;
+  top:16px;
+  width:9px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__pour-les-agences-tech-sans-d-1 {
+  position:absolute;
+  left:69px;
+  top:582px;
+  width:516px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:21px;
+  text-align:center;
+  color:#6e6878;
+}
+
+.bureauauditauditoffre__ruban-1 {
+  position:absolute;
+  left:74.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditoffre__ruban-2 {
+  position:absolute;
+  left:516.62px;
+  top:-17.94px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(6deg);
+}
+
+.bureauauditauditoffre__note-1 {
+  position:absolute;
+  left:5.47px;
+  top:727.39px;
+  width:423px;
+  height:38px;
+  display:flex;
+  flex-direction:row;
+  align-items:flex-start;
+  transform:rotate(-2deg);
+}
+
+.bureauauditauditoffre__note-a-la-main-1 {
+  font-family:'Chakra Petch', sans-serif;
+  font-size:14px;
+  font-weight:600;
+  line-height:19px;
+  letter-spacing:0.56px;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__bloc-22 {
+  position:absolute;
+  left:830px;
+  top:96px;
+  width:490px;
+  height:1167px;
+}
+
+.bureauauditauditoffre__bloc-23 {
+  position:absolute;
+  left:8.8px;
+  top:-7.55px;
+  width:490px;
+  height:553px;
+  transform:rotate(1.8deg);
+}
+
+.bureauauditauditoffre__ticket-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:553px;
+}
+
+.bureauauditauditoffre__corps-du-ticket-1 {
+  position:absolute;
+  left:-32.5px;
+  top:-17.2px;
+  width:555px;
+  height:616px;
+  flex-shrink:0;
+  display:block;
+  transform:rotate(-1.8deg);
+}
+
+.bureauauditauditoffre__bloc-24 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:490px;
+  height:525px;
+}
+
+.bureauauditauditoffre__bloc-25 {
+  position:absolute;
+  left:30px;
+  top:32px;
+  width:430px;
+  height:74px;
+}
+
+.bureauauditauditoffre__pointilles-1 {
+  position:absolute;
+  left:0;
+  top:66px;
+  width:430px;
+  height:15px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__aira-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  font-family:var(--font-serif);
+  font-size:26px;
+  font-weight:500;
+  line-height:35px;
+  letter-spacing:-0.5px;
+  text-align:center;
+  color:var(--neutres-encre);
+}
+
+.bureauauditauditoffre__votre-prix-1 {
+  position:absolute;
+  left:0;
+  top:41px;
+  width:430px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:11px;
+  font-weight:500;
+  line-height:14px;
+  letter-spacing:0.9px;
+  text-align:center;
+  text-transform:uppercase;
+  color:#6e6878;
+}
+
+.bureauauditauditoffre__bloc-26 {
+  position:absolute;
+  left:30px;
+  top:106px;
+  width:430px;
+  height:411px;
+}
+
+.bureauauditauditoffre__bloc-27 {
+  position:absolute;
+  left:0;
+  top:22px;
+  width:430px;
+  height:46px;
+}
+
+.bureauauditauditoffre__une-seule-tache-verifiee-1 {
+  position:absolute;
+  left:0;
+  top:13px;
+  width:186px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:20px;
+  color:#4a4050;
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__pointilles-2 {
+  position:absolute;
+  left:200px;
+  top:17px;
+  width:216px;
+  height:10px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__pour-verifier-une-seule-tach-1 {
+  position:absolute;
+  left:0;
+  top:68px;
+  width:430px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:23.3px;
+  color:#4a4050;
+}
+
+.bureauauditauditoffre__dash-1 {
+  position:absolute;
+  left:0;
+  top:130px;
+  width:430px;
+  height:15px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__jusqu-a-8-ecrans-pages-verif-1 {
+  position:absolute;
+  left:0;
+  top:138px;
+  width:430px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:13px;
+  font-weight:500;
+  line-height:24.7px;
+  text-transform:uppercase;
+  color:#4a4050;
+}
+
+.bureauauditauditoffre__bloc-28 {
+  position:absolute;
+  left:0;
+  top:242px;
+  width:430px;
+  height:55px;
+}
+
+.bureauauditauditoffre__filet-7 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  height:2px;
+  background:var(--neutres-encre);
+}
+
+.bureauauditauditoffre__prix-1 {
+  position:absolute;
+  left:0;
+  top:34px;
+  width:29px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__c-1 {
+  position:absolute;
+  left:246px;
+  top:18px;
+  width:184px;
+  height:37px;
+}
+
+.bureauauditauditoffre__200-000-fcfa-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:184px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:28px;
+  font-weight:500;
+  line-height:0;
+  text-transform:uppercase;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__anneau-1 {
+  position:absolute;
+  left:-21.08px;
+  top:-28.64px;
+  width:222px;
+  height:64px;
+  transform:rotate(-3deg);
+}
+
+.bureauauditauditoffre__cercle-1 {
+  position:absolute;
+  left:0;
+  top:-0.5px;
+  width:222px;
+  height:65px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__bloc-29 {
+  position:absolute;
+  left:0;
+  top:321px;
+  width:430px;
+  height:54px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditoffre__bouton-rose-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:430px;
+  height:54px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+  background:var(--marque-rose);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+}
+
+.bureauauditauditoffre__bouton-1 {
+  width:276px;
+  max-width:100%;
+  flex-shrink:0;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  text-align:center;
+  color:var(--neutres-surface);
+}
+
+.bureauauditauditoffre__voir-un-exemple-de-rapport-2 {
+  position:absolute;
+  left:0;
+  top:391px;
+  width:430px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:400;
+  line-height:20px;
+  text-align:center;
+  color:var(--marque-rose);
+}
+
+.bureauauditauditoffre__voir-un-exemple-de-rapport-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditoffre__ruban-3 {
+  position:absolute;
+  left:196.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditoffre__bloc-30 {
+  position:absolute;
+  left:0;
+  top:617px;
+  width:490px;
+  height:550px;
+}
+
+.bureauauditauditoffre__feuille-2 {
+  position:absolute;
+  left:28.66px;
+  top:8.84px;
+  width:410px;
+  height:550px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+  transform:rotate(-2.4deg);
+}
+
+.bureauauditauditoffre__bloc-31 {
+  position:absolute;
+  left:16px;
+  top:16px;
+  width:378px;
+  height:518px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditoffre__avant-1 {
+  position:absolute;
+  left:21px;
+  top:23px;
+  width:336px;
+  font-family:'Chakra Petch', sans-serif;
+  font-size:12px;
+  font-weight:500;
+  line-height:16px;
+  letter-spacing:1px;
+  text-align:center;
+  text-transform:uppercase;
+  color:var(--marque-rose);
+}
+
+.bureauauditauditoffre__bloc-32 {
+  position:absolute;
+  left:21px;
+  top:53px;
+  width:336px;
+  height:440px;
+}
+
+.bureauauditauditoffre__telephone-b1-1 {
+  position:absolute;
+  left:43px;
+  top:0;
+  width:250px;
+  height:440px;
+  background:var(--neutres-surface);
+  border-radius:34px;
+  box-shadow:inset 0 0 0 5px var(--neutres-encre), 0 7.7px 24px -8.4px rgb(28 18 32 / 0.14);
+}
+
+.bureauauditauditoffre__entete-1 {
+  position:absolute;
+  left:19px;
+  top:27px;
+  width:212px;
+  height:14px;
+}
+
+.bureauauditauditoffre__votre-commande-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:97px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:600;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__etape-2-sur-3-1 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:65px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__progression-1 {
+  position:absolute;
+  left:19px;
+  top:49px;
+  width:212px;
+  height:3px;
+  background:#eceaf1;
+  border-radius:2px;
+}
+
+.bureauauditauditoffre__barre-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:140px;
+  height:3px;
+  background:var(--neutres-encre);
+  border-radius:2px;
+}
+
+.bureauauditauditoffre__ligne-produit-1 {
+  position:absolute;
+  left:19px;
+  top:64px;
+  width:212px;
+  height:30px;
+  background:var(--mobile-v2-gris-fond);
+  border-radius:8px;
+}
+
+.bureauauditauditoffre__thieboudienne-1-1 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:92px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__2-500-fcfa-1 {
+  position:absolute;
+  left:142px;
+  top:8px;
+  width:60px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__adresse-de-livraison-1 {
+  position:absolute;
+  left:19px;
+  top:108px;
+  width:92px;
+  font-family:var(--font-sans);
+  font-size:10px;
+  font-weight:400;
+  line-height:13px;
+  color:#6e6878;
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__champ-1 {
+  position:absolute;
+  left:19px;
+  top:125px;
+  width:212px;
+  height:32px;
+  border-radius:8px;
+  box-shadow:inset 0 0 0 1px var(--neutres-encre);
+}
+
+.bureauauditauditoffre__rue-10-porte-24-1 {
+  position:absolute;
+  left:10px;
+  top:8px;
+  width:83px;
+  font-family:var(--font-sans);
+  font-size:11px;
+  font-weight:400;
+  line-height:14px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__cadre-erreur-1 {
+  position:absolute;
+  left:19px;
+  top:177px;
+  width:212px;
+  height:131px;
+  border-radius:10px;
+  box-shadow:inset 0 0 0 1px var(--marque-rose);
+}
+
+.bureauauditauditoffre__continuer-est-dessous-1 {
+  position:absolute;
+  left:9px;
+  top:9px;
+  width:194px;
+  font-family:var(--font-sans);
+  font-size:10px;
+  font-weight:400;
+  line-height:13px;
+  text-align:center;
+  color:var(--marque-rose);
+}
+
+.bureauauditauditoffre__clavier-1 {
+  position:absolute;
+  left:9px;
+  top:28px;
+  width:194px;
+  height:94px;
+  background:#d1d3d9;
+  border-radius:10px;
+}
+
+.bureauauditauditoffre__rangee-1 {
+  position:absolute;
+  left:4px;
+  top:10px;
+  width:186px;
+  height:22px;
+}
+
+.bureauauditauditoffre__touche-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__a-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-2 {
+  position:absolute;
+  left:19px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__z-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-3 {
+  position:absolute;
+  left:38px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__e-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-4 {
+  position:absolute;
+  left:57px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__r-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-5 {
+  position:absolute;
+  left:76px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__t-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-6 {
+  position:absolute;
+  left:95px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__y-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-7 {
+  position:absolute;
+  left:114px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__u-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-8 {
+  position:absolute;
+  left:133px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__i-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:3px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-9 {
+  position:absolute;
+  left:152px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__o-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:8px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-10 {
+  position:absolute;
+  left:171px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__p-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__rangee-2 {
+  position:absolute;
+  left:4px;
+  top:37px;
+  width:186px;
+  height:22px;
+}
+
+.bureauauditauditoffre__touche-11 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__q-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:8px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-12 {
+  position:absolute;
+  left:19px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__s-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-13 {
+  position:absolute;
+  left:38px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__d-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-14 {
+  position:absolute;
+  left:57px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__f-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-15 {
+  position:absolute;
+  left:76px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__g-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-16 {
+  position:absolute;
+  left:95px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__h-45 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-17 {
+  position:absolute;
+  left:114px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__j-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:5px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-18 {
+  position:absolute;
+  left:133px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__k-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-19 {
+  position:absolute;
+  left:152px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__l-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-20 {
+  position:absolute;
+  left:171px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__m-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:9px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__rangee-3 {
+  position:absolute;
+  left:4px;
+  top:64px;
+  width:186px;
+  height:22px;
+}
+
+.bureauauditauditoffre__touche-21 {
+  position:absolute;
+  left:32px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__w-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:10px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-22 {
+  position:absolute;
+  left:51px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__x-7 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-23 {
+  position:absolute;
+  left:70px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__c-2 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-24 {
+  position:absolute;
+  left:89px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__v-35 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-25 {
+  position:absolute;
+  left:108px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__b-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:6px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__touche-26 {
+  position:absolute;
+  left:127px;
+  top:0;
+  width:15px;
+  height:22px;
+  background:var(--neutres-surface);
+  border-radius:4px;
+}
+
+.bureauauditauditoffre__n-1 {
+  position:absolute;
+  left:4px;
+  top:5.7px;
+  width:7px;
+  font-family:var(--font-sans);
+  font-size:9px;
+  font-weight:400;
+  line-height:11px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__ruban-4 {
+  position:absolute;
+  left:156.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditoffre__bloc-33 {
+  position:absolute;
+  left:0;
+  top:1373px;
+  width:1400px;
+  height:418px;
+}
+
+.bureauauditauditoffre__de-votre-demande-au-rapport-1 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:531px;
+  font-family:var(--font-serif);
+  font-size:36px;
+  font-weight:400;
+  line-height:56px;
+  letter-spacing:-1.1px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__bloc-34 {
+  position:absolute;
+  left:80px;
+  top:100px;
+  width:1240px;
+  height:152px;
+}
+
+.bureauauditauditoffre__bloc-35 {
+  position:absolute;
+  left:-1.93px;
+  top:5.12px;
+  width:389px;
+  height:152px;
+  transform:rotate(-1.5deg);
+}
+
+.bureauauditauditoffre__feuille-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:389px;
+  height:152px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+}
+
+.bureauauditauditoffre__1-1 {
+  position:absolute;
+  left:30px;
+  top:18px;
+  width:15px;
+  font-family:var(--font-serif);
+  font-size:36px;
+  font-weight:400;
+  line-height:56px;
+  letter-spacing:-1.1px;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__vous-envoyez-votre-produit-1 {
+  position:absolute;
+  left:30px;
+  top:96px;
+  width:249px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__ruban-5 {
+  position:absolute;
+  left:146.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditoffre__bloc-36 {
+  position:absolute;
+  left:426.63px;
+  top:-4.05px;
+  width:389px;
+  height:152px;
+  transform:rotate(1.2deg);
+}
+
+.bureauauditauditoffre__feuille-4 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:389px;
+  height:152px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+}
+
+.bureauauditauditoffre__2-1 {
+  position:absolute;
+  left:30px;
+  top:18px;
+  width:24px;
+  font-family:var(--font-serif);
+  font-size:36px;
+  font-weight:400;
+  line-height:56px;
+  letter-spacing:-1.1px;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__vous-acceptez-le-devis-1 {
+  position:absolute;
+  left:30px;
+  top:96px;
+  width:206px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__ruban-6 {
+  position:absolute;
+  left:146.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditoffre__bloc-37 {
+  position:absolute;
+  left:849.71px;
+  top:3.42px;
+  width:389px;
+  height:152px;
+  transform:rotate(-1deg);
+}
+
+.bureauauditauditoffre__feuille-5 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:389px;
+  height:152px;
+  background:var(--neutres-surface);
+  box-shadow:0 18.7px 60px -14.4px rgb(0 0 0 / 0.14);
+}
+
+.bureauauditauditoffre__3-1 {
+  position:absolute;
+  left:30px;
+  top:18px;
+  width:23px;
+  font-family:var(--font-serif);
+  font-size:36px;
+  font-weight:400;
+  line-height:56px;
+  letter-spacing:-1.1px;
+  color:var(--marque-rose);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__vous-recevez-le-rapport-1 {
+  position:absolute;
+  left:30px;
+  top:96px;
+  width:215px;
+  font-family:var(--font-sans);
+  font-size:20px;
+  font-weight:400;
+  line-height:24px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__ruban-7 {
+  position:absolute;
+  left:146.21px;
+  top:-9.62px;
+  width:96px;
+  height:26px;
+  background:rgb(216 30 91 / 0.55);
+  transform:rotate(-4deg);
+}
+
+.bureauauditauditoffre__nous-confirmons-sous-24-h-ou-1 {
+  position:absolute;
+  left:80px;
+  top:296px;
+  width:1240px;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:25.5px;
+  text-align:center;
+  color:#6e6878;
+}
+
+.bureauauditauditoffre__entete-table-1 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:103px;
+}
+
+.bureauauditauditoffre__lien-3 {
+  position:absolute;
+  left:48px;
+  top:36px;
+  width:101px;
+  height:32px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditoffre__icone-aira-1 {
+  position:absolute;
+  left:0;
+  top:1px;
+  width:30px;
+  height:30px;
+  overflow:hidden;
+}
+
+.bureauauditauditoffre__group-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+}
+
+.bureauauditauditoffre__vector-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:30px;
+  height:30px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__group-2 {
+  position:absolute;
+  left:6.03px;
+  top:6.19px;
+  width:17.95px;
+  height:17.61px;
+}
+
+.bureauauditauditoffre__vector-2 {
+  position:absolute;
+  left:7.75px;
+  top:6.19px;
+  width:15px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__vector-3 {
+  position:absolute;
+  left:14.14px;
+  top:7.92px;
+  width:2px;
+  height:3px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__vector-4 {
+  position:absolute;
+  left:11.38px;
+  top:10.17px;
+  width:8px;
+  height:8px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__vector-5 {
+  position:absolute;
+  left:14.05px;
+  top:12.84px;
+  width:2px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__vector-6 {
+  position:absolute;
+  left:8.1px;
+  top:8.96px;
+  width:7px;
+  height:12px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__vector-7 {
+  position:absolute;
+  left:14.14px;
+  top:17.24px;
+  width:2px;
+  height:5px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__vector-8 {
+  position:absolute;
+  left:15px;
+  top:13.79px;
+  width:7px;
+  height:7px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__vector-9 {
+  position:absolute;
+  left:6.03px;
+  top:22.08px;
+  width:18px;
+  height:2px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__aira-2 {
+  position:absolute;
+  left:40px;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__menu-1 {
+  position:absolute;
+  left:781px;
+  top:42px;
+  width:351px;
+  height:19px;
+}
+
+.bureauauditauditoffre__offres-1 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:44px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:#f49bb8;
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__offres-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditoffre__travaux-1 {
+  position:absolute;
+  left:80px;
+  top:0;
+  width:54px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__travaux-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditoffre__a-propos-1 {
+  position:absolute;
+  left:169px;
+  top:0;
+  width:63px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__a-propos-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditoffre__mon-espace-1 {
+  position:absolute;
+  left:267px;
+  top:0;
+  width:84px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:400;
+  line-height:19px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__mon-espace-1 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditoffre__lien-4 {
+  position:absolute;
+  left:1171px;
+  top:28px;
+  width:197px;
+  height:47px;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditoffre__demarrer-mon-projet-1 {
+  position:absolute;
+  left:24px;
+  top:14px;
+  width:149px;
+  font-family:var(--font-sans);
+  font-size:15px;
+  font-weight:600;
+  line-height:19px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__pied-de-page-1 {
+  position:absolute;
+  left:0;
+  top:2502px;
+  width:1440px;
+  height:645px;
+}
+
+.bureauauditauditoffre__bloc-38 {
+  position:absolute;
+  left:0;
+  top:-12px;
+  overflow:hidden;
+  width:1440px;
+  height:24px;
+  flex-shrink:0;
+  display:block;
+}
+
+.bureauauditauditoffre__bloc-39 {
+  position:absolute;
+  left:12px;
+  top:0;
+  width:1416px;
+  height:645px;
+}
+
+.bureauauditauditoffre__parlons-de-votre-produit-1 {
+  position:absolute;
+  left:48px;
+  top:112px;
+  width:1320px;
+  font-family:var(--font-serif);
+  font-size:48px;
+  font-weight:400;
+  line-height:98.8px;
+  letter-spacing:-2.1px;
+  color:var(--neutres-surface);
+}
+
+.bureauauditauditoffre__bloc-40 {
+  position:absolute;
+  left:48px;
+  top:354px;
+  width:1320px;
+  height:58px;
+}
+
+.bureauauditauditoffre__lien-5 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:209px;
+  height:58px;
+  background:var(--neutres-surface);
+  border-radius:999px;
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditoffre__demander-cet-audit-2 {
+  position:absolute;
+  left:30px;
+  top:19px;
+  width:150px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__lien-6 {
+  position:absolute;
+  left:223px;
+  top:0;
+  width:213px;
+  height:58px;
+  border-radius:999px;
+  box-shadow:inset 0 0 0 1px var(--neutres-surface);
+  color:inherit;
+  text-decoration:none;
+  display:block;
+}
+
+.bureauauditauditoffre__ecrire-sur-whatsapp-1 {
+  position:absolute;
+  left:28px;
+  top:18px;
+  width:156px;
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:20px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__pied-fin-1 {
+  position:absolute;
+  left:48px;
+  top:516px;
+  width:1320px;
+  height:85px;
+}
+
+.bureauauditauditoffre__filet-8 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:1320px;
+  height:1px;
+  background:#3a2f40;
+}
+
+.bureauauditauditoffre__bloc-41 {
+  position:absolute;
+  left:0;
+  top:29px;
+  width:151px;
+  height:56px;
+}
+
+.bureauauditauditoffre__aira-3 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:62px;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:500;
+  line-height:32px;
+  letter-spacing:-0.5px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__design-ui-et-ux-a-dakar-1 {
+  position:absolute;
+  left:0;
+  top:38px;
+  width:151px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:#bdb6c4;
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__menu-2 {
+  position:absolute;
+  left:1115px;
+  top:67px;
+  width:205px;
+  height:18px;
+}
+
+.bureauauditauditoffre__offres-2 {
+  position:absolute;
+  left:0;
+  top:0;
+  width:41px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__offres-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditoffre__travaux-2 {
+  position:absolute;
+  left:69px;
+  top:0;
+  width:50px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__travaux-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}
+
+.bureauauditauditoffre__a-propos-2 {
+  position:absolute;
+  left:147px;
+  top:0;
+  width:59px;
+  font-family:var(--font-sans);
+  font-size:14px;
+  font-weight:400;
+  line-height:18px;
+  color:var(--neutres-surface);
+  white-space:nowrap;
+}
+
+.bureauauditauditoffre__a-propos-2 {
+  text-decoration:none;
+  cursor:pointer;
+  display:block;
+}

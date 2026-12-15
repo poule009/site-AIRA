@@ -1,0 +1,133 @@
+.feuilleautreapp__racine {
+  position:fixed;
+  top:0;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:100%;
+  max-width:430px;
+  z-index:60;
+}
+
+.feuilleautreapp__voile-1 {
+  position:absolute;
+  left:0;
+  border:0;
+  padding:0;
+  cursor:pointer;
+  top:0;
+  width:100%;
+  height:100%;
+  
+  background:var(--neutres-encre);
+  opacity:0.45;
+}
+
+.feuilleautreapp__panneau-1 {
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:390px;
+  display:flex;
+  flex-direction:column;
+  padding:32px 24px 34px 24px;
+  align-items:flex-start;
+  overflow:hidden;
+  background:var(--neutres-surface);
+  border-radius:28px 28px 0 0;
+}
+
+.feuilleautreapp__quel-ecran-1 {
+  align-self:stretch;
+  font-family:var(--font-serif);
+  font-size:32px;
+  font-weight:400;
+  line-height:40px;
+  color:var(--neutres-encre);
+}
+
+.feuilleautreapp__espace-1 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.feuilleautreapp__son-prix-sera-fixe-dans-votr-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  color:var(--neutres-texte-secondaire);
+}
+
+.feuilleautreapp__espace-2 {
+  height:20px;
+  flex-shrink:0;
+}
+
+.feuilleautreapp__zone-de-texte-1 {
+  align-self:stretch;
+  height:128px;
+  display:flex;
+  flex-direction:column;
+  padding:16px;
+  align-items:flex-start;
+  border-radius:24px;
+  box-shadow:inset 0 0 0 1px var(--neutres-contour-champ);
+}
+
+.feuilleautreapp__exemple-un-ecran-favoris-1 {
+  align-self:stretch;
+  font-family:var(--font-sans);
+  font-size:17px;
+  font-weight:400;
+  line-height:26px;
+  color:var(--neutres-texte-secondaire);
+  background:transparent;
+  border:0;
+  outline:0;
+  padding:0;
+  resize:none;
+  height:100%;
+  color:var(--neutres-encre);
+}
+
+.feuilleautreapp__exemple-un-ecran-favoris-1::placeholder {
+  color:var(--neutres-texte-secondaire);opacity:1;
+}
+
+.feuilleautreapp__espace-3 {
+  height:24px;
+  flex-shrink:0;
+}
+
+.feuilleautreapp__bouton-1 {
+  align-self:stretch;
+  height:56px;
+}
+
+.feuilleautreapp__espace-4 {
+  height:8px;
+  flex-shrink:0;
+}
+
+.feuilleautreapp__annuler-1 {
+  align-self:stretch;
+  height:48px;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+  align-items:center;
+}
+
+.feuilleautreapp__annuler-2 {
+  font-family:var(--font-sans);
+  font-size:16px;
+  font-weight:600;
+  line-height:22px;
+  text-decoration:underline;
+  color:var(--neutres-encre);
+  white-space:nowrap;
+}
+
+.feuilleautreapp__zone-de-texte-1 { display:flex; }
