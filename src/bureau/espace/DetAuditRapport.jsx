@@ -82,7 +82,7 @@ export default function BureauEspDetAuditRapport() {
                 </div>
                 <p className="bureauespdetauditrapport__rapport-d-audit-1">{"Rapport d’audit"}</p>
                 <p className="bureauespdetauditrapport__application-de-commande-de-r-2">{"Application de commande de repas"}</p>
-                <a className="bureauespdetauditrapport__cadre-19" href="/pdf/rapport-audit.pdf" download>
+                <a className="bureauespdetauditrapport__cadre-19" href={`${import.meta.env.BASE_URL}pdf/rapport-audit.pdf`} download>
                   <span className="bureauespdetauditrapport__telecharger-1">{"Télécharger"}</span>
                 </a>
               </div>
@@ -92,7 +92,7 @@ export default function BureauEspDetAuditRapport() {
                 </div>
                 <p className="bureauespdetauditrapport__devis-de-l-audit-1">{"Devis de l’audit"}</p>
                 <p className="bureauespdetauditrapport__application-de-commande-de-r-3">{"Application de commande de repas"}</p>
-                <a className="bureauespdetauditrapport__cadre-22" href="/pdf/devis-audit.pdf" download>
+                <a className="bureauespdetauditrapport__cadre-22" href={`${import.meta.env.BASE_URL}pdf/devis-audit.pdf`} download>
                   <span className="bureauespdetauditrapport__telecharger-2">{"Télécharger"}</span>
                 </a>
               </div>
@@ -102,7 +102,7 @@ export default function BureauEspDetAuditRapport() {
                 </div>
                 <p className="bureauespdetauditrapport__recu-de-l-acompte-1">{"Reçu de l’acompte"}</p>
                 <p className="bureauespdetauditrapport__audit-ux-express-application-1">{"Audit UX express · Application de commande de repas"}</p>
-                <a className="bureauespdetauditrapport__cadre-25" href="/pdf/recu-acompte.pdf" download>
+                <a className="bureauespdetauditrapport__cadre-25" href={`${import.meta.env.BASE_URL}pdf/recu-acompte.pdf`} download>
                   <span className="bureauespdetauditrapport__telecharger-3">{"Télécharger"}</span>
                 </a>
               </div>
@@ -112,7 +112,7 @@ export default function BureauEspDetAuditRapport() {
                 </div>
                 <p className="bureauespdetauditrapport__recu-du-solde-1">{"Reçu du solde"}</p>
                 <p className="bureauespdetauditrapport__audit-ux-express-application-2">{"Audit UX express · Application de commande de repas"}</p>
-                <a className="bureauespdetauditrapport__cadre-28" href="/pdf/recu-solde.pdf" download>
+                <a className="bureauespdetauditrapport__cadre-28" href={`${import.meta.env.BASE_URL}pdf/recu-solde.pdf`} download>
                   <span className="bureauespdetauditrapport__telecharger-4">{"Télécharger"}</span>
                 </a>
               </div>

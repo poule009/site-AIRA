@@ -12,7 +12,7 @@ const Router = import.meta.env.VITE_HASH_ROUTER ? HashRouter : BrowserRouter
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Router>
+    <Router basename={import.meta.env.BASE_URL}>
       <App />
     </Router>
   </StrictMode>,

@@ -1,3 +1,4 @@
+import { sansBase } from '../base.js'
 import { avecInteractions } from './interactions.jsx'
 import { lire, ecrire } from '../stockage.js'
 import { envoyerDemande } from '../devis/envoi.js'
@@ -48,7 +49,7 @@ function installerSaisie(racine, nav, canal) {
   }
   fin.push(ecouteur(champ, 'input', () => effacerErreur(champ)))
   fin.push(ecouteur(racine, 'click', (ev) => {
-    const a = ev.target.closest && ev.target.closest('a[href="/connexion/code"]')
+    const a = ev.target.closest && ev.target.closest('a[href$="/connexion/code"]')
     if (!a) return
     ev.preventDefault(); ev.stopPropagation()
     if (!valide(champ.value)) { messageErreur(champ, message); champ.focus(); return }
@@ -120,7 +121,7 @@ function installerCode(racine, nav, mode = 'connexion') {
       return
     }
     if (v.length === 6 && v !== '000000') { ecrire('session', true); nav('/mon-espace') }
-    else if (location.pathname === '/connexion/code-incorrect') { saisie.value = ''; rendre(); saisie.focus() }
+    else if (sansBase(location.pathname) === '/connexion/code-incorrect') { saisie.value = ''; rendre(); saisie.focus() }
     else nav('/connexion/code-incorrect')
   }
   fin.push(ecouteur(racine, 'click', (ev) => {
@@ -146,7 +147,7 @@ function installerExigence(racine, nav, { bouton, type, valide = texteOk, messag
   const liens = qa(racine, 'a[href]').filter((a) => !a.closest('.mb') && bouton.test(a.textContent))
   if (!liens.length) return undefined
   const lien = liens[0]
-  const cible = lien.getAttribute('href')
+  const cible = sansBase(lien.getAttribute('href'))
   const etat = () => {
     const pret = valide(champ.value)
     liens.forEach((a) => { a.style.opacity = pret ? '' : '.55'; a.style.transition = 'opacity .18s ease' })
@@ -158,7 +159,7 @@ function installerExigence(racine, nav, { bouton, type, valide = texteOk, messag
     if (!a || !liens.includes(a)) return
     ev.preventDefault(); ev.stopPropagation()
     if (!valide(champ.value)) { messageErreur(champ, message); champ.focus(); return }
-    envoyerDemande(type, { texte: champ.value.trim(), page: location.pathname })
+    envoyerDemande(type, { texte: champ.value.trim(), page: sansBase(location.pathname) })
     nav(cible)
   }, true))
   return () => fin.forEach((f) => f())
@@ -173,7 +174,7 @@ function installerLignesDocuments(racine, nav) {
     const titre = (ligne.textContent || '').replace(/PDF|FIGMA/g, '').trim()
     let action = null
     if (marque.textContent.trim() === 'FIGMA' && /^Maquettes/.test(titre)) action = () => nav('/mon-espace/prototype')
-    else if (/^Devis accepté/.test(titre)) action = () => { const a = document.createElement('a'); a.href = '/pdf/devis-application.pdf'; a.download = ''; document.body.appendChild(a); a.click(); a.remove() }
+    else if (/^Devis accepté/.test(titre)) action = () => { const a = document.createElement('a'); a.href = `${import.meta.env.BASE_URL}pdf/devis-application.pdf`; a.download = ''; document.body.appendChild(a); a.click(); a.remove() }
     if (!action) return
     ligne.style.cursor = 'pointer'
     ligne.setAttribute('role', 'link')

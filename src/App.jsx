@@ -58,7 +58,7 @@ export default function App() {
   // Connecté, « Mon espace » ouvre directement l'espace au lieu de redemander un code
   useEffect(() => {
     const surClic = (e) => {
-      const a = e.target.closest && e.target.closest('a[href="/connexion"]')
+      const a = e.target.closest && e.target.closest('a[href$="/connexion"]')
       if (!a || e.defaultPrevented || !/Mon espace/.test(a.textContent) || !lire('session', false)) return
       e.preventDefault(); e.stopPropagation()
       navigate('/mon-espace')

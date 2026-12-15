@@ -65,7 +65,7 @@ export function documents(e) {
   D.solde = D.maquettes
   return D[e] || []
 }
-export const PDF = { devis: '/pdf/devis-application.pdf', recu: '/pdf/recu-acompte.pdf', 'recu-solde': '/pdf/recu-solde.pdf' }
+export const PDF = { devis: `${import.meta.env.BASE_URL}pdf/devis-application.pdf`, recu: `${import.meta.env.BASE_URL}pdf/recu-acompte.pdf`, 'recu-solde': `${import.meta.env.BASE_URL}pdf/recu-solde.pdf` }
 
 export const MONTANT = '265 000'
 export const AVEC_DEVIS = (e) => e !== 'nouveau'

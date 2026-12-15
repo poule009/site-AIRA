@@ -1,5 +1,5 @@
 import { adaptatif } from './useBureau.jsx'
-import { interactionsAccueil, interactionsTravaux, avecBoutons } from './interactions.jsx'
+import { interactionsAccueil, interactionsTravaux, avecBoutons, liensProjets } from './interactions.jsx'
 import Accueil from '../pages/Accueil.jsx'
 import Offres from '../pages/Offres.jsx'
 import Travaux from '../pages/Travaux.jsx'
@@ -24,12 +24,12 @@ import AProposB from './pages/APropos.jsx'
 export const AccueilA = adaptatif(Accueil, avecBoutons(interactionsAccueil(AccueilB)))
 export const OffresA = adaptatif(Offres, avecBoutons(OffresB))
 export const TravauxA = adaptatif(Travaux, avecBoutons(interactionsTravaux(TravauxB)))
-export const EtudeJangIAA = adaptatif(EtudeJangIA, avecBoutons(EtudeJangIAB))
-export const EtudeKerA = adaptatif(EtudeKer, avecBoutons(EtudeKerB))
-export const EtudeWerA = adaptatif(EtudeWer, avecBoutons(EtudeWerB))
-export const EtudeYoonA = adaptatif(EtudeYoon, avecBoutons(EtudeYoonB))
-export const EtudeNdawalA = adaptatif(EtudeNdawal, avecBoutons(EtudeNdawalB))
-export const EtudeNattA = adaptatif(EtudeNatt, avecBoutons(EtudeNatB))
+export const EtudeJangIAA = adaptatif(EtudeJangIA, avecBoutons(liensProjets(EtudeJangIAB, '/travaux/natt', '/travaux/ker')))
+export const EtudeKerA = adaptatif(EtudeKer, avecBoutons(liensProjets(EtudeKerB, '/travaux/jang-ia', '/travaux/wer')))
+export const EtudeWerA = adaptatif(EtudeWer, avecBoutons(liensProjets(EtudeWerB, '/travaux/ker', '/travaux/yoon')))
+export const EtudeYoonA = adaptatif(EtudeYoon, avecBoutons(liensProjets(EtudeYoonB, '/travaux/wer', '/travaux/ndawal')))
+export const EtudeNdawalA = adaptatif(EtudeNdawal, avecBoutons(liensProjets(EtudeNdawalB, '/travaux/yoon', '/travaux/natt')))
+export const EtudeNattA = adaptatif(EtudeNatt, avecBoutons(liensProjets(EtudeNatB, '/travaux/ndawal', '/travaux/jang-ia')))
 export const AProposA = adaptatif(APropos, avecBoutons(AProposB))
 
 // Pages publiques qui existent en version ordinateur (elles portent leur propre en-tête et pied de page).

@@ -17,7 +17,7 @@ export default function FenetreDocuments({ onFermer, agir }) {
               <p className="fenetredocuments__devis-de-l-audit-1">{"Devis de l’audit"}</p>
               <p className="fenetredocuments__pdf-1">{"PDF"}</p>
             </div>
-            <a className="fenetredocuments__pastille-1" href="/pdf/devis-audit.pdf" download>
+            <a className="fenetredocuments__pastille-1" href={`${import.meta.env.BASE_URL}pdf/devis-audit.pdf`} download>
               <p className="fenetredocuments__libelle-1">{"Télécharger"}</p>
             </a>
           </div>
@@ -26,7 +26,7 @@ export default function FenetreDocuments({ onFermer, agir }) {
               <p className="fenetredocuments__devis-des-maquettes-de-site-1">{"Devis des maquettes de site"}</p>
               <p className="fenetredocuments__pdf-2">{"PDF"}</p>
             </div>
-            <a className="fenetredocuments__pastille-2" href="/pdf/devis-site.pdf" download>
+            <a className="fenetredocuments__pastille-2" href={`${import.meta.env.BASE_URL}pdf/devis-site.pdf`} download>
               <p className="fenetredocuments__libelle-2">{"Télécharger"}</p>
             </a>
           </div>
@@ -35,7 +35,7 @@ export default function FenetreDocuments({ onFermer, agir }) {
               <p className="fenetredocuments__devis-des-maquettes-d-applic-1">{"Devis des maquettes d’application"}</p>
               <p className="fenetredocuments__pdf-3">{"PDF"}</p>
             </div>
-            <a className="fenetredocuments__pastille-3" href="/pdf/devis-application.pdf" download>
+            <a className="fenetredocuments__pastille-3" href={`${import.meta.env.BASE_URL}pdf/devis-application.pdf`} download>
               <p className="fenetredocuments__libelle-3">{"Télécharger"}</p>
             </a>
           </div>
@@ -55,7 +55,7 @@ export default function FenetreDocuments({ onFermer, agir }) {
               <p className="fenetredocuments__recu-de-l-acompte-1">{"Reçu de l’acompte"}</p>
               <p className="fenetredocuments__pdf-4">{"PDF"}</p>
             </div>
-            <a className="fenetredocuments__pastille-4" href="/pdf/recu-acompte.pdf" download>
+            <a className="fenetredocuments__pastille-4" href={`${import.meta.env.BASE_URL}pdf/recu-acompte.pdf`} download>
               <p className="fenetredocuments__libelle-4">{"Télécharger"}</p>
             </a>
           </div>
@@ -64,7 +64,7 @@ export default function FenetreDocuments({ onFermer, agir }) {
               <p className="fenetredocuments__rapport-d-audit-1">{"Rapport d’audit"}</p>
               <p className="fenetredocuments__disponible-apres-le-solde-1">{"Disponible après le solde"}</p>
             </div>
-            <a className="fenetredocuments__pastille-5" href="/pdf/rapport-audit.pdf" download>
+            <a className="fenetredocuments__pastille-5" href={`${import.meta.env.BASE_URL}pdf/rapport-audit.pdf`} download>
               <p className="fenetredocuments__libelle-5">{"Verrouillé"}</p>
             </a>
           </div>

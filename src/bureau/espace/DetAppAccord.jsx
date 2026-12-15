@@ -82,7 +82,7 @@ export default function BureauEspDetAppAccord() {
                 </div>
                 <p className="bureauespdetappaccord__devis-des-maquettes-d-applic-1">{"Devis des maquettes d’application"}</p>
                 <p className="bureauespdetappaccord__5-ecrans-version-mobile-2">{"5 écrans, version mobile"}</p>
-                <a className="bureauespdetappaccord__cadre-19" href="/pdf/devis-application.pdf" download>
+                <a className="bureauespdetappaccord__cadre-19" href={`${import.meta.env.BASE_URL}pdf/devis-application.pdf`} download>
                   <span className="bureauespdetappaccord__telecharger-1">{"Télécharger"}</span>
                 </a>
               </div>

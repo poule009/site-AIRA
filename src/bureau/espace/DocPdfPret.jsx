@@ -69,7 +69,7 @@ export default function BureauEspDocPdfPret() {
                 </div>
                 <p className="bureauespdocpdfpret__devis-de-l-audit-1">{"Devis de l’audit"}</p>
                 <p className="bureauespdocpdfpret__application-de-commande-de-r-1">{"Application de commande de repas"}</p>
-                <a className="bureauespdocpdfpret__cadre-10" href="/pdf/devis-audit.pdf" download>
+                <a className="bureauespdocpdfpret__cadre-10" href={`${import.meta.env.BASE_URL}pdf/devis-audit.pdf`} download>
                   <span className="bureauespdocpdfpret__telecharger-1">{"Télécharger"}</span>
                 </a>
               </div>
@@ -79,7 +79,7 @@ export default function BureauEspDocPdfPret() {
                 </div>
                 <p className="bureauespdocpdfpret__devis-des-maquettes-de-site-1">{"Devis des maquettes de site"}</p>
                 <p className="bureauespdocpdfpret__6-ecrans-version-mobile-1">{"6 écrans, version mobile"}</p>
-                <a className="bureauespdocpdfpret__cadre-13" href="/pdf/devis-site.pdf" download>
+                <a className="bureauespdocpdfpret__cadre-13" href={`${import.meta.env.BASE_URL}pdf/devis-site.pdf`} download>
                   <span className="bureauespdocpdfpret__telecharger-2">{"Télécharger"}</span>
                 </a>
               </div>
@@ -89,7 +89,7 @@ export default function BureauEspDocPdfPret() {
                 </div>
                 <p className="bureauespdocpdfpret__devis-des-maquettes-d-applic-1">{"Devis des maquettes d’application"}</p>
                 <p className="bureauespdocpdfpret__5-ecrans-version-mobile-1">{"5 écrans, version mobile"}</p>
-                <a className="bureauespdocpdfpret__cadre-16" href="/pdf/devis-application.pdf" download>
+                <a className="bureauespdocpdfpret__cadre-16" href={`${import.meta.env.BASE_URL}pdf/devis-application.pdf`} download>
                   <span className="bureauespdocpdfpret__telecharger-3">{"Télécharger"}</span>
                 </a>
               </div>
@@ -99,7 +99,7 @@ export default function BureauEspDocPdfPret() {
                 </div>
                 <p className="bureauespdocpdfpret__rapport-d-audit-1">{"Rapport d’audit"}</p>
                 <p className="bureauespdocpdfpret__site-de-reservation-1">{"Site de réservation"}</p>
-                <a className="bureauespdocpdfpret__cadre-19" href="/pdf/rapport-audit.pdf" download>
+                <a className="bureauespdocpdfpret__cadre-19" href={`${import.meta.env.BASE_URL}pdf/rapport-audit.pdf`} download>
                   <span className="bureauespdocpdfpret__telecharger-4">{"Télécharger"}</span>
                 </a>
               </div>

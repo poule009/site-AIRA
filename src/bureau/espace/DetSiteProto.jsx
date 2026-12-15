@@ -86,7 +86,7 @@ export default function BureauEspDetSiteProto() {
                 </div>
                 <p className="bureauespdetsiteproto__devis-des-maquettes-de-site-1">{"Devis des maquettes de site"}</p>
                 <p className="bureauespdetsiteproto__6-ecrans-version-mobile-2">{"6 écrans, version mobile"}</p>
-                <a className="bureauespdetsiteproto__cadre-20" href="/pdf/devis-site.pdf" download>
+                <a className="bureauespdetsiteproto__cadre-20" href={`${import.meta.env.BASE_URL}pdf/devis-site.pdf`} download>
                   <span className="bureauespdetsiteproto__telecharger-1">{"Télécharger"}</span>
                 </a>
               </div>

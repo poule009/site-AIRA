@@ -82,7 +82,7 @@ export default function BureauEspDetAuditAncien() {
                 </div>
                 <p className="bureauespdetauditancien__rapport-d-audit-1">{"Rapport d’audit"}</p>
                 <p className="bureauespdetauditancien__site-de-reservation-2">{"Site de réservation"}</p>
-                <a className="bureauespdetauditancien__cadre-19" href="/pdf/rapport-audit.pdf" download>
+                <a className="bureauespdetauditancien__cadre-19" href={`${import.meta.env.BASE_URL}pdf/rapport-audit.pdf`} download>
                   <span className="bureauespdetauditancien__telecharger-1">{"Télécharger"}</span>
                 </a>
               </div>

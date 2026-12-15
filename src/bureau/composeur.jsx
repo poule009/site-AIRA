@@ -62,10 +62,10 @@ function installer(racine, nav, { kind, vide, passif = false }) {
     || qa(racine, '[class*="__ticket-1"] p').find((p) => /version/.test(p.textContent))
   const prixTicket = qa(racine, '[class*="__ticket-1"] p').find((p) => /^\d[\d ]*$/.test(p.textContent.trim()))
   const anneauPrix = q(racine, '[class*="__ticket-1"] [class*="__anneau-6"]')
-  const lienContinuer = q(racine, '[class*="__ticket-1"] a[href="/devis/coordonnees"]')
+  const lienContinuer = q(racine, '[class*="__ticket-1"] a[href$="/devis/coordonnees"]')
   const boutonRose = lienContinuer && q(lienContinuer, '[class*="bouton-rose"]')
   const boutonTexte = boutonRose && boutonRose.firstElementChild
-  const verifier = q(racine, '[class*="__ticket-1"] a[href="/devis/verification"]')
+  const verifier = q(racine, '[class*="__ticket-1"] a[href$="/devis/verification"]')
   const unite = kind === 'site' ? 'page' : 'écran'
 
   function appliquerCarte(c, coche) {

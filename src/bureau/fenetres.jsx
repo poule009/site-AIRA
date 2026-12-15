@@ -1,3 +1,4 @@
+import { sansBase } from '../base.js'
 import { avecInteractions } from './interactions.jsx'
 import { refletDevis } from './composeur.jsx'
 import { lire, ecrire, valide } from '../stockage.js'
@@ -20,7 +21,7 @@ function installerRetour(racine, nav, fin) {
   fin.push(ecouteur(racine, 'click', (ev) => {
     const a = ev.target.closest && ev.target.closest('a[href]')
     if (!a || kindActuel() !== 'application') return
-    const h = a.getAttribute('href')
+    const h = sansBase(a.getAttribute('href'))
     if (!h.startsWith('/devis/site/') && h !== '/devis/aide/site') return
     ev.preventDefault(); ev.stopPropagation()
     nav(versApplication(h))
@@ -99,7 +100,7 @@ function installerCoordonnees(racine, nav, fin) {
   fin.push(ecouteur(racine, 'click', (ev) => {
     const a = ev.target.closest && ev.target.closest('a[href]')
     if (!a) return
-    const h = a.getAttribute('href')
+    const h = sansBase(a.getAttribute('href'))
     if (h !== '/devis/valide' && h !== '/devis/valide/email') return
     const email = h.endsWith('/email')
     if (valide('devis.prenom', 'text') && valide(email ? 'devis.email' : 'devis.tel', email ? 'email' : 'phone')) return

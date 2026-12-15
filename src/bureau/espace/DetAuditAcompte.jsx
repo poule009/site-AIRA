@@ -86,7 +86,7 @@ export default function BureauEspDetAuditAcompte() {
                 </div>
                 <p className="bureauespdetauditacompte__devis-de-l-audit-1">{"Devis de l’audit"}</p>
                 <p className="bureauespdetauditacompte__application-de-commande-de-r-2">{"Application de commande de repas"}</p>
-                <a className="bureauespdetauditacompte__cadre-20" href="/pdf/devis-audit.pdf" download>
+                <a className="bureauespdetauditacompte__cadre-20" href={`${import.meta.env.BASE_URL}pdf/devis-audit.pdf`} download>
                   <span className="bureauespdetauditacompte__telecharger-1">{"Télécharger"}</span>
                 </a>
               </div>

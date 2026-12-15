@@ -1,3 +1,4 @@
+import { avecBase } from '../base.js'
 import { useEffect, useRef } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import './interactions.css'
@@ -11,7 +12,10 @@ export function avecInteractions(Page, installer) {
     const nav = useNavigate()
     useEffect(() => {
       if (!ref.current) return undefined
-      return installer(ref.current, nav)
+      // Le mode développement de React monte chaque page deux fois ; on installe après ce double montage, une seule fois.
+      let fin
+      const t = setTimeout(() => { if (ref.current) fin = installer(ref.current, nav) }, 0)
+      return () => { clearTimeout(t); if (typeof fin === 'function') fin() }
     }, [nav])
     return (
       <div ref={ref}>
@@ -45,7 +49,7 @@ function tableLumineuse(el, on) {
 function lienSurZone(parent, { gauche, haut, largeur, hauteur, vers, nav, etiquette, cadre }) {
   const a = document.createElement('a')
   a.className = 'ia-lien' + (cadre ? ' ia-lien--cadre' : '')
-  a.href = vers
+  a.href = avecBase(vers)
   a.setAttribute('aria-label', etiquette)
   Object.assign(a.style, { left: gauche + 'px', top: haut + 'px', width: largeur + 'px', height: hauteur + 'px', zIndex: 3 })
   a.addEventListener('click', (e) => {
@@ -274,4 +278,30 @@ export function MenuFixe({ children }) {
       <div ref={ref} style={{ display: 'contents' }}>{children}</div>
     </>
   )
+}
+
+// Bas des pages « travaux » : les deux cartes « projet précédent » et « projet suivant » mènent à l'étude voisine.
+export function liensProjets(Page, precedent, suivant) {
+  return avecInteractions(Page, (racine, nav) => {
+    const fin = []
+    ;[['PROJET PRÉCÉDENT', precedent], ['PROJET SUIVANT', suivant]].forEach(([texte, vers]) => {
+      const p = [...racine.querySelectorAll('p')].find((e) => e.textContent.trim() === texte)
+      const carte = p && p.parentElement
+      if (!carte) return
+      carte.setAttribute('role', 'link')
+      carte.setAttribute('aria-label', `${texte[0] + texte.slice(1).toLowerCase()}`)
+      carte.tabIndex = 0
+      carte.style.cursor = 'pointer'
+      const aller = (ev) => { ev.preventDefault(); nav(vers) }
+      const touche = (ev) => { if (ev.key === 'Enter' || ev.key === ' ') aller(ev) }
+      const entre = () => { carte.style.filter = 'brightness(1.08)' }
+      const sort = () => { carte.style.filter = '' }
+      carte.addEventListener('click', aller)
+      carte.addEventListener('keydown', touche)
+      carte.addEventListener('mouseenter', entre)
+      carte.addEventListener('mouseleave', sort)
+      fin.push(() => { carte.removeEventListener('click', aller); carte.removeEventListener('keydown', touche); carte.removeEventListener('mouseenter', entre); carte.removeEventListener('mouseleave', sort); carte.removeAttribute('role'); carte.style.cursor = ''; carte.style.filter = '' })
+    })
+    return () => fin.forEach((f) => f())
+  })
 }
