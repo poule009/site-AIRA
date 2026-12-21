@@ -43,7 +43,7 @@ export function FeuilleEnvoi({ onFermer }) {
   return (
     <div className="tn-feuille" role="dialog" aria-modal="true" aria-label={envoyee ? 'Demande envoyée' : 'Vos coordonnées'}>
       <button className="tn-voile" type="button" aria-label="Fermer" tabIndex={-1} onClick={envoyee ? undefined : onFermer} />
-      <div className="tn-panneau">
+      <div className={'tn-panneau' + (envoyee ? ' tn-panneau--ok' : '')}>
         {!envoyee ? (
           <>
             <h2 className="tn-feuille__titre">Vos coordonnées</h2>
