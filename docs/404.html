@@ -5,8 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>AIRA</title>
     <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="/site-AIRA/assets/index-CXzlrPlv.js"></script>
-    <link rel="stylesheet" crossorigin href="/site-AIRA/assets/index-CAD39xzu.css">
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      // thème appliqué avant l'affichage, pour éviter un éclair blanc en mode sombre
+      (function () {
+        try {
+          var c = localStorage.getItem('aira-theme');
+          var s = c === 'sombre' || c === 'clair' ? c : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'sombre' : 'clair');
+          document.documentElement.setAttribute('data-theme', s === 'sombre' ? 'dark' : 'light');
+          if (s === 'sombre') { var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', '#1c1220'); }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/site-AIRA/assets/index-Czht3YBS.js"></script>
+    <link rel="stylesheet" crossorigin href="/site-AIRA/assets/index-BN6Ud_Bx.css">
   </head>
   <body>
     <div id="root"></div>
