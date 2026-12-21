@@ -5,10 +5,11 @@ import { envoyerDemande } from '../devis/envoi.js'
 import svg3d1e9c81 from '../assets/svg/vector-3d1e9c81.svg'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './CorrigerAudit.css'
+import { retourSur } from '../retour.js'
 
 export default function CorrigerAudit({ onMenu }) {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   const envoyer = () => { envoyerDemande('audit-correction', {}); navigate('/audit/correction-demandee') }
   return (
     <main className="corrigeraudit__racine">

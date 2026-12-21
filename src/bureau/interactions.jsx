@@ -1,8 +1,11 @@
 import { avecBase } from '../base.js'
+import { mesure } from './mesure.js'
 import { useEffect, useRef } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import './interactions.css'
+import { createRoot } from 'react-dom/client'
 import MenuBlanc from './MenuBlanc.jsx'
+import BoutonTheme from '../theme/BoutonTheme.jsx'
 import { urlWhatsApp } from '../devis/whatsapp.js'
 
 // Ajoute le comportement (survol, clic, loupe…) aux pages dessinées, sans toucher au code généré.
@@ -156,6 +159,8 @@ function installerTravaux(racine, nav) {
       p.style.boxShadow = actif ? 'none' : 'inset 0 0 0 1.5px #5a4d62'
       p.style.border = '0'
       t.style.color = actif ? 'var(--neutres-encre)' : '#ffffff'
+      t.toggleAttribute('data-sb-garde', actif)
+      p.toggleAttribute('data-sb-garde-fond', actif)
       p.setAttribute('aria-pressed', String(actif))
     })
     PROJETS.forEach((slug) => {
@@ -206,8 +211,14 @@ function installerMenuFixe(racine) {
   hote.appendChild(fixe)
   const origines = els.map((e) => [e, e.parentNode, e.nextSibling])
   els.forEach((e) => interieur.appendChild(e))
+  // bouton lune / soleil, à droite de « Démarrer mon projet »
+  const zoneTheme = document.createElement('div')
+  zoneTheme.style.display = 'contents'
+  interieur.appendChild(zoneTheme)
+  const racineTheme = createRoot(zoneTheme)
+  racineTheme.render(<BoutonTheme className="mb__theme" />)
   const maj = () => {
-    const echelle = Math.max(document.documentElement.clientWidth, 1) / 1440
+    const { echelle } = mesure()
     fixe.style.height = `${86 * echelle}px`
     interieur.style.transform = `scale(${echelle})`
   }
@@ -220,6 +231,7 @@ function installerMenuFixe(racine) {
     window.removeEventListener('resize', maj)
     window.removeEventListener('scroll', ombre)
     ;[...origines].reverse().forEach(([e, parent, suivant]) => { if (parent && parent.isConnected) parent.insertBefore(e, suivant && suivant.parentNode === parent ? suivant : null) })
+    setTimeout(() => racineTheme.unmount(), 0)
     fixe.remove()
   }
 }

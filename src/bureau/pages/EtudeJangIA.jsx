@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Bureau from '../Bureau.jsx'
+import Sig from '../../signature/Sig.jsx'
 import img1674f3 from '../../assets/img/1674f3053d.png'
 import img27efb4 from '../../assets/img/27efb4bfa9.png'
 import img376860 from '../../assets/img/3768609ee9.png'
@@ -56,7 +57,7 @@ export default function BureauEtudeJangIA() {
         <div className="bureauetudejangia__section-1-1">
           <p className="bureauetudejangia__travaux-jang-ia-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"JÀNG IA"}</span></p>
           <p className="bureauetudejangia__etude-de-cas-n-01-applicatio-1">{"ÉTUDE DE CAS · N°01 · APPLICATION MOBILE · 2026"}</p>
-          <h2 className="bureauetudejangia__jang-ia-apprendre-l-ia-en-wo-1">{"Jàng IA, apprendre l’IA en wolof et en français"}</h2>
+          <h2 className="bureauetudejangia__jang-ia-apprendre-l-ia-en-wo-1">{"Jàng IA, apprendre l’IA en "}<Sig>{"wolof"}</Sig>{" et en français"}</h2>
           <p className="bureauetudejangia__une-application-pour-les-adu-1">{"Une application pour les adultes, de la première leçon à l’espace des formateurs."}</p>
         </div>
         <div className="bureauetudejangia__section-2-1">
@@ -183,7 +184,7 @@ export default function BureauEtudeJangIA() {
                 <img className="bureauetudejangia__perforations-2" src={svg77773b56} alt="" aria-hidden="true" />
               </div>
             </div>
-            <h2 className="bureauetudejangia__trois-choix-qui-font-le-proj-1">{"Trois choix qui font le projet."}</h2>
+            <h2 className="bureauetudejangia__trois-choix-qui-font-le-proj-1">{"Trois "}<Sig>{"choix"}</Sig>{" qui font le projet."}</h2>
             <div className="bureauetudejangia__feuille-7">
               <div className="bureauetudejangia__scotch-6" />
               <h2 className="bureauetudejangia__01-2">{"01"}</h2>
@@ -255,7 +256,7 @@ export default function BureauEtudeJangIA() {
           </div>
         </div>
         <div className="bureauetudejangia__pied-de-page-1">
-          <h2 className="bureauetudejangia__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}>{"projet."}</span></h2>
+          <h2 className="bureauetudejangia__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauetudejangia__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauetudejangia__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

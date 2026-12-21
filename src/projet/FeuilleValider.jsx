@@ -3,11 +3,12 @@ import { useNavigate } from 'react-router-dom'
 import { envoyerDemande } from '../devis/envoi.js'
 import { ecrire } from '../stockage.js'
 import './FeuilleValider.css'
+import { retourSur } from '../retour.js'
 
 export default function FeuilleValider({ onFermer }) {
   const titre = "Valider les maquettes ?"
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   const valider = () => { envoyerDemande('maquettes-validees', {}); ecrire('etat', 'solde'); navigate('/projet/maquettes-validees') }
   return (
     <div className="feuillevalider__racine" role="dialog" aria-modal="true" aria-label={titre}>

@@ -2,10 +2,11 @@ import { useNavigate } from 'react-router-dom'
 import Bouton from '../devis/Bouton.jsx'
 import svg47209bda from '../assets/svg/coche-de-succes-47209bda.svg'
 import './MaquettesValidees.css'
+import { retourSur } from '../retour.js'
 
 export default function MaquettesValidees() {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   return (
     <main className="maquettesvalidees__racine">
       <div className="maquettesvalidees__barre-du-haut-1">

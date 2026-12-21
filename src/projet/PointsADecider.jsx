@@ -6,10 +6,11 @@ import svgd4cad2c4 from '../assets/svg/icone-d4cad2c4.svg'
 import svgf48346a2 from '../assets/svg/icone-f48346a2.svg'
 import svgfd15aef1 from '../assets/svg/icone-fd15aef1.svg'
 import './PointsADecider.css'
+import { retourSur } from '../retour.js'
 
 export default function PointsADecider() {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   return (
     <main className="pointsadecider__racine">
       <div className="pointsadecider__barre-du-haut-1">

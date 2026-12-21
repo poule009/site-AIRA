@@ -72,7 +72,7 @@
 
 .ia-menu-fixe { position:fixed; top:0; left:0; width:100%; height:86px; background:#ffffff; z-index:1000; overflow:hidden; transition:box-shadow .2s; }
 .ia-menu-fixe.ia-ombre { box-shadow:0 2px 14px rgba(30,18,32,.12); }
-.ia-menu-fixe__interieur { position:absolute; left:0; top:0; width:1440px; height:86px; transform-origin:top left; }
+.ia-menu-fixe__interieur { position:absolute; left:var(--aira-dec, 0px); top:0; width:calc(1440px + var(--aira-e, 0px)); height:86px; transform-origin:top left; }
 .bureautravaux__racine:has(.bureautravaux__tirage-jang-ia-1:hover) .bureautravaux__scotch-jang-ia-1, .bureautravaux__racine:has(.bureautravaux__tirage-jang-ia-1:focus-visible) .bureautravaux__scotch-jang-ia-1 { translate: 0 -8px; }
 .bureautravaux__racine:has(.bureautravaux__tirage-ker-1:hover) .bureautravaux__scotch-ker-1, .bureautravaux__racine:has(.bureautravaux__tirage-ker-1:focus-visible) .bureautravaux__scotch-ker-1 { translate: 0 -8px; }
 .bureautravaux__racine:has(.bureautravaux__tirage-wer-1:hover) .bureautravaux__scotch-wer-1, .bureautravaux__racine:has(.bureautravaux__tirage-wer-1:focus-visible) .bureautravaux__scotch-wer-1 { translate: 0 -8px; }
@@ -96,3 +96,5 @@ button.ia-extra:hover { border-color:var(--neutres-encre); }
 [class*="__zone-interactive-"] { pointer-events: none; }
 
 .ia-erreur { position: absolute; margin: 0; font: 500 13px/16px var(--font-sans, 'Instrument Sans', sans-serif); color: #d81e5b; z-index: 4; white-space: nowrap; }
+
+.ia-menu-fixe [class*="__menu-1"], .ia-menu-fixe [class*="__bouton-demarrer-mon-projet-1"] { margin-left: var(--aira-e, 0px); }

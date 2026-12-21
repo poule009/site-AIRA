@@ -9,10 +9,12 @@ import TravauxApplications from './pages/TravauxApplications.jsx'
 import { AccueilA, OffresA, TravauxA, EtudeJangIAA, EtudeKerA, EtudeNattA, EtudeNdawalA, EtudeWerA, EtudeYoonA, AProposA, CHEMINS_BUREAU } from './bureau/routes.jsx'
 import { useBureau } from './bureau/useBureau.jsx'
 import APrevoir from './pages/APrevoir.jsx'
-import DevisRoutes from './devis/DevisRoutes.jsx'
+import Animations from './animations/Animations.jsx'
+import CurseurEau from './curseur/CurseurEau.jsx'
+import Tunnel from './tunnel/Tunnel.jsx' // nouveau tunnel de devis (l'ancien reste dans src/devis et src/bureau/devis)
 import AcompteDevis from './audit/AcompteDevis.jsx'
 import ProjetRoutes from './projet/ProjetRoutes.jsx'
-import MonEspace from './espace/MonEspace.jsx'
+import MonEspace from './monespace/MonEspace.jsx' // nouveau Mon espace (l'ancien reste dans src/espace et src/bureau)
 import AuditRoutes from './audit/AuditRoutes.jsx'
 import Connexion from './devis/Connexion.jsx'
 import CodeAcces from './devis/CodeAcces.jsx'
@@ -77,22 +79,19 @@ export default function App() {
   // Le parcours « Demander un devis » a ses propres barres : ni en-tête ni pied de page du site.
   const bureau = useBureau()
   const pageBureau = bureau && (CHEMINS_BUREAU.includes(pathname) || pathname === '/devis' || pathname.startsWith('/devis/') || pathname === '/audit' || pathname.startsWith('/audit/') || pathname === '/mon-espace' || pathname.startsWith('/mon-espace/') || pathname === '/connexion' || pathname.startsWith('/connexion/'))
-  const parcoursDevis = pageBureau || pathname === '/devis' || pathname.startsWith('/devis/') || pathname === '/audit' || pathname.startsWith('/audit/') || pathname.startsWith('/mon-espace/') || pathname.startsWith('/projet/') || pathname === '/aide' || pathname === '/connexion' || pathname.startsWith('/connexion/')
+  const parcoursDevis = pageBureau || pathname === '/devis' || pathname.startsWith('/devis/') || pathname === '/audit' || pathname.startsWith('/audit/') || pathname === '/mon-espace' || pathname.startsWith('/mon-espace/') || pathname.startsWith('/projet/') || pathname === '/aide' || pathname === '/connexion' || pathname.startsWith('/connexion/')
 
   return (
     <div className={pageBureau ? "app app--bureau" : "app"}>
+      <Animations />
+      <CurseurEau />
       {!parcoursDevis && <Header onMenu={() => setMenuOuvert(true)} />}
       <Routes>
-        <Route path="/devis/*" element={<DevisRoutes />} />
+        <Route path="/devis/*" element={<Tunnel />} />
         <Route path="/audit/*" element={<AuditRoutes onMenu={() => setMenuOuvert(true)} />} />
-        <Route path="/projet/*" element={<ProjetRoutes />} />
-        <Route path="/mon-espace/*" element={bureau ? <MonEspaceBureau /> : (
-          <Routes>
-            <Route index element={<MonEspace />} />
-            <Route path="acompte" element={<AcompteDevis onMenu={() => setMenuOuvert(true)} />} />
-            <Route path="*" element={<Navigate to="/mon-espace" replace />} />
-          </Routes>
-        )} />
+        <Route path="/projet/*" element={<Navigate to="/mon-espace" replace />} />
+        <Route path="/mon-espace" element={<MonEspace />} />
+        <Route path="/mon-espace/:page" element={<MonEspace />} />
         <Route path="/connexion/*" element={bureau ? <ConnexionBureau /> : (
           <Routes>
             <Route index element={<Connexion />} />

@@ -1,0 +1,22 @@
+.sig {
+  position: relative;
+  display: inline-block;
+  color: var(--marque-rose);
+}
+.sig--encre { color: inherit; }
+.sig__trait {
+  position: absolute;
+  left: 0;
+  bottom: -0.12em;
+  width: 100%;
+  height: 0.21em;
+  overflow: visible;
+  pointer-events: none;
+}
+.sig__trait path {
+  fill: none;
+  stroke: var(--marque-rose);
+  stroke-width: 0.053em;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}

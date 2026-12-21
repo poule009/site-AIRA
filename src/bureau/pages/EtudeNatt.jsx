@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Bureau from '../Bureau.jsx'
+import Sig from '../../signature/Sig.jsx'
 import img1674f3 from '../../assets/img/1674f3053d.png'
 import img19bfd5 from '../../assets/img/19bfd5481f.png'
 import img27efb4 from '../../assets/img/27efb4bfa9.png'
@@ -55,7 +56,7 @@ export default function BureauEtudeNatt() {
         <div className="bureauetudenatt__section-1-1">
           <p className="bureauetudenatt__travaux-natt-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"NATT"}</span></p>
           <p className="bureauetudenatt__etude-de-cas-n-06-applicatio-1">{"ÉTUDE DE CAS · N°06 · APPLICATION MOBILE · 2026"}</p>
-          <h2 className="bureauetudenatt__natt-1">{"Natt"}</h2>
+          <h2 className="bureauetudenatt__natt-1"><Sig encre>{"Natt"}</Sig></h2>
           <p className="bureauetudenatt__une-application-de-tontine-d-1">{"Une application de tontine, de la création du groupe au suivi des cotisations."}</p>
         </div>
         <div className="bureauetudenatt__section-2-1">
@@ -173,7 +174,7 @@ export default function BureauEtudeNatt() {
                 <img className="bureauetudenatt__perforations-2" src={svg77773b56} alt="" aria-hidden="true" />
               </div>
             </div>
-            <h2 className="bureauetudenatt__trois-choix-qui-font-le-proj-1">{"Trois choix qui font le projet."}</h2>
+            <h2 className="bureauetudenatt__trois-choix-qui-font-le-proj-1">{"Trois "}<Sig>{"choix"}</Sig>{" qui font le projet."}</h2>
             <div className="bureauetudenatt__feuille-7">
               <div className="bureauetudenatt__scotch-6" />
               <h2 className="bureauetudenatt__01-2">{"01"}</h2>
@@ -239,7 +240,7 @@ export default function BureauEtudeNatt() {
           </div>
         </div>
         <div className="bureauetudenatt__pied-de-page-1">
-          <h2 className="bureauetudenatt__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}>{"projet."}</span></h2>
+          <h2 className="bureauetudenatt__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauetudenatt__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauetudenatt__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

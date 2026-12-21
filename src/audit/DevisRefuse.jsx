@@ -4,10 +4,11 @@ import HeaderAudit from './HeaderAudit.jsx'
 import svg2a9cdaf7 from '../assets/svg/icone-2a9cdaf7.svg'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './DevisRefuse.css'
+import { retourSur } from '../retour.js'
 
 export default function DevisRefuse({ onMenu }) {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   return (
     <main className="devisrefuse__racine">
       <HeaderAudit onRetour={undefined} onMenu={onMenu} />

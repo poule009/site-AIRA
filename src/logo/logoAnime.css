@@ -1,0 +1,66 @@
+/* Logo AIRA animé en continu : arrivée (une fois), puis mouvement permanent des morceaux. Aucun changement de forme ni de couleur au repos. */
+/* --u : une unité du dessin (34 par côté) ; --ra : amplitude des bras (plus grande sur la grosse icône) */
+
+/* ---- Mouvements ---- */
+@keyframes la-h{0%,100%{transform:none}25%{transform:translateX(calc(var(--u,1px)*1.6))}75%{transform:translateX(calc(var(--u,1px)*-1.6))}}
+@keyframes la-h2{0%,100%{transform:none}25%{transform:translateX(calc(var(--u,1px)*-1.6))}75%{transform:translateX(calc(var(--u,1px)*1.6))}}
+@keyframes la-r1{0%,100%{transform:none}25%{transform:rotate(calc(var(--ra,1)*-12deg))}75%{transform:rotate(calc(var(--ra,1)*8deg))}}
+@keyframes la-r2{0%,100%{transform:none}25%{transform:rotate(calc(var(--ra,1)*10deg))}75%{transform:rotate(calc(var(--ra,1)*-9deg))}}
+@keyframes la-souffle{0%,100%{transform:none}50%{transform:scale(1.07)}}
+@keyframes la-oeil{
+  0%{transform:none}
+  14%{transform:translate(calc(var(--u,1px)*.8),calc(var(--u,1px)*-.5))}
+  32%{transform:translate(calc(var(--u,1px)*-.7),calc(var(--u,1px)*.3))}
+  48%{transform:none}
+  62%{transform:translate(calc(var(--u,1px)*-.2),calc(var(--u,1px)*.8))}
+  80%{transform:translate(calc(var(--u,1px)*.7),calc(var(--u,1px)*.5))}
+  91%{transform:none}
+  93.5%{transform:scaleY(.12)}
+  96%{transform:none}
+}
+
+[data-logo-anime] [data-p="1"]{animation:la-h 3.4s ease-in-out infinite}
+[data-logo-anime] [data-p="8"]{animation:la-h2 4.1s ease-in-out infinite}
+[data-logo-anime] [data-p="5"]{animation:la-r1 4.6s ease-in-out infinite}
+[data-logo-anime] [data-p="7"]{animation:la-r2 5.3s ease-in-out infinite}
+[data-logo-anime] [data-p="3"]{animation:la-souffle 3.2s ease-in-out infinite}
+[data-logo-anime] [data-p="4"]{animation:la-oeil 8s ease-in-out infinite}
+
+/* L'œil suit le curseur */
+[data-logo-anime][data-suivi] [data-p="4"]{animation:none;transform:translate(calc(var(--u,1px)*var(--ex,0)),calc(var(--u,1px)*var(--ey,0)));transition:transform .18s ease-out}
+
+/* Grande icône (SVG) : origines de rotation exprimées dans le dessin */
+[data-logo-grand] [data-p]{transform-box:view-box;transform-origin:17px 15.63px}
+[data-logo-grand] [data-p="1"],[data-logo-grand] [data-p="8"]{transform-origin:17px 17px}
+[data-logo-grand] [data-p="2"]{transform-origin:17px 8.98px}
+[data-logo-grand] [data-p="6"]{transform-origin:17px 25.21px}
+[data-logo-grand] [data-p="0"]{transform-origin:17px 17px}
+[data-logo-grand]:not([data-logo-entree]) [data-p]{opacity:0}
+
+/* Petites icônes (images) : origines des entrées */
+img[data-p="2"]{transform-origin:50% 0}
+img[data-p="6"]{transform-origin:50% 100%}
+
+/* ---- Arrivée ---- */
+@keyframes la-fond{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:none}}
+@keyframes la-barre{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:none}}
+@keyframes la-tige-h{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:none}}
+@keyframes la-cercle{from{opacity:0;transform:scale(.2) rotate(-160deg)}to{opacity:1;transform:none}}
+@keyframes la-point{0%{opacity:0;transform:scale(0)}65%{opacity:1;transform:scale(1.8)}100%{opacity:1;transform:none}}
+@keyframes la-cote{from{opacity:0;transform:translateX(var(--la-dx))}to{opacity:1;transform:none}}
+
+/* L'arrivée se joue d'abord, puis le mouvement continu prend le relais (délai 1,6 s) */
+[data-logo-entree] [data-p="0"]{animation:la-fond .5s cubic-bezier(.22,1,.36,1) backwards}
+[data-logo-entree] [data-p="1"]{animation:la-barre .6s cubic-bezier(.22,1,.36,1) .25s backwards,la-h 3.4s ease-in-out 1.6s infinite}
+[data-logo-entree] [data-p="8"]{animation:la-barre .6s cubic-bezier(.22,1,.36,1) .4s backwards,la-h2 4.1s ease-in-out 1.6s infinite}
+[data-logo-entree] [data-p="2"]{animation:la-tige-h .6s cubic-bezier(.22,1,.36,1) .4s backwards}
+[data-logo-entree] [data-p="6"]{animation:la-tige-h .6s cubic-bezier(.22,1,.36,1) .5s backwards}
+[data-logo-entree] [data-p="3"]{animation:la-cercle .8s cubic-bezier(.22,1,.36,1) .5s backwards,la-souffle 3.2s ease-in-out 1.6s infinite}
+[data-logo-entree] [data-p="5"]{--la-dx:-3px;animation:la-cote .6s cubic-bezier(.22,1,.36,1) .7s backwards,la-r1 4.6s ease-in-out 1.6s infinite}
+[data-logo-entree] [data-p="7"]{--la-dx:3px;animation:la-cote .6s cubic-bezier(.22,1,.36,1) .7s backwards,la-r2 5.3s ease-in-out 1.6s infinite}
+[data-logo-entree] [data-p="4"]{animation:la-point .55s cubic-bezier(.22,1,.36,1) .95s backwards,la-oeil 8s ease-in-out 1.6s infinite}
+[data-logo-entree][data-suivi] [data-p="4"]{animation:none}
+
+@media (prefers-reduced-motion:reduce){
+  [data-logo-anime] [data-p]{animation:none!important;transition:none!important;opacity:1!important}
+}

@@ -1,0 +1,32 @@
+// Choix clair / sombre. Le choix de la personne est mémorisé ; sans choix, le site suit le réglage de l'appareil.
+const CLE = 'aira-theme'
+const EVT = 'aira-theme'
+
+const lire = () => { try { const v = localStorage.getItem(CLE); return v === 'sombre' || v === 'clair' ? v : null } catch { return null } }
+const systeme = () => (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'sombre' : 'clair')
+
+export const themeActuel = () => (document.documentElement.getAttribute('data-theme') === 'dark' ? 'sombre' : 'clair')
+
+function appliquer(t) {
+  document.documentElement.setAttribute('data-theme', t === 'sombre' ? 'dark' : 'light')
+  const meta = document.querySelector('meta[name="theme-color"]')
+  if (meta) meta.setAttribute('content', t === 'sombre' ? '#1c1220' : '#ffffff')
+  window.dispatchEvent(new CustomEvent(EVT, { detail: t }))
+}
+
+export function initTheme() {
+  appliquer(lire() || systeme())
+  if (window.matchMedia) {
+    const mq = window.matchMedia('(prefers-color-scheme: dark)')
+    const suivre = () => { if (!lire()) appliquer(systeme()) }
+    if (mq.addEventListener) mq.addEventListener('change', suivre)
+  }
+}
+
+export function basculerTheme() {
+  const n = themeActuel() === 'sombre' ? 'clair' : 'sombre'
+  try { localStorage.setItem(CLE, n) } catch { /* stockage indisponible : le choix vaut pour cette visite */ }
+  appliquer(n)
+}
+
+export const abonnerTheme = (cb) => { window.addEventListener(EVT, cb); return () => window.removeEventListener(EVT, cb) }

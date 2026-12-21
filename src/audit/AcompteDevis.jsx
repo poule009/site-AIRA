@@ -5,10 +5,11 @@ import Paiement from './Paiement.jsx'
 import svg05043cd1 from '../assets/svg/trait-en-vague-05043cd1.svg'
 import svg3d1e9c81 from '../assets/svg/vector-3d1e9c81.svg'
 import './AcompteDevis.css'
+import { retourSur } from '../retour.js'
 
 export default function AcompteDevis({ onMenu }) {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   return (
     <main className="acomptedevis__racine">
       <HeaderAudit onRetour={retour} onMenu={onMenu} />

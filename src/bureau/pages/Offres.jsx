@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Bureau from '../Bureau.jsx'
+import Sig from '../../signature/Sig.jsx'
 import svg0745f977 from '../../assets/svg/pointilles-0745f977.svg'
 import svg12f52549 from '../../assets/svg/cercle-total-12f52549.svg'
 import svg156d37df from '../../assets/svg/vector-156d37df.svg'
@@ -50,7 +51,7 @@ export default function BureauOffres() {
           <span className="bureauoffres__demarrer-mon-projet-1">{"Démarrer mon projet"}</span>
         </Link>
         <p className="bureauoffres__la-carte-prix-fixes-1">{"La carte · prix fixes"}</p>
-        <h2 className="bureauoffres__nos-offres-1">{"Nos offres."}</h2>
+        <h2 className="bureauoffres__nos-offres-1">{"Nos "}<Sig>{"offres."}</Sig></h2>
         <p className="bureauoffres__voyez-votre-prix-avant-de-la-1">{"Voyez votre prix avant de laisser vos coordonnées."}</p>
         <div className="bureauoffres__cadre-table-1" />
         <div className="bureauoffres__table-lumineuse-1">
@@ -207,7 +208,7 @@ export default function BureauOffres() {
             <div className="bureauoffres__manche-1" />
           </div>
         </div>
-        <h2 className="bureauoffres__vos-questions-1">{"Vos questions."}</h2>
+        <h2 className="bureauoffres__vos-questions-1">{"Vos "}<Sig>{"questions."}</Sig></h2>
         <div className="bureauoffres__fiche-question-01-1">
           <p className="bureauoffres__question-01-1">{"Question 01"}</p>
           <h2 className="bureauoffres__comment-le-prix-est-il-calcu-1">{"Comment le prix est-il calculé ?"}</h2>
@@ -223,7 +224,7 @@ export default function BureauOffres() {
           <h2 className="bureauoffres__et-apres-le-tour-de-retours-1">{"Et après le tour de retours ?"}</h2>
           <p className="bureauoffres__lire-3">{"+ Lire"}</p>
         </div>
-        <h2 className="bureauoffres__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}>{"projet."}</span></h2>
+        <h2 className="bureauoffres__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
         <Link className="bureauoffres__bouton-demarrer-mon-projet-2" to="/devis">
           <span className="bureauoffres__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
         </Link>

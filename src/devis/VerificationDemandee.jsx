@@ -5,10 +5,11 @@ import svg3b004737 from '../assets/svg/coche-de-succes-3b004737.svg'
 import svg68091d64 from '../assets/svg/icone-68091d64.svg'
 import svg7dd9a32e from '../assets/svg/icone-7dd9a32e.svg'
 import './VerificationDemandee.css'
+import { retourSur } from '../retour.js'
 
 export default function VerificationDemandee() {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   const aide = () => navigate('/aide')
   return (
     <main className="verificationdemandee__racine">

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import Bureau from '../Bureau.jsx'
-import img6968af from '../../assets/img/6968afe985.png'
+import Sig from '../../signature/Sig.jsx'
+import LogoGrand from '../../logo/LogoGrand.jsx'
 import imga49811 from '../../assets/img/a49811b113.jpg'
 import svg03394717 from '../../assets/svg/grille-03394717.svg'
 import svg156d37df from '../../assets/svg/vector-156d37df.svg'
@@ -54,7 +55,7 @@ export default function BureauAPropos() {
         </div>
         <div className="bureauapropos__section-1-1">
           <p className="bureauapropos__a-propos-2">{"À PROPOS"}</p>
-          <h2 className="bureauapropos__nous-sommes-aira-1">{"Nous sommes AIRA."}</h2>
+          <h2 className="bureauapropos__nous-sommes-aira-1">{"Nous sommes "}<Sig>{"AIRA."}</Sig></h2>
           <p className="bureauapropos__l-equipe-design-externe-des--1">{"L'équipe design externe des agences tech au Sénégal."}</p>
         </div>
         <div className="bureauapropos__section-2-1">
@@ -72,10 +73,10 @@ export default function BureauAPropos() {
             </div>
             <div className="bureauapropos__cadre-3">
               <div className="bureauapropos__scotch-3" />
-              <img className="bureauapropos__cadre-4" src={img6968af} alt="Cadre" />
+              <LogoGrand className="bureauapropos__cadre-4" />
             </div>
             <p className="bureauapropos__notre-histoire-1">{"NOTRE HISTOIRE"}</p>
-            <h2 className="bureauapropos__pourquoi-nous-existons-1">{"Pourquoi nous "}<br />{"existons."}</h2>
+            <h2 className="bureauapropos__pourquoi-nous-existons-1">{"Pourquoi nous "}<br /><Sig>{"existons."}</Sig></h2>
             <div className="bureauapropos__cadre-5">
               <div className="bureauapropos__scotch-4" />
               <p className="bureauapropos__dans-beaucoup-d-agences-tech-1">{"Dans beaucoup d'agences tech du Sénégal, personne n'est chargé de dessiner les écrans. Alors ce sont les développeurs qui s'en occupent, entre deux tâches, et les écrans se corrigent après la livraison."}</p>
@@ -271,7 +272,7 @@ export default function BureauAPropos() {
         </div>
         <div className="bureauapropos__section-7-1">
           <p className="bureauapropos__vos-questions-1">{"VOS QUESTIONS"}</p>
-          <h2 className="bureauapropos__ce-qu-on-nous-demande-le-plu-1">{"Ce qu'on nous demande le plus."}</h2>
+          <h2 className="bureauapropos__ce-qu-on-nous-demande-le-plu-1">{"Ce qu'on nous demande le "}<Sig>{"plus."}</Sig></h2>
           <div className="bureauapropos__cadre-48">
             <h2 className="bureauapropos__comment-le-prix-est-il-calcu-1">{"Comment le prix est-il calculé ?"}</h2>
             <p className="bureauapropos__selon-ce-que-vous-demandez-a-1">{"Selon ce que vous demandez : à partir de 150 000 FCFA pour un site, 200 000 pour une application, et 25 000, 50 000 ou 90 000 FCFA par écran selon sa complexité. Le calculateur l'affiche avant vos coordonnées."}</p>
@@ -298,7 +299,7 @@ export default function BureauAPropos() {
           </div>
         </div>
         <div className="bureauapropos__pied-de-page-1">
-          <h2 className="bureauapropos__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}>{"projet."}</span></h2>
+          <h2 className="bureauapropos__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauapropos__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauapropos__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

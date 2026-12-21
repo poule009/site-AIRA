@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Bureau from '../Bureau.jsx'
+import Sig from '../../signature/Sig.jsx'
 import img1674f3 from '../../assets/img/1674f3053d.png'
 import img19bfd5 from '../../assets/img/19bfd5481f.png'
 import img32a078 from '../../assets/img/32a078127b.png'
@@ -54,7 +55,7 @@ export default function BureauEtudeNdawal() {
         <div className="bureauetudendawal__section-1-1">
           <p className="bureauetudendawal__travaux-ndawal-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"NDAWAL"}</span></p>
           <p className="bureauetudendawal__etude-de-cas-n-05-site-web-2-1">{"ÉTUDE DE CAS · N°05 · SITE WEB · 2026"}</p>
-          <h2 className="bureauetudendawal__ndawal-1">{"Ndawal"}</h2>
+          <h2 className="bureauetudendawal__ndawal-1"><Sig encre>{"Ndawal"}</Sig></h2>
           <p className="bureauetudendawal__le-site-d-un-restaurant-de-l-1">{"Le site d’un restaurant, de la découverte du menu à la réservation."}</p>
         </div>
         <div className="bureauetudendawal__section-2-1">
@@ -171,7 +172,7 @@ export default function BureauEtudeNdawal() {
                 <img className="bureauetudendawal__perforations-2" src={svg77773b56} alt="" aria-hidden="true" />
               </div>
             </div>
-            <h2 className="bureauetudendawal__trois-choix-qui-font-le-proj-1">{"Trois choix qui font le projet."}</h2>
+            <h2 className="bureauetudendawal__trois-choix-qui-font-le-proj-1">{"Trois "}<Sig>{"choix"}</Sig>{" qui font le projet."}</h2>
             <div className="bureauetudendawal__feuille-7">
               <div className="bureauetudendawal__scotch-6" />
               <h2 className="bureauetudendawal__01-2">{"01"}</h2>
@@ -237,7 +238,7 @@ export default function BureauEtudeNdawal() {
           </div>
         </div>
         <div className="bureauetudendawal__pied-de-page-1">
-          <h2 className="bureauetudendawal__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}>{"projet."}</span></h2>
+          <h2 className="bureauetudendawal__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauetudendawal__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauetudendawal__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

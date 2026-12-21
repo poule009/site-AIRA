@@ -4,10 +4,11 @@ import HeaderAudit from './HeaderAudit.jsx'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import svgbfdfd036 from '../assets/svg/icone-bfdfd036.svg'
 import './ModificationDemandee.css'
+import { retourSur } from '../retour.js'
 
 export default function ModificationDemandee({ onMenu }) {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   return (
     <main className="modificationdemandee__racine">
       <HeaderAudit onRetour={undefined} onMenu={onMenu} />

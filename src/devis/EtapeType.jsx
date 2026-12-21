@@ -3,10 +3,11 @@ import BarreHaut from './BarreHaut.jsx'
 import CarteChoix from './CarteChoix.jsx'
 import svg310047dc from '../assets/svg/vague-310047dc.svg'
 import './EtapeType.css'
+import { retourSur } from '../retour.js'
 
 export default function EtapeType() {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   const aide = () => navigate('/aide')
   const choisir = (k) => navigate(k === 'amelioration' ? '/devis/amelioration' : `/devis/${k}`)
   return (

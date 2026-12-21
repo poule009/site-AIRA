@@ -2,10 +2,11 @@ import { useNavigate } from 'react-router-dom'
 import Bouton from './Bouton.jsx'
 import { WHATSAPP_NUMERO, ouvrirWhatsApp } from './whatsapp.js'
 import './AideWhatsApp.css'
+import { retourSur } from '../retour.js'
 
 export default function AideWhatsApp() {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   const ouvrir = () => ouvrirWhatsApp('Bonjour, j’ai besoin d’aide.')
   return (
     <main className="aidewhatsapp__racine">

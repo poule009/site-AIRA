@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom'
+import { FLUIDE_ACCUEIL } from './fluideAccueil.js'
 import Bureau from '../Bureau.jsx'
+import Sig from '../../signature/Sig.jsx'
 import img27efb4 from '../../assets/img/27efb4bfa9.png'
 import img376860 from '../../assets/img/3768609ee9.png'
 import imgff7442 from '../../assets/img/ff7442b3f1.png'
@@ -43,7 +45,7 @@ import './Accueil.css'
 
 export default function BureauAccueil() {
   return (
-    <Bureau hauteur={5256}>
+    <Bureau hauteur={5256} fluide={FLUIDE_ACCUEIL}>
       <div className="bureauaccueil__racine">
         <Link className="bureauaccueil__icone-aira-1" to="/">
           <div className="bureauaccueil__group-1">
@@ -308,11 +310,11 @@ export default function BureauAccueil() {
           <p className="bureauaccueil__note-6-8-1"><span style={{color: "var(--neutres-encre)", fontWeight: 600, fontSize: 22}}>{"6/8"}</span><span style={{color: "var(--neutres-encre)", fontWeight: 600, fontSize: 14}}>{" · corrigent après la livraison"}</span></p>
           <p className="bureauaccueil__questionnaire-aira-28-octobr-1">{"Questionnaire AIRA, 28 octobre au 5 novembre 2026. Une tendance, pas une statistique."}</p>
           <p className="bureauaccueil__le-constat-8-structures-inte-1">{"Le constat · 8 structures interrogées"}</p>
-          <h2 className="bureauaccueil__dans-5-structures-sur-8-ce-s-1">{"Dans 5 structures sur 8, ce sont les développeurs qui dessinent les écrans."}</h2>
+          <h2 className="bureauaccueil__dans-5-structures-sur-8-ce-s-1">{"Dans 5 structures sur 8, ce sont les développeurs qui "}<Sig>{"dessinent"}</Sig>{" les écrans."}</h2>
           <p className="bureauaccueil__et-6-sur-8-corrigent-des-ecr-1">{"Et 6 sur 8 corrigent des écrans après la livraison. Vos développeurs développent. Nous dessinons les écrans."}</p>
         </div>
         <p className="bureauaccueil__l-exposition-piece-n-01-1">{"L'exposition · pièce n°01"}</p>
-        <h2 className="bureauaccueil__des-ecrans-a-juger-sur-piece-1">{"Des écrans à juger sur pièces."}</h2>
+        <h2 className="bureauaccueil__des-ecrans-a-juger-sur-piece-1">{"Des écrans à juger sur "}<Sig>{"pièces."}</Sig></h2>
         <p className="bureauaccueil__visiter-l-exposition-6-proje-1">{"Visiter l'exposition · 6 projets →"}</p>
         <div className="bureauaccueil__soulignement-1" />
         <div className="bureauaccueil__cadre-exposition-1">
@@ -355,7 +357,7 @@ export default function BureauAccueil() {
         <div className="bureauaccueil__filet-6" />
         <div className="bureauaccueil__nos-offres-fond-1" />
         <p className="bureauaccueil__la-carte-prix-fixes-1">{"La carte · prix fixes"}</p>
-        <h2 className="bureauaccueil__nos-offres-1">{"Nos offres."}</h2>
+        <h2 className="bureauaccueil__nos-offres-1">{"Nos "}<Sig>{"offres."}</Sig></h2>
         <p className="bureauaccueil__voyez-votre-prix-avant-de-la-1">{"Voyez votre prix avant de laisser vos coordonnées."}</p>
         <Link className="bureauaccueil__bouton-voir-la-carte-complet-1" to="/offres">
           <span className="bureauaccueil__voir-la-carte-complete-1">{"Voir la carte complète"}</span>
@@ -375,7 +377,7 @@ export default function BureauAccueil() {
           <p className="bureauaccueil__votre-produit-existe-mais-se-1">{"Votre produit existe, mais ses utilisateurs s'y perdent · rapport en 5 jours ouvrés"}</p>
         </div>
         <p className="bureauaccueil__le-chemin-1">{"Le chemin"}</p>
-        <h2 className="bureauaccueil__de-votre-idee-a-la-decision-1">{"De votre idée à la décision."}</h2>
+        <h2 className="bureauaccueil__de-votre-idee-a-la-decision-1">{"De votre idée à la "}<Sig>{"décision."}</Sig></h2>
         <img className="bureauaccueil__pointilles-du-chemin-1" src={svgaf532e3b} alt="" aria-hidden="true" />
         <div className="bureauaccueil__objet-1-votre-besoin-1">
           <p className="bureauaccueil__votre-besoin-1">{"Votre besoin"}</p>
@@ -450,7 +452,7 @@ export default function BureauAccueil() {
         <div className="bureauaccueil__pied-de-page-1">
           <img className="bureauaccueil__vague-pied-1" src={svg353bcd4b} alt="" aria-hidden="true" />
         </div>
-        <h2 className="bureauaccueil__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}>{"projet."}</span></h2>
+        <h2 className="bureauaccueil__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
         <Link className="bureauaccueil__bouton-demarrer-mon-projet-3" to="/devis">
           <span className="bureauaccueil__demarrer-mon-projet-3">{"Démarrer mon projet"}</span>
         </Link>

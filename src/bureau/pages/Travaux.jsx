@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Bureau from '../Bureau.jsx'
+import Sig from '../../signature/Sig.jsx'
 import img067f4c from '../../assets/img/067f4cf2cb.png'
 import img1674f3 from '../../assets/img/1674f3053d.png'
 import img19bfd5 from '../../assets/img/19bfd5481f.png'
@@ -53,7 +54,7 @@ export default function BureauTravaux() {
           <Link className="bureautravaux__mon-espace-1" to="/connexion">{"Mon espace"}</Link>
         </div>
         <p className="bureautravaux__travaux-6-projets-2026-1">{"Travaux · 6 projets · 2026"}</p>
-        <h2 className="bureautravaux__sur-la-table-1">{"Sur la table."}</h2>
+        <h2 className="bureautravaux__sur-la-table-1">{"Sur la "}<Sig>{"table."}</Sig></h2>
         <p className="bureautravaux__des-ecrans-a-juger-sur-piece-1">{"Des écrans à juger sur pièces."}</p>
         <div className="bureautravaux__filtres-1">
           <div className="bureautravaux__filtre-tous-6-1">
@@ -218,7 +219,7 @@ export default function BureauTravaux() {
           <div className="bureautravaux__scotch-ndawal-1" />
         </div>
         <p className="bureautravaux__survolez-un-tirage-pour-le-r-1">{"Survolez un tirage pour le redresser · cliquez pour ouvrir l'étude"}</p>
-        <h2 className="bureautravaux__titre-pied-1">{"Votre projet,"}<br />{"prochain tirage ?"}</h2>
+        <h2 className="bureautravaux__titre-pied-1">{"Votre projet,"}<br />{"prochain "}<Sig>{"tirage"}</Sig>{" ?"}</h2>
         <Link className="bureautravaux__bouton-demarrer-mon-projet-2" to="/devis">
           <span className="bureautravaux__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
         </Link>

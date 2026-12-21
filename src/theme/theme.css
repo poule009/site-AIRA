@@ -1,0 +1,20 @@
+/* Bouton de thème (le reste du mode sombre est dans sombre.css, généré) */
+.btheme { display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px; padding:0; border:0; border-radius:999px; background:transparent; color:var(--neutres-encre); box-shadow:inset 0 0 0 1px #cfc8d6; cursor:pointer; transition:color .15s, box-shadow .15s, background .15s; }
+.btheme:hover { color:var(--marque-rose); box-shadow:inset 0 0 0 1px var(--marque-rose); }
+.btheme:focus-visible { outline:2px solid var(--marque-rose); outline-offset:3px; }
+.btheme:active { transform:scale(.94); }
+.btheme svg { display:block; }
+
+/* ligne « Mode sombre » du menu mobile : même pastille contour que « Écrire sur WhatsApp » */
+.btheme-menu { appearance:none; border:0; width:100%; font:inherit; cursor:pointer; gap:10px; }
+.btheme-menu svg { flex-shrink:0; }
+
+/* version sombre */
+html[data-theme="dark"] .btheme { color:#faf8f5; box-shadow:inset 0 0 0 1px #776b7b; }
+html[data-theme="dark"] .btheme:hover { color:#f3a6c0; box-shadow:inset 0 0 0 1px #f3a6c0; }
+html[data-theme="dark"] .btheme:focus-visible { outline-color:#f3a6c0; }
+
+/* léger fondu quand on change de thème (pas si la personne préfère moins d'animation) */
+@media (prefers-reduced-motion: no-preference) {
+  html.theme-fondu, html.theme-fondu body, html.theme-fondu * { transition: background-color .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease !important; }
+}

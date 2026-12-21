@@ -1,0 +1,36 @@
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
+import { ecrire, lire } from '../stockage.js'
+import { ETAT_INITIAL, estimer } from './estimation.js'
+
+const Ctx = createContext(null)
+const CLE = 'tunnel'
+
+export function TunnelProvider({ children }) {
+  const [etat, setEtat] = useState(() => ({ ...ETAT_INITIAL, ...(lire(CLE, {}) || {}), contact: { ...ETAT_INITIAL.contact, ...((lire(CLE, {}) || {}).contact || {}) } }))
+  useEffect(() => { ecrire(CLE, etat) }, [etat])
+  const maj = useCallback((patch) => setEtat((e) => ({ ...e, ...(typeof patch === 'function' ? patch(e) : patch) })), [])
+  const majContact = useCallback((champ, v) => setEtat((e) => ({ ...e, contact: { ...e.contact, [champ]: v } })), [])
+  const remettre = useCallback(() => setEtat({ ...ETAT_INITIAL, contact: { ...ETAT_INITIAL.contact } }), [])
+  const valeur = useMemo(() => ({ etat, maj, majContact, remettre }), [etat, maj, majContact, remettre])
+  return <Ctx.Provider value={valeur}>{children}</Ctx.Provider>
+}
+
+export const useTunnel = () => useContext(Ctx)
+
+// Les 4 étapes ; le mobile découpe l'étape 1 en deux écrans et l'étape 3 en deux écrans.
+export const ETAPES = [
+  { n: 1, chemin: '/devis', titre: 'Nature du projet' },
+  { n: 2, chemin: '/devis/existant', titre: 'Votre existant graphique' },
+  { n: 3, chemin: '/devis/budget', titre: 'Budget, délais et contexte' },
+  { n: 4, chemin: '/devis/estimation', titre: 'Récapitulatif' },
+]
+
+export const contactValide = (c) => {
+  const joignable = c.canal === 'whatsapp' ? c.numero.replace(/\D/g, '').length >= 9 : /^\S+@\S+\.\S+$/.test(c.email)
+  return c.prenom.trim().length > 0 && joignable
+}
+
+export function resumeTexte(e) {
+  const r = estimer(e, 4)
+  return [r.prestation.nom, `${r.volume.libelle} écrans`, r.complexite.nom.toLowerCase()].join(' · ')
+}

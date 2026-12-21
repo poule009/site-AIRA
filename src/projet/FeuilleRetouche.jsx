@@ -4,11 +4,12 @@ import { useNavigate } from 'react-router-dom'
 import { ecrire } from '../stockage.js'
 import { envoyerDemande } from '../devis/envoi.js'
 import './FeuilleRetouche.css'
+import { retourSur } from '../retour.js'
 
 export default function FeuilleRetouche({ onFermer }) {
   const titre = "Votre retouche."
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   const [texte, setTexte] = useState('')
   const envoyer = () => { envoyerDemande('retouche', { texte }); ecrire('projet', 'retouche'); navigate('/projet/prototype/retouche-envoyee') }
   return (

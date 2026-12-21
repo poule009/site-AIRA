@@ -4,6 +4,7 @@ import Bouton from './Bouton.jsx'
 import FeuillePlusAcces from './FeuillePlusAcces.jsx'
 import svgfdec3e70 from '../assets/svg/icone-fdec3e70.svg'
 import './Connexion.css'
+import { retourSur } from '../retour.js'
 
 export default function Connexion() {
   const navigate = useNavigate()
@@ -14,7 +15,7 @@ export default function Connexion() {
   const titre = 'Plus accès à ce code ?'
   const choisirCanal = (c) => { if (c !== canal) { setCanal(c); setValeur(state?.canal === c ? state.valeur : '') } }
   const pret = canal === 'whatsapp' ? valeur.replace(/\D/g, '').length >= 9 : /^\S+@\S+\.\S+$/.test(valeur)
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   // Pas de service d'envoi branché : on passe à l'écran du code.
   const recevoir = () => pret && navigate('/connexion/code', { state: { canal, valeur: valeur.trim() } })
   return (

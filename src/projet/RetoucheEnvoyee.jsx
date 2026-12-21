@@ -2,10 +2,11 @@ import { useNavigate } from 'react-router-dom'
 import Bouton from '../devis/Bouton.jsx'
 import svg9d65cc99 from '../assets/svg/coche-de-succes-9d65cc99.svg'
 import './RetoucheEnvoyee.css'
+import { retourSur } from '../retour.js'
 
 export default function RetoucheEnvoyee() {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   return (
     <main className="retoucheenvoyee__racine">
       <div className="retoucheenvoyee__barre-du-haut-1">

@@ -5,10 +5,11 @@ import Paiement from './Paiement.jsx'
 import svg3d1e9c81 from '../assets/svg/vector-3d1e9c81.svg'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './SoldeAudit.css'
+import { retourSur } from '../retour.js'
 
 export default function SoldeAudit({ onMenu }) {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   return (
     <main className="soldeaudit__racine">
       <HeaderAudit onRetour={retour} onMenu={onMenu} />

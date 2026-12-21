@@ -10,10 +10,11 @@ import svg50108775 from '../assets/svg/pastille-3-50108775.svg'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import svgc74f1a49 from '../assets/svg/vague-verticale-c74f1a49.svg'
 import './OffreAudit.css'
+import { retourSur } from '../retour.js'
 
 export default function OffreAudit({ onMenu }) {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   const demander = () => navigate('/audit/produit')
   const exemple = () => navigate('/audit/exemple')
   return (

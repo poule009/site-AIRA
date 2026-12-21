@@ -1,9 +1,10 @@
 import { ecrire } from '../stockage.js'
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Navigate, useLocation, useNavigate } from 'react-router-dom'
 import Bouton from './Bouton.jsx'
 import svgfdec3e70 from '../assets/svg/icone-fdec3e70.svg'
 import './CodeAcces.css'
+import { retourSur } from '../retour.js'
 
 export default function CodeAcces() {
   const navigate = useNavigate()
@@ -11,10 +12,12 @@ export default function CodeAcces() {
   const saisie = useRef(null)
   const [chiffres, setChiffres] = useState('')
   const [renvoye, setRenvoye] = useState(false)
+  const [attente, setAttente] = useState(0)
+  useEffect(() => { if (attente <= 0) return undefined; const t = setTimeout(() => setAttente((a) => a - 1), 1000); return () => clearTimeout(t) }, [attente])
   if (!state?.valeur) return <Navigate to="/connexion" replace />
   const { canal, valeur } = state
-  const retour = () => navigate(-1)
-  const renvoyer = () => setRenvoye(true)
+  const retour = () => retourSur(navigate)
+  const renvoyer = () => { if (attente > 0) return; setRenvoye(true); setAttente(30) }
   // Pas de vérification du code : il faut un service d'envoi et de contrôle. Pour l'instant, l'espace client n'est pas construit.
   const entrer = () => { if (chiffres.length !== 6) return; ecrire('session', true); navigate('/mon-espace') }
   return (
@@ -50,11 +53,8 @@ export default function CodeAcces() {
           </button>
         </div>
         <Bouton className="codeacces__bouton-1" inactif={chiffres.length < 6} onClick={entrer}>Entrer</Bouton>
-        {renvoye ? (
-          <p className="codeacces__renvoye" role="status">Nouveau code envoyé.</p>
-        ) : (
-          <Bouton className="codeacces__bouton-2" contour onClick={renvoyer}>Renvoyer le code</Bouton>
-        )}
+        {renvoye && <p className="codeacces__renvoye" role="status">Nouveau code envoyé.</p>}
+        <Bouton className="codeacces__bouton-2" contour inactif={attente > 0} onClick={renvoyer}>{attente > 0 ? `Renvoyer le code (${attente} s)` : 'Renvoyer le code'}</Bouton>
       </div>
     </main>
   )

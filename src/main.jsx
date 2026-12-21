@@ -4,6 +4,11 @@ import { BrowserRouter, HashRouter } from 'react-router-dom'
 import './styles/fonts.css'
 import './styles/tokens.css'
 import './styles/global.css'
+import './theme/sombre.css'
+import './logo/logoAnime.css'
+import { installerLogoAnime } from './logo/logoAnime.js'
+import { initTheme } from './theme/theme.js'
+import { installerSvgSombre } from './theme/svgSombre.js'
 import App from './App.jsx'
 import { installerChamps } from './champs.js'
 
@@ -18,4 +23,7 @@ createRoot(document.getElementById('root')).render(
   </StrictMode>,
 )
 
+initTheme()
+installerSvgSombre()
+installerLogoAnime()
 installerChamps()

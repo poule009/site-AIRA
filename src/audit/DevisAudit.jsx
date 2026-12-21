@@ -6,10 +6,11 @@ import svg0019d0b8 from '../assets/svg/vector-0019d0b8.svg'
 import svg3d1e9c81 from '../assets/svg/vector-3d1e9c81.svg'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './DevisAudit.css'
+import { retourSur } from '../retour.js'
 
 export default function DevisAudit({ onMenu }) {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   return (
     <main className="devisaudit__racine">
       <HeaderAudit onRetour={retour} onMenu={onMenu} />

@@ -3,9 +3,13 @@ import { urlWhatsApp } from '../devis/whatsapp.js'
 import svgb242dc05 from '../assets/svg/fleche-b242dc05.svg'
 import svgd22b11ae from '../assets/svg/logo-aira-d22b11ae.svg'
 import svgfb847e88 from '../assets/svg/fermer-fb847e88.svg'
+import { useTheme } from '../theme/useTheme.js'
+import { Lune, Soleil } from '../theme/Icones.jsx'
+import '../theme/theme.css'
 import './MenuOverlay.css'
 
 export default function MenuOverlay({ onClose, demandes }) {
+  const { sombre, basculer } = useTheme()
   return (
     <div className="menuoverlay__racine" role="dialog" aria-modal="true" aria-label="Menu">
       <div className="menuoverlay__racine__inner">
@@ -49,6 +53,10 @@ export default function MenuOverlay({ onClose, demandes }) {
           <a className="menuoverlay__bouton-2" href={urlWhatsApp("Bonjour, je voudrais en savoir plus sur AIRA.")} target="_blank" rel="noopener noreferrer">
             <span className="menuoverlay__bouton-3">{"Écrire sur WhatsApp"}</span>
           </a>
+          <button className="menuoverlay__bouton-2 btheme-menu" type="button" onClick={basculer} aria-pressed={sombre}>
+            <span className="menuoverlay__bouton-3" style={{ display: 'inline-flex' }}>{sombre ? <Soleil /> : <Lune />}</span>
+            <span className="menuoverlay__bouton-3">{sombre ? 'Mode clair' : 'Mode sombre'}</span>
+          </button>
         </div>
       </div>
       </div>

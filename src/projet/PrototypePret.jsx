@@ -7,10 +7,11 @@ import svg53a636a5 from '../assets/svg/icone-53a636a5.svg'
 import svg5ae8bfea from '../assets/svg/icone-5ae8bfea.svg'
 import svge1d2517d from '../assets/svg/icone-e1d2517d.svg'
 import './PrototypePret.css'
+import { retourSur } from '../retour.js'
 
 export default function PrototypePret() {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   return (
     <main className="prototypepret__racine">
       <div className="prototypepret__barre-du-haut-1">

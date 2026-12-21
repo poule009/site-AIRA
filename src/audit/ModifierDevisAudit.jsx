@@ -5,10 +5,11 @@ import { useState } from 'react'
 import { envoyerDemande } from '../devis/envoi.js'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './ModifierDevisAudit.css'
+import { retourSur } from '../retour.js'
 
 export default function ModifierDevisAudit({ onMenu }) {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   const [texte, setTexte] = useState('')
   const envoyer = () => { envoyerDemande('audit-modification', { texte }); navigate('/audit/devis/modification-demandee') }
   return (

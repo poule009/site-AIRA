@@ -1,6 +1,6 @@
 .mb { position:fixed; top:0; left:0; width:100%; height:calc(86 * var(--mb-echelle, 1) * 1px); background:#ffffff; z-index:1000; overflow:hidden; transition:box-shadow .2s; }
 .mb--ombre { box-shadow:0 2px 14px rgba(30,18,32,.12); }
-.mb__interieur { position:absolute; left:0; top:0; width:1440px; height:86px; transform-origin:top left; transform:scale(var(--mb-echelle, 1)); font-family:'Instrument Sans', sans-serif; color:var(--neutres-encre); }
+.mb__interieur { position:absolute; left:var(--aira-dec, 0px); top:0; width:calc(1440px + var(--aira-e, 0px)); height:86px; transform-origin:top left; transform:scale(var(--mb-echelle, 1)); font-family:'Instrument Sans', sans-serif; color:var(--neutres-encre); }
 .mb__icone-aira-1{position:absolute;left:108px;top:28px;width:30.00px;height:30.00px}
 .mb__group-1{position:absolute;left:0.00px;top:0.00px;width:30.00px;height:30.00px}
 .mb__vector-1{position:absolute;left:0.00px;top:0.00px;width:30.00px;height:30.00px}
@@ -22,3 +22,7 @@
 .mb__bouton span { color:#ffffff; font-size:15px; font-weight:600; line-height:20px; white-space:nowrap; }
 .mb__bouton:hover { background:var(--marque-rose); }
 .mb a:focus-visible { outline:2px solid var(--marque-rose); outline-offset:3px; border-radius:6px; }
+
+.mb__menu-1, .mb__bouton { margin-left: var(--aira-e, 0px); }
+
+.mb__theme { position:absolute; left:1352px; top:23px; margin-left: var(--aira-e, 0px); }

@@ -1,0 +1,50 @@
+/* La flèche n'est cachée qu'une fois la goutte prête (classe posée au premier mouvement de souris) */
+html.curseur-eau-actif, html.curseur-eau-actif * { cursor: none !important; }
+html.curseur-eau-actif input, html.curseur-eau-actif textarea, html.curseur-eau-actif [contenteditable="true"] { cursor: text !important; }
+html.curseur-eau-actif select { cursor: default !important; }
+
+.curseur-eau { position: fixed; inset: 0; pointer-events: none; z-index: 2147483000; }
+.curseur-eau__couche { position: absolute; inset: 0; }
+
+.curseur-eau__goutte {
+  position: absolute;
+  left: 0; top: 0;
+  width: 240px; height: 240px;
+  opacity: 0;
+  transition: opacity .18s ease;
+  will-change: transform;
+  /* le filtre soude les gouttes entre elles ; le liseré et l'ombre donnent le bord de l'eau, en encre, sans nouvelle couleur */
+  filter: url(#curseur-goo) drop-shadow(0 0 .8px rgba(28,18,32,.9)) drop-shadow(0 0 .6px rgba(28,18,32,.5)) drop-shadow(0 6px 6px rgba(28,18,32,.2));
+}
+.curseur-eau__goutte--vue { opacity: .94; }
+.curseur-eau__goutte--cache { opacity: 0; }
+/* sur ce qui se clique : la goutte grossit et devient plus transparente */
+.curseur-eau__goutte--lentille { opacity: .5; }
+
+.curseur-eau__blob {
+  position: absolute;
+  left: 120px; top: 120px;
+  border-radius: 50%;
+  /* reflet clair en haut à gauche, creux plus gris en bas à droite : un volume d'eau */
+  background: radial-gradient(circle at 32% 26%, #ffffff 0 14%, #eeedf2 38%, #c9c5d1 100%);
+}
+.curseur-eau__blob--0 { width: 22px; height: 22px; }
+.curseur-eau__blob--1 { width: 17px; height: 17px; }
+.curseur-eau__blob--2 { width: 13px; height: 13px; }
+.curseur-eau__blob--3 { width: 10px; height: 10px; }
+
+/* onde au clic : un anneau qui s'élargit et s'efface */
+.curseur-eau__onde {
+  position: absolute;
+  width: 20px; height: 20px;
+  margin: -10px 0 0 -10px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255,255,255,.9);
+  box-shadow: 0 0 0 1px rgba(28,18,32,.22), inset 0 0 0 1px rgba(28,18,32,.12);
+  animation: curseur-eau-onde .7s cubic-bezier(.2,.7,.3,1) forwards;
+}
+.curseur-eau__onde--2 { animation-delay: .12s; opacity: 0; animation-fill-mode: both; }
+@keyframes curseur-eau-onde {
+  from { transform: scale(.5); opacity: .95; }
+  to   { transform: scale(4.2); opacity: 0; }
+}

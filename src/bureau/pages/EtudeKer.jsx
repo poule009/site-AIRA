@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Bureau from '../Bureau.jsx'
+import Sig from '../../signature/Sig.jsx'
 import img067f4c from '../../assets/img/067f4cf2cb.png'
 import img27efb4 from '../../assets/img/27efb4bfa9.png'
 import img376860 from '../../assets/img/3768609ee9.png'
@@ -55,7 +56,7 @@ export default function BureauEtudeKer() {
         <div className="bureauetudeker__section-1-1">
           <p className="bureauetudeker__travaux-ker-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"KËR"}</span></p>
           <p className="bureauetudeker__etude-de-cas-n-02-concept-ui-1">{"ÉTUDE DE CAS · N°02 · CONCEPT UI · 2026"}</p>
-          <h2 className="bureauetudeker__ker-une-boutique-de-meubles--1">{"Kër, une boutique de meubles à Dakar"}</h2>
+          <h2 className="bureauetudeker__ker-une-boutique-de-meubles--1">{"Kër, une boutique de meubles à "}<Sig>{"Dakar"}</Sig></h2>
           <p className="bureauetudeker__un-concept-d-application-mob-1">{"Un concept d’application mobile, du catalogue au panier."}</p>
         </div>
         <div className="bureauetudeker__section-2-1">
@@ -169,7 +170,7 @@ export default function BureauEtudeKer() {
                 <img className="bureauetudeker__perforations-2" src={svg77773b56} alt="" aria-hidden="true" />
               </div>
             </div>
-            <h2 className="bureauetudeker__trois-choix-qui-font-le-proj-1">{"Trois choix qui font le projet."}</h2>
+            <h2 className="bureauetudeker__trois-choix-qui-font-le-proj-1">{"Trois "}<Sig>{"choix"}</Sig>{" qui font le projet."}</h2>
             <div className="bureauetudeker__feuille-7">
               <div className="bureauetudeker__scotch-6" />
               <h2 className="bureauetudeker__01-2">{"01"}</h2>
@@ -235,7 +236,7 @@ export default function BureauEtudeKer() {
           </div>
         </div>
         <div className="bureauetudeker__pied-de-page-1">
-          <h2 className="bureauetudeker__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}>{"projet."}</span></h2>
+          <h2 className="bureauetudeker__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauetudeker__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauetudeker__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

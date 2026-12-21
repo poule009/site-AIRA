@@ -1,5 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { Link, useLocation } from 'react-router-dom'
+import { mesure } from './mesure.js'
+import BoutonTheme from '../theme/BoutonTheme.jsx'
 import './MenuBlanc.css'
 
 // Menu de navigation blanc, fixe, identique sur toutes les pages en version ordinateur (public, audit, devis, connexion, Mon espace).
@@ -17,7 +19,7 @@ export default function MenuBlanc() {
   const { pathname } = useLocation()
   const ref = useRef(null)
   useEffect(() => {
-    const maj = () => ref.current?.style.setProperty('--mb-echelle', String(Math.max(document.documentElement.clientWidth, 1) / 1440))
+    const maj = () => { const { echelle } = mesure(); ref.current?.style.setProperty('--mb-echelle', String(echelle)) }
     const ombre = () => ref.current?.classList.toggle('mb--ombre', window.scrollY > 4)
     maj(); ombre()
     window.addEventListener('resize', maj)
@@ -35,6 +37,7 @@ export default function MenuBlanc() {
           ))}
         </nav>
         <Link to="/devis" className="mb__bouton"><span>Démarrer mon projet</span></Link>
+        <BoutonTheme className="mb__theme" />
       </div>
     </div>
   )

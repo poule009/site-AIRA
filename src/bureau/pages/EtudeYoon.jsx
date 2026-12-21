@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Bureau from '../Bureau.jsx'
+import Sig from '../../signature/Sig.jsx'
 import img067f4c from '../../assets/img/067f4cf2cb.png'
 import img19bfd5 from '../../assets/img/19bfd5481f.png'
 import img32a078 from '../../assets/img/32a078127b.png'
@@ -53,7 +54,7 @@ export default function BureauEtudeYoon() {
         <div className="bureauetudeyoon__section-1-1">
           <p className="bureauetudeyoon__travaux-yoon-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"YOON"}</span></p>
           <p className="bureauetudeyoon__etude-de-cas-n-04-applicatio-1">{"ÉTUDE DE CAS · N°04 · APPLICATION MOBILE · 2026"}</p>
-          <h2 className="bureauetudeyoon__yoon-1">{"Yoon"}</h2>
+          <h2 className="bureauetudeyoon__yoon-1"><Sig encre>{"Yoon"}</Sig></h2>
           <p className="bureauetudeyoon__une-application-de-suivi-de--1">{"Une application de suivi de livraison, de la commande à la réception."}</p>
         </div>
         <div className="bureauetudeyoon__section-2-1">
@@ -171,7 +172,7 @@ export default function BureauEtudeYoon() {
                 <img className="bureauetudeyoon__perforations-2" src={svg77773b56} alt="" aria-hidden="true" />
               </div>
             </div>
-            <h2 className="bureauetudeyoon__trois-choix-qui-font-le-proj-1">{"Trois choix qui font le projet."}</h2>
+            <h2 className="bureauetudeyoon__trois-choix-qui-font-le-proj-1">{"Trois "}<Sig>{"choix"}</Sig>{" qui font le projet."}</h2>
             <div className="bureauetudeyoon__feuille-7">
               <div className="bureauetudeyoon__scotch-6" />
               <h2 className="bureauetudeyoon__01-2">{"01"}</h2>
@@ -235,7 +236,7 @@ export default function BureauEtudeYoon() {
           </div>
         </div>
         <div className="bureauetudeyoon__pied-de-page-1">
-          <h2 className="bureauetudeyoon__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}>{"projet."}</span></h2>
+          <h2 className="bureauetudeyoon__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauetudeyoon__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauetudeyoon__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

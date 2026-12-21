@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import Bureau from '../Bureau.jsx'
+import Sig from '../../signature/Sig.jsx'
 import img067f4c from '../../assets/img/067f4cf2cb.png'
 import img32a078 from '../../assets/img/32a078127b.png'
 import img7e18b1 from '../../assets/img/7e18b13813.png'
@@ -54,7 +55,7 @@ export default function BureauEtudeWer() {
         <div className="bureauetudewer__section-1-1">
           <p className="bureauetudewer__travaux-wer-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"WÉR"}</span></p>
           <p className="bureauetudewer__etude-de-cas-n-03-site-web-2-1">{"ÉTUDE DE CAS · N°03 · SITE WEB · 2026"}</p>
-          <h2 className="bureauetudewer__wer-1">{"Wér"}</h2>
+          <h2 className="bureauetudewer__wer-1"><Sig encre>{"Wér"}</Sig></h2>
           <p className="bureauetudewer__le-site-d-un-cabinet-de-sant-1">{"Le site d’un cabinet de santé, de la présentation à la prise de rendez-vous."}</p>
         </div>
         <div className="bureauetudewer__section-2-1">
@@ -171,7 +172,7 @@ export default function BureauEtudeWer() {
                 <img className="bureauetudewer__perforations-2" src={svg77773b56} alt="" aria-hidden="true" />
               </div>
             </div>
-            <h2 className="bureauetudewer__trois-choix-qui-font-le-proj-1">{"Trois choix qui font le projet."}</h2>
+            <h2 className="bureauetudewer__trois-choix-qui-font-le-proj-1">{"Trois "}<Sig>{"choix"}</Sig>{" qui font le projet."}</h2>
             <div className="bureauetudewer__feuille-7">
               <div className="bureauetudewer__scotch-6" />
               <h2 className="bureauetudewer__01-2">{"01"}</h2>
@@ -237,7 +238,7 @@ export default function BureauEtudeWer() {
           </div>
         </div>
         <div className="bureauetudewer__pied-de-page-1">
-          <h2 className="bureauetudewer__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}>{"projet."}</span></h2>
+          <h2 className="bureauetudewer__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauetudewer__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauetudewer__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

@@ -9,10 +9,11 @@ import svg1cbf8675 from '../assets/svg/vector-1cbf8675.svg'
 import svg3d1e9c81 from '../assets/svg/vector-3d1e9c81.svg'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './ExempleRapport.css'
+import { retourSur } from '../retour.js'
 
 export default function ExempleRapport({ onMenu }) {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   const demander = () => navigate('/audit/produit')
   return (
     <main className="exemplerapport__racine">

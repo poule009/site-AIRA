@@ -12,13 +12,14 @@ import DetailFacultatif from './DetailFacultatif.jsx'
 import svg42a03945 from '../assets/svg/vague-42a03945.svg'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './ProduitAudit.css'
+import { retourSur } from '../retour.js'
 
 export default function ProduitAudit({ onMenu }) {
   const navigate = useNavigate()
   const d = useAudit()
   const fichier = useRef(null)
   const [erreur, setErreur] = useState(false)
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   const continuer = () => { if (!d.tache) { setErreur(true); return } navigate('/audit/contact') }
   return (
     <main className="produitaudit__racine">

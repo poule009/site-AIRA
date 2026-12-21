@@ -6,10 +6,11 @@ import svgd35fe862 from '../assets/svg/icone-d35fe862.svg'
 import svgf215dc46 from '../assets/svg/icone-f215dc46.svg'
 import svgf68e1b56 from '../assets/svg/coche-de-succes-f68e1b56.svg'
 import './DecisionsEnvoyees.css'
+import { retourSur } from '../retour.js'
 
 export default function DecisionsEnvoyees() {
   const navigate = useNavigate()
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   return (
     <main className="decisionsenvoyees__racine">
       <div className="decisionsenvoyees__barre-du-haut-1">

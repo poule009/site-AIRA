@@ -8,6 +8,7 @@ import ChoixLigne from './ChoixLigne.jsx'
 import ChampAudit from './ChampAudit.jsx'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './ContactAudit.css'
+import { retourSur } from '../retour.js'
 
 export default function ContactAudit({ onMenu }) {
   const navigate = useNavigate()
@@ -15,7 +16,7 @@ export default function ContactAudit({ onMenu }) {
   const [erreur, setErreur] = useState(false)
   const joignable = d.canal === 'whatsapp' ? d.numero.replace(/\D/g, '').length >= 9 : /^\S+@\S+\.\S+$/.test(d.email)
   const pret = d.prenom.trim().length > 0 && joignable
-  const retour = () => navigate(-1)
+  const retour = () => retourSur(navigate)
   const envoyer = () => { if (!pret) { setErreur(true); return } d.envoyer().then(() => navigate('/audit/envoyee')) }
   return (
     <main className="contactaudit__racine">
