@@ -65,7 +65,27 @@ button {
   scroll-margin-top: 88px;
 }
 
+/* Tablettes : la version téléphone est agrandie, pas laissée en colonne étroite */
+body:has(.tnm) { background: #fff; }
+@media (min-width: 600px) and (max-width: 1099px) {
+  .app { --z: 1.35; zoom: 1.35; min-height: calc(100vh / 1.35); }
+}
+@media (min-width: 768px) and (max-width: 1099px) {
+  .app { --z: 1.6; zoom: 1.6; min-height: calc(100vh / 1.6); }
+}
+
 /* Version ordinateur : pleine largeur (la page est mise à l'échelle de la fenêtre) */
 .app--bureau {
   max-width: none;
 }
+
+/* Finitions */
+html { -webkit-tap-highlight-color: transparent; }
+a, button, [role="button"], input, select, textarea { touch-action: manipulation; }
+::selection { background: var(--marque-rose-clair, #fbe8ee); color: var(--neutres-encre); }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+body { overscroll-behavior-y: none; }
+button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+input, textarea { caret-color: var(--marque-rose); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

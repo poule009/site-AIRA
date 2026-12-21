@@ -213,7 +213,7 @@ export default function BureauAPropos() {
               <p className="bureauapropos__x-3">{"✓"}</p>
               <p className="bureauapropos__un-tour-de-retours-1">{"Un tour de retours"}</p>
               <p className="bureauapropos__x-4">{"✓"}</p>
-              <p className="bureauapropos__une-charte-de-base-1">{"Une charte de base"}</p>
+              <p className="bureauapropos__une-charte-de-base-1">{"Votre charte appliquée"}</p>
               <p className="bureauapropos__x-5">{"✓"}</p>
             </div>
             <h2 className="bureauapropos__vous-recevez-des-ecrans-pret-1"><span style={{color: "#1c1220", fontWeight: 400, fontSize: 54}}>{"Vous recevez des écrans "}</span><span style={{color: "#d81e5b", fontWeight: 400, fontSize: 54}}>{"prêts à développer"}</span><span style={{color: "#1c1220", fontWeight: 400, fontSize: 54}}>{", pas une image à deviner."}</span></h2>

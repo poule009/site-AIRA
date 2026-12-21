@@ -96,7 +96,7 @@
   position:absolute;
   left:0;
   top:8.8px;
-  width:390px;
+  width:100%;
   height:32px;
   flex-shrink:0;
   display:block;
@@ -126,7 +126,9 @@
 }
 
 .accueil__demonstration-1 {
-  align-self:stretch;
+  align-self:center;
+  margin-left:auto;
+  margin-right:auto;
   display:flex;
   flex-direction:column;
   align-items:center;
@@ -143,7 +145,7 @@
   position:absolute;
   left:0;
   top:8.8px;
-  width:390px;
+  width:100%;
   height:32px;
   flex-shrink:0;
   display:block;
@@ -646,9 +648,9 @@
 
 .accueil__fenetre-1 {
   position:absolute;
-  left:20px;
+  left:12px;
   top:24px;
-  width:260px;
+  right:12px;max-width:260px;margin:0 auto;width:auto;
   height:190px;
   overflow:hidden;
   background:#f6f1e9;

@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom'
 import Accordeon from '../components/Accordeon.jsx'
 import DetailCentre from '../components/DetailCentre.jsx'
-import img27efb4 from '../assets/img/27efb4bfa9.png'
-import img4ddebf from '../assets/img/4ddebf7fe3.png'
-import img7e18b1 from '../assets/img/7e18b13813.png'
+import img27efb4 from '../assets/img/27efb4bfa9.webp'
+import img4ddebf from '../assets/img/4ddebf7fe3.webp'
+import img7e18b1 from '../assets/img/7e18b13813.webp'
 import img80f9bd from '../assets/img/80f9bdd93c.png'
-import imgc6d8b4 from '../assets/img/c6d8b42924.png'
+import imgc6d8b4 from '../assets/img/c6d8b42924.webp'
 import svg45f2c0c6 from '../assets/svg/vector-45f2c0c6.svg'
 import svgdb7d3fbf from '../assets/svg/icone-db7d3fbf.svg'
 import './Offres.css'
@@ -46,7 +46,7 @@ export default function Offres() {
       <div className="offres__bandeau-zone-1">
         <div className="offres__bandeau-prix-1">
           <p className="offres__voyez-votre-prix-avant-de-la-1">{"Voyez votre prix avant de laisser vos coordonnées."}</p>
-          <Link className="offres__bouton-1" to="/audit">
+          <Link className="offres__bouton-1" to="/devis">
             <span className="offres__bouton-2">{"Calculer un prix"}</span>
           </Link>
         </div>
@@ -61,7 +61,7 @@ export default function Offres() {
           <p className="offres__3-pages-simples-ordinateur-e-1">{"3 pages simples, ordinateur et mobile"}</p>
           <p className="offres__des-6-jours-ouvres-2">{"Dès 6 jours ouvrés*"}</p>
           <div className="offres__espace-4" aria-hidden="true" />
-          <Link className="offres__bouton-3" to="/devis/site">
+          <Link className="offres__bouton-3" to="/devis">
             <span className="offres__bouton-4">{"Demander ce devis"}</span>
           </Link>
           <div className="offres__espace-5" aria-hidden="true" />
@@ -95,7 +95,7 @@ export default function Offres() {
           <p className="offres__8-ecrans-simples-sur-mobile-1">{"8 écrans simples sur mobile"}</p>
           <p className="offres__des-7-jours-ouvres-2">{"Dès 7 jours ouvrés*"}</p>
           <div className="offres__espace-9" aria-hidden="true" />
-          <Link className="offres__bouton-6" to="/devis/application">
+          <Link className="offres__bouton-6" to="/devis">
             <span className="offres__bouton-7">{"Demander ce devis"}</span>
           </Link>
           <div className="offres__espace-10" aria-hidden="true" />
@@ -154,7 +154,7 @@ export default function Offres() {
             <img className="offres__icone-2" src={svgdb7d3fbf} alt="" aria-hidden="true" />
             <div className="offres__bloc-3">
               <p className="offres__livrable-2">{"Un guide pour les développeurs"}</p>
-              <p className="offres__detail-1">{"Couleurs, textes, composants et espacements."}</p>
+              <p className="offres__detail-1">{"Couleurs, textes, composants. Créé pour vous si besoin : 200 000 FCFA."}</p>
             </div>
           </div>
           <div className="offres__ligne-comprise-3">
@@ -173,13 +173,13 @@ export default function Offres() {
           <div className="offres__ligne-comprise-5">
             <img className="offres__icone-5" src={svgdb7d3fbf} alt="" aria-hidden="true" />
             <div className="offres__bloc-6">
-              <p className="offres__livrable-5">{"Une charte de base"}</p>
-              <p className="offres__detail-3">{"Couleurs et polices, si vous n’en avez pas."}</p>
+              <p className="offres__livrable-5">{"Votre charte et votre logo"}</p>
+              <p className="offres__detail-3">{"Si vous n’en avez pas, nous les créons : charte 150 000, logo 100 000 FCFA."}</p>
             </div>
           </div>
         </div>
         <div className="offres__espace-18" aria-hidden="true" />
-        <DetailCentre className="offres__detail-non-compris-1" titre="Ce qui n’est pas compris" contenu="Le développement, l’hébergement, le nom de domaine, les textes, les photos, le logo, l’identité visuelle complète, la recherche et les tests. Un écran ajouté après validation a son propre devis." />
+        <DetailCentre className="offres__detail-non-compris-1" titre="Ce qui n’est pas compris" contenu="Le développement, l’hébergement, le nom de domaine, les textes, les photos, la recherche et les tests. Logo, charte et design system : en option, si vous n’en avez pas. Un écran ajouté après validation a son propre devis." />
       </div>
       <div className="offres__section-3">
         <h2 className="offres__deux-options-1">{"Deux options."}</h2>
@@ -198,7 +198,7 @@ export default function Offres() {
         <h2 className="offres__vos-questions-1">{"Vos questions."}</h2>
         <div className="offres__espace-19" aria-hidden="true" />
         <div className="offres__bloc-7">
-          <Accordeon className="offres__question-comment-le-prix-est-1" question="Comment le prix est-il calculé ?" reponse="Écran simple : 25 000 FCFA. Standard : 50 000. Complexe : 90 000. Chaque version dessinée, ordinateur ou mobile, compte comme un écran." />
+          <Accordeon className="offres__question-comment-le-prix-est-1" question="Comment le prix est-il calculé ?" reponse="Écran simple : 25 000 FCFA. Standard : 50 000. Complexe : 90 000. Chaque version dessinée, ordinateur ou mobile, compte comme un écran. Options : logo 100 000, charte 150 000, design system 200 000. Délai urgent : + 20 %." />
           <Accordeon className="offres__question-quand-le-prix-devie-1" question="Quand le prix devient-il ferme ?" reponse="Quand vous validez la liste des écrans. Si un designer doit confirmer un point, le prix devient ferme après votre accord." />
           <Accordeon className="offres__question-et-apres-le-tour-de-1" question="Et après le tour de retours ?" reponse="Le travail en plus coûte 40 000 FCFA par jour. La correction de nos erreurs reste gratuite." />
         </div>

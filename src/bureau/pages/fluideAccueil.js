@@ -1,5 +1,7 @@
 // Règles d'extension de l'accueil (ordinateur) : voir bureau/fluide.js.
-const regle = (nom, L, T, W, H, E) => {
+const regle = (nom, L, T0, W, H, E) => {
+  if (/^preuve/.test(nom)) return { etire: 1, dedans: 0 }
+  const T = T0 >= 3013 + 1020 ? T0 - 1020 : T0 // l'ajout de la section « preuve sociale » décale tout ce qui est dessous
   if (T < 100) return null // le menu est géré à part (menu fixe)
   if (/^pied-de-page/.test(nom)) return { etire: 1, dedans: 1 }
   if (/^(le-constat-fond|nos-offres-fond|vague-pied|filet-8|cadre-table)/.test(nom)) return { etire: 1 }

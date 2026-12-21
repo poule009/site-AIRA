@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTunnel } from './TunnelContext.jsx'
 import { FeuilleCalcul, FeuilleEnvoi } from './Feuilles.jsx'
+import Compteur from './Compteur.jsx'
 import { BUDGETS, COMPLEXITES, DELAIS, NBSP, PRESTATIONS, VOLUMES, estimer, fcfa } from './estimation.js'
 import { retourSur } from '../retour.js'
 
@@ -75,7 +76,7 @@ function Pied({ r, libelle, onClick, sansFourchette }) {
   return (
     <div className="tnm__pied" aria-live="polite">
       <p className="tnm__pied-etiquette">Fourchette estimative</p>
-      <p className="tnm__pied-montant">{r.texte}{NBSP}<span>FCFA</span></p>
+      <p className="tnm__pied-montant"><Compteur texte={r.texte} duree={450} />{NBSP}<span>FCFA</span></p>
       <button type="button" className="tn-bouton" onClick={onClick}>{libelle}</button>
     </div>
   )
@@ -227,9 +228,9 @@ export default function TunnelMobile({ page }) {
           <p className="tnm-carte-prix__etiquette">Fourchette estimative</p>
           <div className="tnm-carte-prix__montant">
             <svg aria-hidden="true" viewBox="0 0 330 62" preserveAspectRatio="none"><ellipse cx="165" cy="31" rx="160" ry="25" fill="none" stroke="#d81e5b" strokeWidth="2.2" transform="rotate(-1.5 165 31)" /></svg>
-            <span className="tnm-carte-prix__chiffres">{r.texte}</span>{' '}<span className="tnm-carte-prix__devise">FCFA</span>
+            <span className="tnm-carte-prix__chiffres"><Compteur texte={r.texte} depuis0 /></span>{' '}<span className="tnm-carte-prix__devise">FCFA</span>
           </div>
-          <p className="tnm-carte-prix__note">Estimation indicative — un devis définitif vous sera transmis après étude de votre demande.</p>
+          <p className="tnm-carte-prix__note">Estimation indicative. Un devis définitif vous sera transmis après étude de votre demande.</p>
         </div>
         <div style={{ height: 8 }} />
         <Ligne titre="Nature du projet" detail={nature} onClick={() => navigate('/devis')} />

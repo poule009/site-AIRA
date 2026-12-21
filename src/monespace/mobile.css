@@ -1,4 +1,4 @@
-.me-m { font-family:'Instrument Sans',system-ui,sans-serif; color:#1c1220; background:#f3f2f7; height:100vh; height:100dvh; display:flex; flex-direction:column; position:relative; max-width:560px; margin:0 auto; overflow:hidden; }
+.me-m { font-family:'Instrument Sans',system-ui,sans-serif; color:#1c1220; background:#f3f2f7; height:calc(100vh / var(--z,1)); height:calc(100dvh / var(--z,1)); display:flex; flex-direction:column; position:relative; max-width:560px; margin:0 auto; overflow:hidden; }
 .me-m *, .me-m *::before, .me-m *::after { box-sizing:border-box; }
 .me-m button, .me-m input, .me-m textarea { font-family:inherit; cursor:pointer; }
 .me-m input, .me-m textarea { cursor:text; }

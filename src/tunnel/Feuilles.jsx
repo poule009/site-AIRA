@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { envoyerDemande } from '../devis/envoi.js'
 import { contactValide, resumeTexte, useTunnel } from './TunnelContext.jsx'
@@ -40,10 +40,23 @@ export function FeuilleEnvoi({ onFermer }) {
     navigate('/connexion', { state: { canal, valeur: v } })
   }
 
+  // Une fois la demande partie, fermer la fenêtre ramène à l'accueil (le tunnel repart de zéro).
+  const fermer = () => {
+    if (envoyee) { remettre(); navigate('/') } else onFermer()
+  }
+  useEffect(() => {
+    const touche = (e) => { if (e.key === 'Escape') fermer() }
+    window.addEventListener('keydown', touche)
+    return () => window.removeEventListener('keydown', touche)
+  })
+
   return (
     <div className="tn-feuille" role="dialog" aria-modal="true" aria-label={envoyee ? 'Demande envoyée' : 'Vos coordonnées'}>
-      <button className="tn-voile" type="button" aria-label="Fermer" tabIndex={-1} onClick={envoyee ? undefined : onFermer} />
+      <button className="tn-voile" type="button" aria-label="Fermer" tabIndex={-1} onClick={fermer} />
       <div className={'tn-panneau' + (envoyee ? ' tn-panneau--ok' : '')}>
+        <button type="button" className="tn-fermer" aria-label="Fermer" onClick={fermer}>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
         {!envoyee ? (
           <>
             <h2 className="tn-feuille__titre">Vos coordonnées</h2>
@@ -78,6 +91,7 @@ export function FeuilleEnvoi({ onFermer }) {
           </>
         ) : (
           <>
+            <span className="tn-confettis" aria-hidden="true"><i style={{ "--dx": "-120px", "--dy": "-70px", "--r": "200deg", "--c": "#d81e5b" }} /><i style={{ "--dx": "-90px", "--dy": "-120px", "--r": "-160deg", "--c": "#1c1220" }} /><i style={{ "--dx": "-50px", "--dy": "-150px", "--r": "120deg", "--c": "#f3a6c0" }} /><i style={{ "--dx": "0px", "--dy": "-165px", "--r": "-90deg", "--c": "#17613c" }} /><i style={{ "--dx": "55px", "--dy": "-150px", "--r": "200deg", "--c": "#d81e5b" }} /><i style={{ "--dx": "95px", "--dy": "-115px", "--r": "-140deg", "--c": "#f3a6c0" }} /><i style={{ "--dx": "125px", "--dy": "-65px", "--r": "160deg", "--c": "#1c1220" }} /><i style={{ "--dx": "-135px", "--dy": "-20px", "--r": "-120deg", "--c": "#f3a6c0" }} /><i style={{ "--dx": "135px", "--dy": "-15px", "--r": "90deg", "--c": "#17613c" }} /><i style={{ "--dx": "-70px", "--dy": "-95px", "--r": "240deg", "--c": "#17613c" }} /><i style={{ "--dx": "75px", "--dy": "-100px", "--r": "-200deg", "--c": "#d81e5b" }} /><i style={{ "--dx": "20px", "--dy": "-130px", "--r": "150deg", "--c": "#1c1220" }} /></span>
             <span className="tn-coche" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 16 16"><path d="M3 8.5l3.2 3.2L13 4.8" fill="none" stroke="#17613c" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" /></svg>
             </span>
@@ -89,6 +103,7 @@ export function FeuilleEnvoi({ onFermer }) {
               <button type="button" className="tn-lien" onClick={() => setEnvoyee(false)}>{whatsapp ? 'Modifier le numéro' : 'Modifier l’adresse'}</button>
             </div>
             <button type="button" className="tn-bouton" onClick={suivre}>Suivre ma demande</button>
+            <button type="button" className="tn-lien tn-lien--centre" onClick={fermer}>Retour à l’accueil</button>
             <button type="button" className="tn-lien tn-lien--centre" onClick={() => navigate('/aide')}>Besoin d’aide ?</button>
           </>
         )}

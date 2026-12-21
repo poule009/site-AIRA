@@ -1,9 +1,10 @@
 import { Link } from 'react-router-dom'
 import { FLUIDE_ACCUEIL } from './fluideAccueil.js'
 import Bureau from '../Bureau.jsx'
+import PreuveSociale from '../../components/PreuveSociale.jsx'
 import Sig from '../../signature/Sig.jsx'
-import img27efb4 from '../../assets/img/27efb4bfa9.png'
-import img376860 from '../../assets/img/3768609ee9.png'
+import img27efb4 from '../../assets/img/27efb4bfa9.webp'
+import img376860 from '../../assets/img/3768609ee9.webp'
 import imgff7442 from '../../assets/img/ff7442b3f1.png'
 import svg0493e1c5 from '../../assets/svg/ecran-griffonne-0493e1c5.svg'
 import svg0a6a6571 from '../../assets/svg/pointilles-0a6a6571.svg'
@@ -45,7 +46,7 @@ import './Accueil.css'
 
 export default function BureauAccueil() {
   return (
-    <Bureau hauteur={5256} fluide={FLUIDE_ACCUEIL}>
+    <Bureau hauteur={6276} fluide={FLUIDE_ACCUEIL}>
       <div className="bureauaccueil__racine">
         <Link className="bureauaccueil__icone-aira-1" to="/">
           <div className="bureauaccueil__group-1">
@@ -355,6 +356,7 @@ export default function BureauAccueil() {
         <h2 className="bureauaccueil__natt-1">{"Natt"}</h2>
         <p className="bureauaccueil__application-mobile-2">{"Application mobile"}</p>
         <div className="bureauaccueil__filet-6" />
+        <div className="bureauaccueil__preuve-1"><PreuveSociale bureau /></div>
         <div className="bureauaccueil__nos-offres-fond-1" />
         <p className="bureauaccueil__la-carte-prix-fixes-1">{"La carte · prix fixes"}</p>
         <h2 className="bureauaccueil__nos-offres-1">{"Nos "}<Sig>{"offres."}</Sig></h2>

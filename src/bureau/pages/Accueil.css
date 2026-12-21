@@ -1,7 +1,7 @@
 .bureauaccueil__racine {
   position:relative;
   width:1440px;
-  height:5256px;
+  height:6276px;
   overflow:hidden;
   background:#ffffff;
 }
@@ -2828,7 +2828,7 @@
 .bureauaccueil__nos-offres-fond-1 {
   position:absolute;
   left:0;
-  top:3013px;
+  top:4033px;
   width:1440px;
   height:643px;
   background:#f2f2f7;
@@ -2837,7 +2837,7 @@
 .bureauaccueil__la-carte-prix-fixes-1 {
   position:absolute;
   left:108px;
-  top:3141px;
+  top:4161px;
   width:143px;
   font-family:'Chakra Petch', sans-serif;
   font-size:12px;
@@ -2852,7 +2852,7 @@
 .bureauaccueil__nos-offres-1 {
   position:absolute;
   left:108px;
-  top:3175px;
+  top:4195px;
   width:340px;
   font-family:var(--font-serif);
   font-size:64px;
@@ -2866,7 +2866,7 @@
 .bureauaccueil__voyez-votre-prix-avant-de-la-1 {
   position:absolute;
   left:108px;
-  top:3263px;
+  top:4283px;
   width:476.67px;
   font-family:var(--font-sans);
   font-size:19px;
@@ -2878,7 +2878,7 @@
 .bureauaccueil__bouton-voir-la-carte-complet-1 {
   position:absolute;
   left:108px;
-  top:3328px;
+  top:4348px;
   width:217px;
   height:54px;
   background:var(--neutres-encre);
@@ -2904,7 +2904,7 @@
 .bureauaccueil__carte-des-offres-1 {
   position:absolute;
   left:664.67px;
-  top:3141px;
+  top:4161px;
   width:667.33px;
   height:387px;
   background:#ffffff;
@@ -3068,7 +3068,7 @@
 .bureauaccueil__le-chemin-1 {
   position:absolute;
   left:108px;
-  top:3792px;
+  top:4812px;
   width:68px;
   font-family:'Chakra Petch', sans-serif;
   font-size:12px;
@@ -3083,7 +3083,7 @@
 .bureauaccueil__de-votre-idee-a-la-decision-1 {
   position:absolute;
   left:108px;
-  top:3826px;
+  top:4846px;
   width:854px;
   font-family:var(--font-serif);
   font-size:64px;
@@ -3097,7 +3097,7 @@
 .bureauaccueil__pointilles-du-chemin-1 {
   position:absolute;
   left:127px;
-  top:4079px;
+  top:5099px;
   width:1186px;
   height:62px;
   flex-shrink:0;
@@ -3107,7 +3107,7 @@
 .bureauaccueil__objet-1-votre-besoin-1 {
   position:absolute;
   left:108px;
-  top:3962px;
+  top:4982px;
   width:285px;
   height:260px;
   background:#ffffff;
@@ -3261,7 +3261,7 @@
 .bureauaccueil__objet-2-devis-1 {
   position:absolute;
   left:416.55px;
-  top:3967.05px;
+  top:4987.05px;
   width:285px;
   height:260px;
   background:#ffffff;
@@ -3428,7 +3428,7 @@
 .bureauaccueil__objet-3-session-de-test-1 {
   position:absolute;
   left:734px;
-  top:3962px;
+  top:4982px;
   width:285px;
   height:260px;
   background:#ffffff;
@@ -3601,7 +3601,7 @@
 .bureauaccueil__objet-4-valide-1 {
   position:absolute;
   left:1047px;
-  top:3962px;
+  top:4982px;
   width:285px;
   height:260px;
   overflow:hidden;
@@ -3656,7 +3656,7 @@
 .bureauaccueil__01-1 {
   position:absolute;
   left:108px;
-  top:4250px;
+  top:5270px;
   width:13px;
   font-family:'Chakra Petch', sans-serif;
   font-size:12px;
@@ -3670,7 +3670,7 @@
 .bureauaccueil__vous-expliquez-1 {
   position:absolute;
   left:108px;
-  top:4276px;
+  top:5296px;
   width:285px;
   font-family:var(--font-serif);
   font-size:28px;
@@ -3683,7 +3683,7 @@
 .bureauaccueil__votre-prix-s-affiche-avant-v-1 {
   position:absolute;
   left:108px;
-  top:4324px;
+  top:5344px;
   width:285px;
   font-family:var(--font-sans);
   font-size:15px;
@@ -3695,7 +3695,7 @@
 .bureauaccueil__02-2 {
   position:absolute;
   left:421px;
-  top:4250px;
+  top:5270px;
   width:16px;
   font-family:'Chakra Petch', sans-serif;
   font-size:12px;
@@ -3709,7 +3709,7 @@
 .bureauaccueil__vous-recevez-un-devis-1 {
   position:absolute;
   left:421px;
-  top:4276px;
+  top:5296px;
   width:285px;
   font-family:var(--font-serif);
   font-size:28px;
@@ -3722,7 +3722,7 @@
 .bureauaccueil__en-moins-de-3-minutes-a-prix-1 {
   position:absolute;
   left:421px;
-  top:4362px;
+  top:5382px;
   width:285px;
   font-family:var(--font-sans);
   font-size:15px;
@@ -3734,7 +3734,7 @@
 .bureauaccueil__03-2 {
   position:absolute;
   left:734px;
-  top:4250px;
+  top:5270px;
   width:16px;
   font-family:'Chakra Petch', sans-serif;
   font-size:12px;
@@ -3748,7 +3748,7 @@
 .bureauaccueil__des-utilisateurs-testent-1 {
   position:absolute;
   left:734px;
-  top:4276px;
+  top:5296px;
   width:285px;
   font-family:var(--font-serif);
   font-size:28px;
@@ -3761,7 +3761,7 @@
 .bureauaccueil__en-option-des-utilisateurs-m-1 {
   position:absolute;
   left:734px;
-  top:4362px;
+  top:5382px;
   width:285px;
   font-family:var(--font-sans);
   font-size:15px;
@@ -3773,7 +3773,7 @@
 .bureauaccueil__04-2 {
   position:absolute;
   left:1047px;
-  top:4250px;
+  top:5270px;
   width:16px;
   font-family:'Chakra Petch', sans-serif;
   font-size:12px;
@@ -3787,7 +3787,7 @@
 .bureauaccueil__vous-decidez-1 {
   position:absolute;
   left:1047px;
-  top:4276px;
+  top:5296px;
   width:285px;
   font-family:var(--font-serif);
   font-size:28px;
@@ -3800,7 +3800,7 @@
 .bureauaccueil__le-prix-est-ferme-quand-vous-1 {
   position:absolute;
   left:1047px;
-  top:4324px;
+  top:5344px;
   width:285px;
   font-family:var(--font-sans);
   font-size:15px;
@@ -3812,7 +3812,7 @@
 .bureauaccueil__pied-de-page-1 {
   position:absolute;
   left:0;
-  top:4544px;
+  top:5564px;
   width:1440px;
   height:712px;
   background:var(--neutres-encre);
@@ -3831,7 +3831,7 @@
 .bureauaccueil__titre-pied-1 {
   position:absolute;
   left:108px;
-  top:4672px;
+  top:5692px;
   width:711px;
   font-family:var(--font-serif);
   font-size:120px;
@@ -3845,7 +3845,7 @@
 .bureauaccueil__bouton-demarrer-mon-projet-3 {
   position:absolute;
   left:108px;
-  top:4948px;
+  top:5968px;
   width:219px;
   height:58px;
   background:#ffffff;
@@ -3871,7 +3871,7 @@
 .bureauaccueil__bouton-ecrire-sur-whatsapp-1 {
   position:absolute;
   left:341px;
-  top:4948px;
+  top:5968px;
   width:212px;
   height:56px;
   border-radius:999px;
@@ -3894,7 +3894,7 @@
 .bureauaccueil__filet-8 {
   position:absolute;
   left:108px;
-  top:5126px;
+  top:6146px;
   width:1224px;
   height:1px;
   background:#3a2f40;
@@ -3903,7 +3903,7 @@
 .bureauaccueil__aira-2 {
   position:absolute;
   left:108px;
-  top:5154px;
+  top:6174px;
   width:62px;
   font-family:var(--font-serif);
   font-size:24px;
@@ -3923,7 +3923,7 @@
 .bureauaccueil__design-ui-et-ux-a-dakar-1 {
   position:absolute;
   left:108px;
-  top:5188px;
+  top:6208px;
   width:151px;
   font-family:var(--font-sans);
   font-size:14px;
@@ -3936,7 +3936,7 @@
 .bureauaccueil__menu-pied-1 {
   position:absolute;
   left:1126px;
-  top:5193px;
+  top:6213px;
   width:206px;
   height:17px;
   display:flex;
@@ -3989,4 +3989,12 @@
   text-decoration:none;
   cursor:pointer;
   display:block;
+}
+
+.bureauaccueil__preuve-1 {
+  position:absolute;
+  left:0;
+  top:3013px;
+  width:1440px;
+  height:1020px;
 }

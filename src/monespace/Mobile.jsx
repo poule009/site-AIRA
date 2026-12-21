@@ -410,7 +410,7 @@ export default function MonEspaceMobile() {
   return (
     <div className="me-m">
       <div className="me-m__barre">
-        <button type="button" onClick={act({})} aria-label="AIRA, retour à Mon espace" style={st("border:0;background:none;padding:0;min-height:44px;font-family:'Chakra Petch',sans-serif;font-weight:700;font-size:18px;letter-spacing:.14em;color:#1c1220")}>AIRA</button>
+        <button type="button" onClick={() => navigate('/')} aria-label="AIRA, retour à l’accueil du site" style={st("border:0;background:none;padding:0;min-height:44px;font-family:'Kalnia',Georgia,serif;font-weight:400;font-size:24px;line-height:31px;color:#1c1220")}>AIRA</button>
         <button type="button" onClick={act({ v: 'demandes' })} style={st('display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px 0 16px;border:1.5px solid #1c1220;border-radius:999px;background:#fff;font-size:14px;font-weight:600;color:#1c1220')}>Mes demandes<span style={st('display:inline-block;min-width:20px;height:20px;line-height:20px;border-radius:10px;background:#d81e5b;color:#fff;font-size:12px;text-align:center')}>{D.nbDemandes}</span></button>
       </div>
       <div ref={sc} className="me-m__corps">

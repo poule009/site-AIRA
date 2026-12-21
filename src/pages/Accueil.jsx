@@ -1,13 +1,14 @@
 import { Link } from 'react-router-dom'
 import Demonstration from '../components/Demonstration.jsx'
 import DetailCentre from '../components/DetailCentre.jsx'
-import img27efb4 from '../assets/img/27efb4bfa9.png'
-import img376860 from '../assets/img/3768609ee9.png'
-import img4ddebf from '../assets/img/4ddebf7fe3.png'
-import img7e18b1 from '../assets/img/7e18b13813.png'
+import PreuveSociale from '../components/PreuveSociale.jsx'
+import img27efb4 from '../assets/img/27efb4bfa9.webp'
+import img376860 from '../assets/img/3768609ee9.webp'
+import img4ddebf from '../assets/img/4ddebf7fe3.webp'
+import img7e18b1 from '../assets/img/7e18b13813.webp'
 import img80f9bd from '../assets/img/80f9bdd93c.png'
-import img8fea62 from '../assets/img/8fea62dd96.png'
-import imgc6d8b4 from '../assets/img/c6d8b42924.png'
+import img8fea62 from '../assets/img/8fea62dd96.webp'
+import imgc6d8b4 from '../assets/img/c6d8b42924.webp'
 import imgff7442 from '../assets/img/ff7442b3f1.png'
 import svg0019d0b8 from '../assets/svg/vector-0019d0b8.svg'
 import svg32469f0e from '../assets/svg/vector-32469f0e.svg'
@@ -95,6 +96,7 @@ export default function Accueil() {
           </Link>
         </div>
       </div>
+      <PreuveSociale />
       <div className="accueil__titre-des-offres-1">
         <h2 className="accueil__nos-offres-1">{"Nos offres."}</h2>
         <div className="accueil__trait-en-vague-2">
@@ -205,7 +207,7 @@ export default function Accueil() {
             <img className="accueil__icone-4" src={svgdb7d3fbf} alt="" aria-hidden="true" />
             <div className="accueil__bloc-5">
               <p className="accueil__livrable-2">{"Un guide pour les développeurs"}</p>
-              <p className="accueil__detail-1">{"Couleurs, textes, composants et espacements."}</p>
+              <p className="accueil__detail-1">{"Couleurs, textes, composants. Créé pour vous si besoin : 200 000 FCFA."}</p>
             </div>
           </div>
           <div className="accueil__ligne-comprise-3">
@@ -224,13 +226,13 @@ export default function Accueil() {
           <div className="accueil__ligne-comprise-5">
             <img className="accueil__icone-7" src={svgdb7d3fbf} alt="" aria-hidden="true" />
             <div className="accueil__bloc-8">
-              <p className="accueil__livrable-5">{"Une charte de base"}</p>
-              <p className="accueil__detail-3">{"Couleurs et polices, si vous n’en avez pas."}</p>
+              <p className="accueil__livrable-5">{"Votre charte et votre logo"}</p>
+              <p className="accueil__detail-3">{"Si vous n’en avez pas, nous les créons : charte 150 000, logo 100 000 FCFA."}</p>
             </div>
           </div>
         </div>
         <div className="accueil__espace-22" aria-hidden="true" />
-        <DetailCentre className="accueil__detail-non-compris-1" titre="Ce qui n’est pas compris" contenu="Le développement, l’hébergement, le nom de domaine, les textes, les photos, le logo, l’identité visuelle complète, la recherche et les tests. Un écran ajouté après validation a son propre devis." />
+        <DetailCentre className="accueil__detail-non-compris-1" titre="Ce qui n’est pas compris" contenu="Le développement, l’hébergement, le nom de domaine, les textes, les photos, la recherche et les tests. Logo, charte et design system : en option, si vous n’en avez pas. Un écran ajouté après validation a son propre devis." />
       </div>
       <div className="accueil__section-6">
         <h2 className="accueil__de-votre-idee-a-la-decision-1">{"De votre idée à la décision."}</h2>

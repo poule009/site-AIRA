@@ -85,7 +85,7 @@ export default function App() {
     <div className={pageBureau ? "app app--bureau" : "app"}>
       <Animations />
       <CurseurEau />
-      {!parcoursDevis && <Header onMenu={() => setMenuOuvert(true)} />}
+      {(!parcoursDevis || (!bureau && (pathname === '/devis' || pathname.startsWith('/devis/') || pathname === '/connexion' || pathname.startsWith('/connexion/') || pathname === '/aide'))) && <Header onMenu={() => setMenuOuvert(true)} />}
       <Routes>
         <Route path="/devis/*" element={<Tunnel />} />
         <Route path="/audit/*" element={<AuditRoutes onMenu={() => setMenuOuvert(true)} />} />

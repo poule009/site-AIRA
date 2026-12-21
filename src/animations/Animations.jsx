@@ -1,9 +1,10 @@
 import { useEffect, useLayoutEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import './animations.css'
+import './vie.css'
 
 const reduit = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
-const bureau = () => window.matchMedia('(min-width: 1024px)').matches
+const bureau = () => window.matchMedia('(min-width: 1100px)').matches
 
 // Racines des pages ordinateur : les blocs enfants apparaissent quand on arrive dessus.
 const RACINES = '[class$="__racine"], .acc-b'

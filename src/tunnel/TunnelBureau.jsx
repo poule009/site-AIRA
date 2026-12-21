@@ -4,6 +4,7 @@ import MenuBlanc from '../bureau/MenuBlanc.jsx'
 import { mesure } from '../bureau/mesure.js'
 import { useTunnel } from './TunnelContext.jsx'
 import { FeuilleCalcul, FeuilleEnvoi } from './Feuilles.jsx'
+import Compteur from './Compteur.jsx'
 import { BUDGETS, COMPLEXITES, DELAIS, NBSP, PRESTATIONS, VOLUMES, estimer, fcfa } from './estimation.js'
 
 const ETAPES = {
@@ -58,7 +59,7 @@ function Ticket({ r, etape, etat, onCalcul }) {
     1: 'Elle se précise à chaque étape.',
     2: 'Ce que vous n’avez pas encore entre dans le périmètre.',
     3: r.verdict ? r.verdict.texte : '',
-    4: 'Estimation indicative — un devis définitif vous sera transmis après étude de votre demande.',
+    4: 'Estimation indicative. Un devis définitif vous sera transmis après étude de votre demande.',
   }[etape]
   return (
     <aside className="tnb-ticket" aria-label="Votre fourchette">
@@ -88,7 +89,7 @@ function Ticket({ r, etape, etat, onCalcul }) {
         </div>
         <hr className="tnb-ticket__trait" />
         <p className="tnb-ticket__etiquette">Fourchette estimative</p>
-        <p className="tnb-ticket__montant">{r.texte}{NBSP}<span>FCFA</span></p>
+        <p className="tnb-ticket__montant"><Compteur texte={r.texte} duree={450} />{NBSP}<span>FCFA</span></p>
         <p className="tnb-ticket__fin">{fin}</p>
         {etape === 4 && <button type="button" className="tn-lien" onClick={onCalcul}>Comment l’estimation est calculée</button>}
       </div>

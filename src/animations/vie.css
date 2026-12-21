@@ -1,0 +1,86 @@
+/* Petites animations « vie » : mouvement seulement, jamais de couleur ni de police. Coupées si la personne préfère moins d'animations. */
+@media (prefers-reduced-motion: no-preference) {
+  :root { --vie-ressort: cubic-bezier(.34,1.56,.64,1); --vie-doux: cubic-bezier(.2,.8,.2,1); }
+
+  /* Boutons : rebond plus marqué quand on relâche */
+  .tn-bouton, .tnm-choix, .tnm-carte, .tnm-puce, .tn-segments__bouton, .connexion__bouton-1 { transition: transform .22s var(--vie-ressort), background-color .2s ease, color .2s ease, box-shadow .2s ease, filter .18s ease; }
+  .tn-bouton:not(:disabled):active, .tnm-choix:active, .tnm-carte:active, .tnm-puce:active { transform: scale(.96); }
+  .tnm-choix.est-actif, .tn-segments__bouton.est-actif { animation: vie-pop .34s var(--vie-ressort); }
+  .tnm-carte[aria-pressed="true"], .tnm-carte.est-actif { animation: vie-pop .34s var(--vie-ressort); }
+  @keyframes vie-pop { 0% { transform: scale(.94) } 60% { transform: scale(1.03) } 100% { transform: scale(1) } }
+
+  /* Tunnel : la vague se trace, l'entête et le contenu arrivent en douceur */
+  .tnm__vague path:last-child { animation: vie-trace .8s var(--vie-doux) both; }
+  @keyframes vie-trace { from { stroke-dasharray: 0 100 } }
+  .tnm__etape, .tnm__titre, .tnm__sous { animation: vie-monte .5s var(--vie-doux) both; }
+  .tnm__titre { animation-delay: .05s } .tnm__sous { animation-delay: .1s }
+  .tnm__corps > *, .tnm-pile > *, .tnm-grille > * { animation: vie-monte .5s var(--vie-doux) both; }
+  .tnm-pile > :nth-child(2), .tnm-grille > :nth-child(2) { animation-delay: .06s }
+  .tnm-pile > :nth-child(3), .tnm-grille > :nth-child(3) { animation-delay: .12s }
+  .tnm-pile > :nth-child(4), .tnm-grille > :nth-child(4) { animation-delay: .18s }
+  .tnm-pile > :nth-child(n+5), .tnm-grille > :nth-child(n+5) { animation-delay: .24s }
+  @keyframes vie-monte { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+  @keyframes vie-fondu { from { opacity: 0 } to { opacity: 1 } }
+  /* un transform sur un bloc qui contient un champ casserait champs.js : on se limite au fondu */
+  .tnm__corps > :has(input, textarea), .tnm-pile > :has(input, textarea), .connexion__contenu-1 > :has(input, textarea), .me-m__corps > :has(input, textarea), .tn-panneau :has(input) { animation-name: vie-fondu !important; }
+
+  /* Estimation : la carte de prix se pose avec un petit ressort */
+  .tnm-carte-prix { animation: vie-pose .6s var(--vie-ressort) both; }
+  @keyframes vie-pose { from { opacity: 0; transform: scale(.92) translateY(10px) } to { opacity: 1; transform: none } }
+
+  /* Fenêtres : le panneau monte avec un léger ressort */
+  .tn-panneau { animation: vie-feuille .45s var(--vie-ressort) both; }
+  .tn-voile { animation: aira-voile .25s ease-out both; }
+  @keyframes vie-feuille { from { transform: translateY(60px); opacity: 0 } to { transform: none; opacity: 1 } }
+
+  /* Demande envoyée : la coche pop, se trace, puis le reste suit */
+  .tn-panneau--ok .tn-coche { animation: vie-coche-pop .6s var(--vie-ressort) .1s both; }
+  .tn-panneau--ok .tn-coche path { stroke-dasharray: 24; animation: vie-coche-trace .45s ease-out .45s both; }
+  @keyframes vie-coche-pop { from { transform: scale(0) } to { transform: scale(1) } }
+  @keyframes vie-coche-trace { from { stroke-dashoffset: 24 } to { stroke-dashoffset: 0 } }
+  .tn-panneau--ok .tn-feuille__titre, .tn-panneau--ok .tn-feuille__sous, .tn-panneau--ok .tn-recu, .tn-panneau--ok .tn-bouton, .tn-panneau--ok .tn-lien--centre { animation: vie-monte .5s var(--vie-doux) both; }
+  .tn-panneau--ok .tn-feuille__titre { animation-delay: .5s } .tn-panneau--ok .tn-feuille__sous { animation-delay: .58s }
+  .tn-panneau--ok .tn-recu { animation-delay: .66s } .tn-panneau--ok .tn-bouton { animation-delay: .74s } .tn-panneau--ok .tn-lien--centre { animation-delay: .8s }
+
+  /* Connexion */
+  .connexion__contenu-1 > * { animation: vie-monte .5s var(--vie-doux) both; }
+  .connexion__contenu-1 > :nth-child(2) { animation-delay: .05s } .connexion__contenu-1 > :nth-child(3) { animation-delay: .1s }
+  .connexion__contenu-1 > :nth-child(4) { animation-delay: .15s } .connexion__contenu-1 > :nth-child(5) { animation-delay: .2s }
+  .connexion__contenu-1 > :nth-child(n+6) { animation-delay: .25s }
+  .connexion__pastwa-1, .connexion__pastem-1, .connexion__pastwa-2, .connexion__pastem-2 { transition: background-color .25s ease, transform .22s var(--vie-ressort); }
+  .connexion__pastwa-1:active, .connexion__pastem-1:active, .connexion__pastwa-2:active, .connexion__pastem-2:active { transform: scale(.96); }
+  .connexion__champ-1 { transition: box-shadow .2s ease, transform .22s var(--vie-doux); }
+  .connexion__champ-1:focus-within { transform: translateY(-1px); }
+
+  /* Mon espace (mobile) : les blocs arrivent un à un, les onglets rebondissent */
+  .me-m__corps > * { animation: vie-monte .5s var(--vie-doux) both; }
+  .me-m__corps > :nth-child(2) { animation-delay: .06s } .me-m__corps > :nth-child(3) { animation-delay: .12s }
+  .me-m__corps > :nth-child(4) { animation-delay: .18s } .me-m__corps > :nth-child(n+5) { animation-delay: .24s }
+  .me-m__onglets button { transition: transform .22s var(--vie-ressort), color .2s ease; }
+  .me-m__onglets button:active { transform: scale(.9); }
+  .me-m__onglets button[aria-current="page"], .me-m__onglets button[aria-selected="true"] { animation: vie-pop .34s var(--vie-ressort); }
+  .me-m__barre button { transition: transform .22s var(--vie-ressort), filter .18s ease; }
+
+  /* Mon espace (ordinateur) : les cartes se soulèvent au survol */
+  @media (hover: hover) {
+    .me-carte, .me-ecrire { transition: transform .25s var(--vie-doux), box-shadow .25s ease; }
+    .me-carte:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(28,18,32,.08); }
+  }
+
+  /* Confettis de « Demande envoyée » : une seule salve, autour de la coche */
+  .tn-panneau--ok { overflow-x: clip; }
+  .tn-confettis { display: block; position: absolute; left: 50%; top: 72px; width: 0; height: 0; pointer-events: none; }
+  .tn-confettis i { position: absolute; left: -4px; top: -4px; width: 8px; height: 12px; border-radius: 2px; background: var(--c); opacity: 0; animation: vie-confetti 1.1s cubic-bezier(.15,.7,.3,1) .5s both; }
+  .tn-confettis i:nth-child(3n) { width: 9px; height: 9px; border-radius: 50%; }
+  @keyframes vie-confetti {
+    0% { opacity: 1; transform: translate(0,0) rotate(0) scale(.4) }
+    70% { opacity: 1 }
+    100% { opacity: 0; transform: translate(var(--dx), calc(var(--dy) + 90px)) rotate(var(--r)) scale(1) }
+  }
+
+  /* Ordinateur : les fiches se soulèvent et s'inclinent à peine au survol */
+  @media (hover: hover) and (min-width: 1100px) {
+    [class*="__fiche-"], .bureauaccueil__carte-des-offres-1 { transition: transform .3s var(--vie-doux), box-shadow .3s ease; }
+    [class*="__fiche-"]:hover, .bureauaccueil__carte-des-offres-1:hover { transform: translateY(-5px) rotate(-.6deg); box-shadow: 0 16px 36px -10px rgba(28,18,32,.22); }
+  }
+}

@@ -127,13 +127,13 @@ export default function BureauOffres() {
             <img className="bureauoffres__pointilles-1" src={svgf0377788} alt="" aria-hidden="true" />
             <p className="bureauoffres__vous-lancez-ou-refaites-un-s-1">{"Vous lancez ou refaites un site."}</p>
             <p className="bureauoffres__3-pages-simples-ordinateur-e-1">{"3 pages simples, ordinateur et mobile · dès 6 jours ouvrés*"}</p>
-            <Link className="bureauoffres__demander-ce-devis-1" to="/devis/site/offre">{"Demander ce devis"}</Link>
+            <Link className="bureauoffres__demander-ce-devis-1" to="/devis">{"Demander ce devis"}</Link>
             <h2 className="bureauoffres__maquettes-d-application-1">{"Maquettes d'application"}</h2>
             <p className="bureauoffres__des-200-000-1">{"dès 200 000"}</p>
             <img className="bureauoffres__pointilles-2" src={svg0745f977} alt="" aria-hidden="true" />
             <p className="bureauoffres__vos-developpeurs-attendent-l-1">{"Vos développeurs attendent les écrans."}</p>
             <p className="bureauoffres__8-ecrans-simples-sur-mobile--1">{"8 écrans simples sur mobile · dès 7 jours ouvrés*"}</p>
-            <Link className="bureauoffres__demander-ce-devis-2" to="/devis/application/offre">{"Demander ce devis"}</Link>
+            <Link className="bureauoffres__demander-ce-devis-2" to="/devis">{"Demander ce devis"}</Link>
             <h2 className="bureauoffres__audit-ux-express-1">{"Audit UX express"}</h2>
             <p className="bureauoffres__200-000-1">{"200 000"}</p>
             <img className="bureauoffres__pointilles-3" src={svgcdcca969} alt="" aria-hidden="true" />
@@ -144,11 +144,11 @@ export default function BureauOffres() {
             <p className="bureauoffres__un-prototype-cliquable-1">{"Un prototype cliquable"}</p>
             <p className="bureauoffres__le-fichier-figma-source-1">{"Le fichier Figma source"}</p>
             <p className="bureauoffres__un-guide-pour-les-developpeu-1">{"Un guide pour les développeurs"}</p>
-            <p className="bureauoffres__couleurs-textes-composants-e-1">{"Couleurs, textes, composants et espacements."}</p>
+            <p className="bureauoffres__couleurs-textes-composants-e-1">{"Couleurs, textes, composants. Créé pour vous si besoin : 200 000 FCFA."}</p>
             <p className="bureauoffres__un-tour-de-retours-1">{"Un tour de retours"}</p>
             <p className="bureauoffres__nos-erreurs-sont-toujours-co-1">{"Nos erreurs sont toujours corrigées gratuitement."}</p>
-            <p className="bureauoffres__une-charte-de-base-1">{"Une charte de base"}</p>
-            <p className="bureauoffres__couleurs-et-polices-si-vous--1">{"Couleurs et polices, si vous n'en avez pas."}</p>
+            <p className="bureauoffres__une-charte-de-base-1">{"Votre charte et votre logo"}</p>
+            <p className="bureauoffres__couleurs-et-polices-si-vous--1">{"Si vous n'en avez pas, nous les créons : charte 150 000, logo 100 000 FCFA."}</p>
             <div className="bureauoffres__filet-1" />
             <p className="bureauoffres__prix-en-fcfa-a-partir-de-vot-1">{"Prix en FCFA. * À partir de votre accord, de la première moitié payée et des accès donnés."}</p>
           </div>

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { urlWhatsApp } from '../devis/whatsapp.js'
-import img376860 from '../assets/img/3768609ee9.png'
+import img376860 from '../assets/img/3768609ee9.webp'
 import svg8e8f2a57 from '../assets/svg/icone-8e8f2a57.svg'
 import svg94c57f0d from '../assets/svg/suivant-94c57f0d.svg'
 import svga0e567a8 from '../assets/svg/precedent-a0e567a8.svg'

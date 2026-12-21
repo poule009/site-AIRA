@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 
-// Au-dessus de 1024 px de large, le site affiche la version ordinateur.
-const REQUETE = '(min-width: 1024px)'
+// Au-dessus de 1100 px de large, le site affiche la version ordinateur.
+const REQUETE = '(min-width: 1100px)'
 
 export function useBureau() {
   const [bureau, setBureau] = useState(() => window.matchMedia(REQUETE).matches)
