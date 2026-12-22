@@ -1,26 +1,28 @@
-import { useEffect, useRef, useState } from 'react'
+import { Suspense, lazy, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { lire } from './stockage.js'
-import { Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-dom'
+import { Navigate, Route, Routes, useNavigate } from 'react-router-dom'
 import Header from './components/Header.jsx'
 import Footer from './components/Footer.jsx'
 import MenuOverlay from './components/MenuOverlay.jsx'
-import TravauxSites from './pages/TravauxSites.jsx'
-import TravauxApplications from './pages/TravauxApplications.jsx'
 import { AccueilA, OffresA, TravauxA, EtudeJangIAA, EtudeKerA, EtudeNattA, EtudeNdawalA, EtudeWerA, EtudeYoonA, AProposA, CHEMINS_BUREAU } from './bureau/routes.jsx'
 import { useBureau } from './bureau/useBureau.jsx'
-import APrevoir from './pages/APrevoir.jsx'
 import Animations from './animations/Animations.jsx'
+import { allerEnHaut } from './animations/defilement.js'
 import CurseurEau from './curseur/CurseurEau.jsx'
-import Tunnel from './tunnel/Tunnel.jsx' // nouveau tunnel de devis (l'ancien reste dans src/devis et src/bureau/devis)
+import { useGlisse } from './glisse.js'
 import AcompteDevis from './audit/AcompteDevis.jsx'
 import ProjetRoutes from './projet/ProjetRoutes.jsx'
-import MonEspace from './monespace/MonEspace.jsx' // nouveau Mon espace (l'ancien reste dans src/espace et src/bureau)
-import AuditRoutes from './audit/AuditRoutes.jsx'
-import Connexion from './devis/Connexion.jsx'
-import CodeAcces from './devis/CodeAcces.jsx'
-import MonEspaceBureau from './bureau/EspaceBureau.jsx'
-import ConnexionBureau from './bureau/ConnexionBureau.jsx'
-import AideWhatsApp from './devis/AideWhatsApp.jsx'
+
+// Ces parties ne sont téléchargées que lorsqu'on les ouvre.
+const APrevoir = lazy(() => import('./pages/APrevoir.jsx'))
+const Tunnel = lazy(() => import('./tunnel/Tunnel.jsx')) // nouveau tunnel de devis (l'ancien reste dans src/devis et src/bureau/devis)
+const MonEspace = lazy(() => import('./monespace/MonEspace.jsx')) // nouveau Mon espace (l'ancien reste dans src/espace et src/bureau)
+const AuditRoutes = lazy(() => import('./audit/AuditRoutes.jsx'))
+const Connexion = lazy(() => import('./devis/Connexion.jsx'))
+const CodeAcces = lazy(() => import('./devis/CodeAcces.jsx'))
+const MonEspaceBureau = lazy(() => import('./bureau/EspaceBureau.jsx'))
+const ConnexionBureau = lazy(() => import('./bureau/ConnexionBureau.jsx'))
+const AideWhatsApp = lazy(() => import('./devis/AideWhatsApp.jsx'))
 
 const TITRES = {
   '/': 'AIRA',
@@ -46,14 +48,16 @@ const famille = (p) => {
 export default function App() {
   const precedent = useRef(null)
   const [menuOuvert, setMenuOuvert] = useState(false)
-  const { pathname } = useLocation()
+  const location = useGlisse(famille) // la page affichée : elle change au moment où le passage glissé commence
+  const { pathname } = location
   const navigate = useNavigate()
 
-  useEffect(() => {
+  // useLayoutEffect : on est déjà en haut quand la nouvelle page s'affiche, elle ne saute pas.
+  useLayoutEffect(() => {
     setMenuOuvert(false)
     const meme = precedent.current !== null && precedent.current !== pathname && famille(precedent.current) === famille(pathname)
     precedent.current = pathname
-    if (!meme) window.scrollTo(0, 0)
+    if (!meme) allerEnHaut()
     document.title = TITRES[pathname] ?? (pathname.startsWith('/devis/') ? 'Demander un devis · AIRA' : 'AIRA')
   }, [pathname])
 
@@ -83,10 +87,10 @@ export default function App() {
 
   return (
     <div className={pageBureau ? "app app--bureau" : "app"}>
-      <Animations />
       <CurseurEau />
-      {(!parcoursDevis || (!bureau && (pathname === '/devis' || pathname.startsWith('/devis/') || pathname === '/connexion' || pathname.startsWith('/connexion/') || pathname === '/aide'))) && <Header onMenu={() => setMenuOuvert(true)} />}
-      <Routes>
+      {(!parcoursDevis || (!bureau && (pathname === '/devis/verification' || pathname === '/connexion' || pathname.startsWith('/connexion/') || pathname === '/aide'))) && <Header onMenu={() => setMenuOuvert(true)} />}
+      <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>
+      <Routes location={location}>
         <Route path="/devis/*" element={<Tunnel />} />
         <Route path="/audit/*" element={<AuditRoutes onMenu={() => setMenuOuvert(true)} />} />
         <Route path="/projet/*" element={<Navigate to="/mon-espace" replace />} />
@@ -103,8 +107,8 @@ export default function App() {
         <Route path="/" element={<AccueilA />} />
         <Route path="/offres" element={<OffresA />} />
         <Route path="/travaux" element={<TravauxA />} />
-        <Route path="/travaux/sites" element={<TravauxSites />} />
-        <Route path="/travaux/applications" element={<TravauxApplications />} />
+        <Route path="/travaux/sites" element={<TravauxA />} />
+        <Route path="/travaux/applications" element={<TravauxA />} />
         <Route path="/travaux/jang-ia" element={<EtudeJangIAA />} />
         <Route path="/travaux/ker" element={<EtudeKerA />} />
         <Route path="/travaux/natt" element={<EtudeNattA />} />
@@ -115,6 +119,9 @@ export default function App() {
         <Route path="*" element={<APrevoir />} />
       </Routes>
       {!parcoursDevis && pathname !== '/mon-espace' && <Footer />}
+      {/* Placé ici pour démarrer les animations une fois la page arrivée */}
+      <Animations pathname={pathname} />
+      </Suspense>
       {menuOuvert && <MenuOverlay onClose={() => setMenuOuvert(false)} demandes={pathname === '/mon-espace' ? () => { setMenuOuvert(false); navigate('/mon-espace?fenetre=demandes') } : undefined} />}
     </div>
   )

@@ -1,0 +1,8 @@
+.barretunnel { flex:0 0 auto; align-self:stretch; display:flex; align-items:center; justify-content:space-between; padding:14px 16px 4px; background:#fff; }
+.barretunnel button { appearance:none; border:0; cursor:pointer; height:44px; min-width:44px; padding:0; font-family:'Instrument Sans',system-ui,sans-serif; font-size:15px; color:#6e6470; background:none; }
+.barretunnel .barretunnel__retour { display:flex; align-items:center; justify-content:center; border-radius:50%; background:#f2f2f7; }
+.barretunnel__vague { width:120px; height:12px; }
+html[data-theme="dark"] :is(.produitaudit__racine,.contactaudit__racine) .barretunnel { background:#1c1220; }
+html[data-theme="dark"] :is(.produitaudit__racine,.contactaudit__racine) .barretunnel__retour { background:#f2f2f7; }
+.produitaudit__racine > .barretunnel, .contactaudit__racine > .barretunnel { position:sticky; top:0; z-index:20; }
+html[data-theme="dark"] :is(.produitaudit__racine,.contactaudit__racine) .barretunnel__aide { color:#d9d2dc; }

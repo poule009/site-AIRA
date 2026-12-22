@@ -1,9 +1,8 @@
 import { avecBase } from '../base.js'
 import { mesure } from './mesure.js'
-import { useEffect, useRef } from 'react'
+import { useEffect, useLayoutEffect, useRef } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import './interactions.css'
-import { createRoot } from 'react-dom/client'
 import MenuBlanc from './MenuBlanc.jsx'
 import BoutonTheme from '../theme/BoutonTheme.jsx'
 import { urlWhatsApp } from '../devis/whatsapp.js'
@@ -129,54 +128,12 @@ function installerAccueil(racine, nav) {
   return () => fin.forEach((f) => f())
 }
 
-function installerTravaux(racine, nav) {
+function installerTravaux(racine) {
   const fin = []
   const on = ecouteur(fin)
   const q = (c) => racine.querySelector('.bureautravaux__' + c)
   tableLumineuse(q('table-lumineuse-1'), on)
 
-  const PROJETS = ['jang-ia', 'ker', 'wer', 'yoon', 'natt', 'ndawal']
-  const SITES = ['wer', 'ndawal']
-  PROJETS.forEach((slug) => {
-    const carte = q('tirage-' + slug + '-1')
-    if (!carte) return
-    carte.setAttribute('role', 'link')
-    carte.setAttribute('tabindex', '0')
-    const aller = () => nav('/travaux/' + slug)
-    on(carte, 'click', aller)
-    on(carte, 'keydown', (e) => { if (e.key === 'Enter') aller() })
-  })
-
-  // Filtres Tous / Sites / Applications
-  const pastilles = { tous: q('filtre-tous-6-1'), sites: q('filtre-sites-2-1'), applications: q('filtre-applications-4-1') }
-  const textes = { tous: q('tous-6-1'), sites: q('sites-2-1'), applications: q('applications-4-1') }
-  const appliquer = (choix) => {
-    Object.keys(pastilles).forEach((k) => {
-      const p = pastilles[k]; const t = textes[k]
-      if (!p || !t) return
-      const actif = k === choix
-      p.style.background = actif ? '#ffffff' : 'transparent'
-      p.style.boxShadow = actif ? 'none' : 'inset 0 0 0 1.5px #5a4d62'
-      p.style.border = '0'
-      t.style.color = actif ? 'var(--neutres-encre)' : '#ffffff'
-      t.toggleAttribute('data-sb-garde', actif)
-      p.toggleAttribute('data-sb-garde-fond', actif)
-      p.setAttribute('aria-pressed', String(actif))
-    })
-    PROJETS.forEach((slug) => {
-      const montre = choix === 'tous' || (choix === 'sites') === SITES.includes(slug)
-      ;[q('tirage-' + slug + '-1'), q('scotch-' + slug + '-1')].forEach((el) => el && el.classList.toggle('ia-masque', !montre))
-    })
-  }
-  Object.keys(pastilles).forEach((k) => {
-    const p = pastilles[k]
-    if (!p) return
-    p.setAttribute('role', 'button')
-    p.setAttribute('tabindex', '0')
-    on(p, 'click', () => appliquer(k))
-    on(p, 'keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); appliquer(k) } })
-  })
-  appliquer('tous')
   return () => fin.forEach((f) => f())
 }
 
@@ -195,49 +152,8 @@ const CIBLES_BOUTONS = [
   [/^(Écrire|Discuter) sur WhatsApp$/, { whatsapp: true }],
 ]
 
-// Menu fixe : la page est mise à l'échelle (transform), ce qui empêche position:fixed.
-// On sort donc le menu dans un conteneur réellement fixe, mis à l'échelle de la même façon.
-function installerMenuFixe(racine) {
-  const noms = ['__icone-aira-1', '__aira-1', '__menu-1', '__bouton-demarrer-mon-projet-1']
-  const els = noms.map((n) => racine.querySelector(`[class*="${n}"]`)).filter(Boolean)
-  const page = racine.querySelector('[class$="__racine"]')
-  const hote = document.getElementById('root')
-  if (!page || !els.length || !hote) return () => {}
-  const fixe = document.createElement('div')
-  fixe.className = 'ia-menu-fixe'
-  const interieur = document.createElement('div')
-  interieur.className = 'ia-menu-fixe__interieur'
-  fixe.appendChild(interieur)
-  hote.appendChild(fixe)
-  const origines = els.map((e) => [e, e.parentNode, e.nextSibling])
-  els.forEach((e) => interieur.appendChild(e))
-  // bouton lune / soleil, à droite de « Démarrer mon projet »
-  const zoneTheme = document.createElement('div')
-  zoneTheme.style.display = 'contents'
-  interieur.appendChild(zoneTheme)
-  const racineTheme = createRoot(zoneTheme)
-  racineTheme.render(<BoutonTheme className="mb__theme" />)
-  const maj = () => {
-    const { echelle } = mesure()
-    fixe.style.height = `${86 * echelle}px`
-    interieur.style.transform = `scale(${echelle})`
-  }
-  const ombre = () => fixe.classList.toggle('ia-ombre', window.scrollY > 4)
-  window.addEventListener('resize', maj)
-  window.addEventListener('scroll', ombre, { passive: true })
-  maj()
-  ombre()
-  return () => {
-    window.removeEventListener('resize', maj)
-    window.removeEventListener('scroll', ombre)
-    ;[...origines].reverse().forEach(([e, parent, suivant]) => { if (parent && parent.isConnected) parent.insertBefore(e, suivant && suivant.parentNode === parent ? suivant : null) })
-    setTimeout(() => racineTheme.unmount(), 0)
-    fixe.remove()
-  }
-}
-
 function installerBoutons(racine, nav) {
-  const fin = [installerMenuFixe(racine)]
+  const fin = []
   const feuilles = [...racine.querySelectorAll('p, span, div')].filter((e) => e.children.length === 0 && !e.closest('a, button') )
   feuilles.forEach((e) => {
     const t = e.textContent.trim()
@@ -269,14 +185,17 @@ function installerBoutons(racine, nav) {
   return () => fin.forEach((f) => f())
 }
 
-export const avecBoutons = (Page) => avecInteractions(Page, installerBoutons)
+export const avecBoutons = (Page) => {
+  const Active = avecInteractions(Page, installerBoutons)
+  return (props) => <MenuFixe><Active {...props} /></MenuFixe>
+}
 
 // Menu blanc fixe pour les ensembles de pages (audit, devis, connexion, Mon espace) : le menu propre à chaque page est masqué
 // et remplacé par le même menu que sur les pages publiques.
 export function MenuFixe({ children }) {
   const ref = useRef(null)
   const { pathname } = useLocation()
-  useEffect(() => {
+  useLayoutEffect(() => {
     const racine = ref.current
     if (!racine) return undefined
     const noms = ['__icone-aira-1', '__aira-1', '__menu-1', '__bouton-demarrer-mon-projet-1']

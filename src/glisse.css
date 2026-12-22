@@ -1,0 +1,11 @@
+/* Passage d'une page à l'autre : un fondu enchaîné court, sans mouvement ni passage au blanc. L'en-tête ne bouge pas. */
+html[data-glisse] .header__en-tete-site-1 { view-transition-name: entete; }
+html[data-glisse] .mb { view-transition-name: entete; }
+html[data-glisse] .curseur-eau { view-transition-name: curseur; }
+
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .24s; animation-timing-function: ease-in-out; }
+::view-transition-group(entete), ::view-transition-group(curseur),
+::view-transition-new(entete), ::view-transition-new(curseur) { animation: none; }
+::view-transition-old(entete), ::view-transition-old(curseur) { display: none; }
+::view-transition-group(entete) { z-index: 2; }
+::view-transition-group(curseur) { z-index: 3; }

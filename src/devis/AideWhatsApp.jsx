@@ -1,3 +1,4 @@
+import Icone from '../components/Icone.jsx'
 import { useNavigate } from 'react-router-dom'
 import Bouton from './Bouton.jsx'
 import { WHATSAPP_NUMERO, ouvrirWhatsApp } from './whatsapp.js'
@@ -11,7 +12,7 @@ export default function AideWhatsApp() {
   return (
     <main className="aidewhatsapp__racine">
       <div className="aidewhatsapp__barre-du-haut-1">
-        <p className="aidewhatsapp__retour-1">{"AIRA"}</p>
+        <Icone />
       </div>
       <div className="aidewhatsapp__contenu-1">
         <h2 className="aidewhatsapp__besoin-d-aide-1">{"Besoin d’aide ?"}</h2>

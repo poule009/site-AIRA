@@ -1,0 +1,36 @@
+/* Les cartes de tout le site suivent celles de la page Travaux. */
+.carte-projet__bloc { padding-bottom:20px; }
+.voisins { align-self:stretch; display:flex; flex-direction:column; gap:14px; margin-top:24px; }
+.voisins__titre { margin:6px 0 0; font-family:var(--font-sans); font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--neutres-texte-secondaire); }
+html[data-theme="dark"] .voisins__titre { color:#b7adbb; }
+
+/* Téléphone et tablette : carte blanche, arrondie, ombre douce */
+@media (max-width:1099px) {
+  .preuve__carte, .offres__offre-maquettes-de-site-1, .offres__offre-maquettes-d-applicatio-1, .offres__offre-audit-ux-express-1,
+  .offres__option-tests-avec-5-utilisat-1, .offres__option-recherche-utilisateur-1,
+  .apropos__la-clarte-d-abord-1, .apropos__le-test-quand-il-compte-1, .apropos__aucune-surprise-sur-le-prix-1,
+  .offreaudit__conditions-1,
+  [class^="etude"][class*="__encart-"], [class^="etude"][class*="__projet-similaire-1"] {
+    background:var(--neutres-surface); border:0; border-radius:20px; box-shadow:0 2px 6px 0 rgb(26 13 26 / .14);
+  }
+}
+
+/* Ordinateur : tirage blanc scotché, qui se redresse au survol */
+.app--bureau :is(.bureauaccueil__cadre-exposition-1, .bureauaccueil__carte-des-offres-1, .preuve__carte, [class*="__objet-"])::before {
+  content:""; position:absolute; top:-12px; left:calc(50% - 46px); width:92px; height:26px; background:rgb(216 30 91 / .55); rotate:-3deg; z-index:3; pointer-events:none;
+}
+.app--bureau .preuve__carte { position:relative; }
+
+/* Études de cas : projet précédent et suivant, comme sur le mur des Travaux */
+.app--bureau [class*="bureauetude"]:has(> [class*="__projet-precedent-1"], > [class*="__projet-suivant-1"]) { height:388px; background:#ffffff; box-shadow:0 8px 30px -6px rgb(0 0 0 / .3); transition:rotate .25s ease-out, scale .25s ease-out; cursor:pointer; }
+.app--bureau [class*="bureauetude"]:has(> [class*="__projet-precedent-1"], > [class*="__projet-suivant-1"]):hover { scale:1.03; }
+.app--bureau [class*="bureauetude"]:has(> [class*="__projet-precedent-1"], > [class*="__projet-suivant-1"])::before { content:""; position:absolute; top:-13px; left:calc(50% - 46px); width:92px; height:28px; background:rgb(216 30 91 / .55); rotate:-4deg; z-index:3; }
+.app--bureau [class*="bureauetude"]:has(> [class*="__projet-precedent-1"], > [class*="__projet-suivant-1"])::after { content:"Voir le projet"; position:absolute; left:12px; right:12px; bottom:14px; display:flex; align-items:center; justify-content:center; height:44px; border-radius:999px; background:var(--neutres-encre); color:#ffffff; font-family:var(--font-sans); font-size:14px; font-weight:600; }
+.app--bureau [class*="__projet-precedent-1"] ~ h2 span, .app--bureau [class*="__projet-suivant-1"] ~ h2 span { color:var(--neutres-encre) !important; }
+.app--bureau [class*="bureauetude"][class*="__projet-precedent-1"] { left:14px; top:246px; }
+.app--bureau [class*="bureauetude"][class*="__projet-suivant-1"] { left:auto; right:14px; top:246px; }
+html[data-theme="dark"] .app--bureau [class*="bureauetude"]:has(> [class*="__projet-precedent-1"], > [class*="__projet-suivant-1"]) { background:#31263a; }
+html[data-theme="dark"] .app--bureau [class*="bureauetude"]:has(> [class*="__projet-precedent-1"], > [class*="__projet-suivant-1"])::after { background:#f2eef1; color:#1c1220; }
+html[data-theme="dark"] .app--bureau [class*="__projet-precedent-1"] ~ h2 span, html[data-theme="dark"] .app--bureau [class*="__projet-suivant-1"] ~ h2 span { color:#f2eef1 !important; }
+.app--bureau [class*="__projet-precedent-1"] ~ h2 { left:14px !important; right:auto !important; }
+.app--bureau [class*="__projet-suivant-1"] ~ h2 { left:auto !important; right:14px !important; }

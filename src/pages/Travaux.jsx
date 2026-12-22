@@ -1,4 +1,8 @@
-import { Link } from 'react-router-dom'
+import { useEffect, useState } from 'react'
+import { Link, useLocation } from 'react-router-dom'
+import FiltreLiquide from '../travaux/FiltreLiquide.jsx'
+import useDeplacement from '../travaux/useDeplacement.js'
+import { TYPES, optionsFiltre, filtreDepuisAdresse, retenu } from '../travaux/projets.js'
 import img067f4c from '../assets/img/067f4cf2cb.png'
 import img1674f3 from '../assets/img/1674f3053d.png'
 import img19bfd5 from '../assets/img/19bfd5481f.png'
@@ -12,32 +16,45 @@ import imge1ec4a from '../assets/img/e1ec4af1f9.png'
 import imgff7442 from '../assets/img/ff7442b3f1.png'
 import svg2c4c56f0 from '../assets/svg/vector-2c4c56f0.svg'
 import svg64592f20 from '../assets/svg/icone-64592f20.svg'
-import svg7fd101ab from '../assets/svg/icone-7fd101ab.svg'
 import './Travaux.css'
+import './Travaux-liste.css'
 
 export default function Travaux() {
+  const { pathname } = useLocation()
+  const [choix, setChoix] = useState(() => filtreDepuisAdresse(pathname))
+  const [zone, memoriser] = useDeplacement(choix)
+
+  // le filtre se colle juste sous la barre « AIRA / Menu »
+  const [barre, setBarre] = useState(80)
+  useEffect(() => {
+    const entete = document.querySelector('[class*="header__en-tete-site"]')
+    if (entete) setBarre(entete.offsetHeight)
+  }, [])
+
+  const choisir = (cle) => {
+    if (cle === choix) return
+    memoriser()
+    setChoix(cle)
+    // si on est plus bas dans la liste, on remonte voir les projets choisis
+    const haut = zone.current.getBoundingClientRect().top
+    if (haut < 0) window.scrollTo({ top: window.scrollY + haut - barre, behavior: 'smooth' })
+  }
+
+  // les projets choisis passent devant, les autres restent en dessous, en gris
+  const place = (cle) => ({ 'data-carte': true, 'data-gris': retenu(choix, TYPES[cle]) ? undefined : true, style: { order: retenu(choix, TYPES[cle]) ? 1 : 3 } })
+
   return (
     <main className="travaux__racine">
       <div className="travaux__section-1">
         <p className="travaux__travaux-1">{"Travaux"}</p>
         <h2 className="travaux__des-ecrans-a-juger-sur-piece-1">{"Des écrans à juger sur pièces."}</h2>
       </div>
-      <div className="travaux__section-2">
-        <div className="travaux__filtres-1">
-          <div className="travaux__pastilles-1">
-            <Link className="travaux__filtre-tous-1" to="/travaux">
-              <span className="travaux__tous-1">{"Tous"}</span>
-            </Link>
-            <Link className="travaux__filtre-sites-1" to="/travaux/sites">
-              <span className="travaux__sites-1">{"Sites"}</span>
-            </Link>
-            <Link className="travaux__filtre-applications-1" to="/travaux/applications">
-              <span className="travaux__applications-1">{"Applications"}</span>
-            </Link>
-          </div>
-          <p className="travaux__6-projets-1">{"6 projets"}</p>
+      <div className="travaux__section-2" ref={zone} style={{ '--tv-haut': barre + 'px' }}>
+        <div className="tv-colle">
+          <FiltreLiquide variante="clair" options={optionsFiltre()} choix={choix} onChoix={choisir} />
         </div>
-        <Link className="travaux__projet-jang-ia-1" to="/travaux/jang-ia">
+        {choix !== 'tous' && <p className="tv-autres" style={{ order: 2 }}>Les autres projets</p>}
+        <Link className="travaux__projet-jang-ia-1" to="/travaux/jang-ia" {...place('jang')}>
           <div className="travaux__visuels-1">
             <img className="travaux__ecran-jang-parler-1" src={img27efb4} alt="Écran jang parler" />
             <img className="travaux__ecran-jang-carte-1" src={img376860} alt="Écran jang carte" />
@@ -50,16 +67,10 @@ export default function Travaux() {
             </div>
             <span className="travaux__jang-ia-1">{"Jàng IA"}</span>
             <span className="travaux__une-application-pour-les-adu-1">{"Une application pour les adultes, de la première leçon à l’espace des formateurs."}</span>
-            <div className="travaux__espace-1" aria-hidden="true" />
-            <div className="travaux__rangee-2">
-              <div className="travaux__rangee-3">
-                <span className="travaux__voir-le-detail-1">{"Voir le détail"}</span>
-                <img className="travaux__icone-1" src={svg7fd101ab} alt="" aria-hidden="true" />
-              </div>
-            </div>
+            <span className="tv-voir">Voir le projet</span>
           </div>
         </Link>
-        <Link className="travaux__projet-ker-1" to="/travaux/ker">
+        <Link className="travaux__projet-ker-1" to="/travaux/ker" {...place('ker')}>
           <div className="travaux__visuels-2">
             <img className="travaux__ecran-ker-bienvenue-1" src={img7e18b1} alt="Écran ker bienvenue" />
             <img className="travaux__ecran-ker-produit-1" src={img8fea62} alt="Écran ker produit" />
@@ -71,16 +82,10 @@ export default function Travaux() {
             </div>
             <span className="travaux__ker-1">{"Kër"}</span>
             <span className="travaux__un-concept-d-application-mob-1">{"Un concept d’application mobile, du catalogue au panier."}</span>
-            <div className="travaux__espace-2" aria-hidden="true" />
-            <div className="travaux__rangee-5">
-              <div className="travaux__rangee-6">
-                <span className="travaux__voir-le-detail-2">{"Voir le détail"}</span>
-                <img className="travaux__icone-2" src={svg7fd101ab} alt="" aria-hidden="true" />
-              </div>
-            </div>
+            <span className="tv-voir">Voir le projet</span>
           </div>
         </Link>
-        <Link className="travaux__projet-wer-1" to="/travaux/wer">
+        <Link className="travaux__projet-wer-1" to="/travaux/wer" {...place('wer')}>
           <div className="travaux__visuels-3">
             <img className="travaux__ecran-werd-1" src={img067f4c} alt="Écran werD" />
           </div>
@@ -91,16 +96,10 @@ export default function Travaux() {
             </div>
             <span className="travaux__wer-1">{"Wér"}</span>
             <span className="travaux__le-site-d-un-cabinet-de-sant-1">{"Le site d’un cabinet de santé, de la présentation à la prise de rendez-vous."}</span>
-            <div className="travaux__espace-3" aria-hidden="true" />
-            <div className="travaux__rangee-8">
-              <div className="travaux__rangee-9">
-                <span className="travaux__voir-le-detail-3">{"Voir le détail"}</span>
-                <img className="travaux__icone-3" src={svg7fd101ab} alt="" aria-hidden="true" />
-              </div>
-            </div>
+            <span className="tv-voir">Voir le projet</span>
           </div>
         </Link>
-        <Link className="travaux__projet-yoon-1" to="/travaux/yoon">
+        <Link className="travaux__projet-yoon-1" to="/travaux/yoon" {...place('yoon')}>
           <div className="travaux__visuels-4">
             <img className="travaux__ecran-yoon1-1" src={img32a078} alt="Écran yoon1" />
             <img className="travaux__ecran-yoon2-1" src={imga1499c} alt="Écran yoon2" />
@@ -112,16 +111,10 @@ export default function Travaux() {
             </div>
             <span className="travaux__yoon-1">{"Yoon"}</span>
             <span className="travaux__une-application-de-suivi-de--1">{"Une application de suivi de livraison, de la commande à la réception."}</span>
-            <div className="travaux__espace-4" aria-hidden="true" />
-            <div className="travaux__rangee-11">
-              <div className="travaux__rangee-12">
-                <span className="travaux__voir-le-detail-4">{"Voir le détail"}</span>
-                <img className="travaux__icone-4" src={svg7fd101ab} alt="" aria-hidden="true" />
-              </div>
-            </div>
+            <span className="tv-voir">Voir le projet</span>
           </div>
         </Link>
-        <Link className="travaux__projet-ndawal-1" to="/travaux/ndawal">
+        <Link className="travaux__projet-ndawal-1" to="/travaux/ndawal" {...place('ndawal')}>
           <div className="travaux__visuels-5">
             <img className="travaux__ecran-ndawald-1" src={img19bfd5} alt="Écran ndawalD" />
           </div>
@@ -132,16 +125,10 @@ export default function Travaux() {
             </div>
             <span className="travaux__ndawal-1">{"Ndawal"}</span>
             <span className="travaux__le-site-d-un-restaurant-de-l-1">{"Le site d’un restaurant, de la découverte du menu à la réservation."}</span>
-            <div className="travaux__espace-5" aria-hidden="true" />
-            <div className="travaux__rangee-14">
-              <div className="travaux__rangee-15">
-                <span className="travaux__voir-le-detail-5">{"Voir le détail"}</span>
-                <img className="travaux__icone-5" src={svg7fd101ab} alt="" aria-hidden="true" />
-              </div>
-            </div>
+            <span className="tv-voir">Voir le projet</span>
           </div>
         </Link>
-        <Link className="travaux__projet-natt-1" to="/travaux/natt">
+        <Link className="travaux__projet-natt-1" to="/travaux/natt" {...place('natt')}>
           <div className="travaux__visuels-6">
             <img className="travaux__ecran-natt1-1" src={imge1ec4a} alt="Écran natt1" />
             <img className="travaux__ecran-natt2-1" src={img1674f3} alt="Écran natt2" />
@@ -153,13 +140,7 @@ export default function Travaux() {
             </div>
             <span className="travaux__natt-1">{"Natt"}</span>
             <span className="travaux__une-application-de-tontine-d-1">{"Une application de tontine, de la création du groupe au suivi des cotisations."}</span>
-            <div className="travaux__espace-6" aria-hidden="true" />
-            <div className="travaux__rangee-17">
-              <div className="travaux__rangee-18">
-                <span className="travaux__voir-le-detail-6">{"Voir le détail"}</span>
-                <img className="travaux__icone-6" src={svg7fd101ab} alt="" aria-hidden="true" />
-              </div>
-            </div>
+            <span className="tv-voir">Voir le projet</span>
           </div>
         </Link>
       </div>

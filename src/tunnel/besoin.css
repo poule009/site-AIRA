@@ -1,0 +1,29 @@
+.tnm--plein { height:calc(100vh / var(--z,1)); height:calc(100dvh / var(--z,1)); min-height:520px; }
+.tnm--plein .tnm__corps { display:flex; flex-direction:column; min-height:0; padding:0; }
+.tnm__corps > .besoin__aide { margin:8px 28px 0; animation:none; }
+.tnm__corps > .besoin__zone { flex:1; min-height:0; display:flex; flex-direction:column; padding:24px 28px 4px; animation:none; }
+.besoin__question { margin:0 0 12px; font-family:'Kalnia',Georgia,serif; font-size:19px; line-height:28px; color:var(--rose); }
+.besoin__texte { flex:1; min-height:60px; width:100%; border:0; padding:0; resize:none; background:none; font:inherit; font-size:20px; line-height:1.55; color:var(--encre); caret-color:var(--rose); }
+.tn .besoin__texte:focus-visible { outline:none; }
+.besoin__texte::placeholder { color:#8c8290; }
+.besoin__puces { display:flex; flex-wrap:wrap; gap:8px; padding-top:8px; }
+.besoin__puce { display:flex; align-items:center; max-width:100%; min-height:44px; border-radius:999px; background:var(--panneau); font-size:14px; font-weight:600; }
+.tn .besoin__puce button { appearance:none; border:0; background:none; color:var(--encre); height:44px; font-size:14px; font-weight:600; }
+.besoin__puce-texte { min-width:0; padding:0 6px 0 16px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.besoin__puce-texte:last-child { padding-right:16px; }
+.tn .besoin__puce .besoin__puce-croix { display:flex; align-items:center; justify-content:center; flex:0 0 40px; padding:0 6px 0 0; color:var(--second); }
+.tnm__corps > .besoin__bas { padding:8px 20px calc(18px + env(safe-area-inset-bottom)); animation:none; }
+.besoin__barre { display:flex; align-items:center; gap:10px; height:56px; }
+.tn .besoin__barre button:not(.tn-bouton) { appearance:none; border:0; height:56px; border-radius:999px; font-weight:600; font-size:15px; }
+.tn .besoin__barre .besoin__joindre { display:flex; align-items:center; gap:6px; padding:0 16px; background:var(--panneau); color:var(--encre); }
+.tn .besoin__barre .besoin__micro { display:flex; align-items:center; justify-content:center; flex:0 0 56px; padding:0; background:var(--rose-clair); color:var(--rose); }
+.besoin__barre .tn-bouton { flex:1; min-width:0; }
+.besoin__chrono { font-variant-numeric:tabular-nums; }
+.besoin__ondes { flex:1; min-width:0; height:36px; display:flex; align-items:center; justify-content:center; gap:3px; overflow:hidden; }
+.besoin__ondes i { flex:0 0 3px; height:36px; border-radius:2px; background:var(--rose); transform:scaleY(.15); transition:transform .1s linear; }
+.tn .besoin__barre .besoin__terminer { padding:0 22px; background:var(--encre); color:#fff; }
+.tn-feuille .besoin__choix { display:flex; align-items:center; gap:14px; width:100%; min-height:60px; margin-top:10px; padding:0 18px; border:0; border-radius:18px; background:#f2f2f7; color:#1c1220; font-size:16px; font-weight:600; }
+.besoin__lien { display:flex; gap:8px; margin-top:10px; }
+.besoin__lien .tn-champ__saisie { flex:1; min-width:0; }
+.besoin__lien .tn-bouton { width:auto; height:52px; padding:0 18px; border-radius:16px; font-size:15px; }
+@media (max-height:700px) { .tnm__corps > .besoin__zone { padding-top:14px; } .besoin__texte { font-size:17px; } }

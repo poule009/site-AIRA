@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from 'react'
 import { AVIS } from '../data/preuveSociale.js'
 import logoAira from '../assets/svg/logo-aira-d22b11ae.svg'
 import './PreuveSociale.css'
@@ -15,6 +16,82 @@ const Logos = ({ cache }) => (
       <div className="preuve__lg"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12.500" fill="none" stroke="currentColor" strokeWidth="2.600" /><circle cx="16" cy="16" r="5.500" fill="currentColor" /></svg><span className="preuve__t8">SOLEIL</span></div>
   </div>
 )
+
+const DUREE = 4000 // temps passé sur chaque avis (ms)
+
+// Les avis défilent tout seuls, suivis par les points. On s'arrête dès que la personne regarde de près (souris, doigt, clavier).
+function Avis() {
+  const liste = useRef(null)
+  const enRoute = useRef(0)
+  const [actif, setActif] = useState(0)
+  const [pause, setPause] = useState(false)
+  const [visible, setVisible] = useState(false)
+
+  // Sur téléphone la rangée glisse ; sur ordinateur les trois avis sont à l'écran et seul le point fort change.
+  const position = (k) => {
+    const l = liste.current
+    const c = l.children[k]
+    return Math.max(0, Math.min(l.scrollWidth - l.clientWidth, c.offsetLeft - (l.clientWidth - c.offsetWidth) / 2))
+  }
+  const aller = (k) => {
+    setActif(k)
+    const l = liste.current
+    if (l.scrollWidth - l.clientWidth < 2) return
+    clearTimeout(enRoute.current)
+    enRoute.current = setTimeout(() => { enRoute.current = 0 }, 800)
+    l.scrollTo({ left: position(k), behavior: 'smooth' })
+  }
+  const surDefilement = () => {
+    const l = liste.current
+    if (enRoute.current || l.scrollWidth - l.clientWidth < 2) return
+    const ecarts = AVIS.map((_, k) => Math.abs(position(k) - l.scrollLeft))
+    setActif(ecarts.indexOf(Math.min(...ecarts)))
+  }
+
+  useEffect(() => {
+    const o = new IntersectionObserver(([e]) => setVisible(e.isIntersecting), { threshold: 0.35 })
+    o.observe(liste.current)
+    return () => { o.disconnect(); clearTimeout(enRoute.current) }
+  }, [])
+
+  useEffect(() => {
+    if (pause || !visible || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined
+    const t = setTimeout(() => aller((actif + 1) % AVIS.length), DUREE)
+    return () => clearTimeout(t)
+  }, [actif, pause, visible])
+
+  return (
+    <div
+      className="preuve__carrousel"
+      onPointerEnter={(e) => e.pointerType === 'mouse' && setPause(true)}
+      onPointerLeave={() => setPause(false)}
+      onTouchStart={() => { clearTimeout(enRoute.current); enRoute.current = 0; setPause(true) }}
+      onTouchEnd={() => setPause(false)}
+      onTouchCancel={() => setPause(false)}
+      onFocus={(e) => e.target.matches(':focus-visible') && setPause(true)}
+      onBlur={() => setPause(false)}
+    >
+      <div className="preuve__avis" ref={liste} onScroll={surDefilement}>
+        {AVIS.map((a, k) => (
+          <article className={`preuve__carte${k === actif ? ' est-actif' : ''}`} key={a.nom}>
+            <div className="preuve__qui">
+              <div className={`preuve__avatar preuve__avatar--${a.ton}`}>{a.init}</div>
+              <div className="preuve__id"><span className="preuve__nom">{a.nom}</span><span className="preuve__role">{a.role}</span></div>
+            </div>
+            <p className="preuve__phrase">{a.texte}</p>
+            <div className="preuve__visuel" style={{ background: a.fond }}><img src={a.img} alt={a.alt} loading="lazy" /></div>
+            <span className="preuve__projet">{a.projet}</span>
+          </article>
+        ))}
+      </div>
+      <div className="preuve__points">
+        {AVIS.map((a, k) => (
+          <button type="button" key={a.nom} className={`preuve__point${k === actif ? ' est-actif' : ''}`} aria-label={`Voir l’avis de ${a.nom}`} aria-current={k === actif ? 'true' : undefined} onClick={() => aller(k)}><i /></button>
+        ))}
+      </div>
+    </div>
+  )
+}
 
 export default function PreuveSociale({ bureau = false }) {
   return (
@@ -36,19 +113,7 @@ export default function PreuveSociale({ bureau = false }) {
       <div className="preuve__defile" role="group" aria-label="Entreprises partenaires (exemples)">
         <div className="preuve__piste"><Logos /><Logos cache /></div>
       </div>
-      <div className="preuve__avis">
-        {AVIS.map((a) => (
-          <article className="preuve__carte" key={a.nom}>
-            <div className="preuve__qui">
-              <div className={`preuve__avatar preuve__avatar--${a.ton}`}>{a.init}</div>
-              <div className="preuve__id"><span className="preuve__nom">{a.nom}</span><span className="preuve__role">{a.role}</span></div>
-            </div>
-            <p className="preuve__phrase">{a.texte}</p>
-            <div className="preuve__visuel" style={{ background: a.fond }}><img src={a.img} alt={a.alt} loading="lazy" /></div>
-            <span className="preuve__projet">{a.projet}</span>
-          </article>
-        ))}
-      </div>
+      <Avis />
     </section>
   )
 }

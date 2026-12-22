@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState, useLayoutEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import MenuBlanc from '../bureau/MenuBlanc.jsx'
 import { mesure } from '../bureau/mesure.js'
@@ -112,7 +112,7 @@ export default function TunnelBureau({ page }) {
     window.addEventListener('resize', m)
     return () => window.removeEventListener('resize', m)
   }, [])
-  useEffect(() => { setFeuille(null); window.scrollTo(0, 0) }, [page])
+  useLayoutEffect(() => { setFeuille(null); window.scrollTo({ top: 0, behavior: 'instant' }) }, [page])
 
   const continuer = () => (e.suivant ? navigate(e.suivant) : setFeuille('envoi'))
   const libelleBouton = page === 'budget' ? 'Voir mon estimation' : page === 'estimation' ? 'Envoyer ma demande' : 'Continuer'

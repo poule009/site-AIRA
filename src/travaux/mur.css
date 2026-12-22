@@ -1,0 +1,26 @@
+.mur { position:relative; display:flex; flex-wrap:wrap; justify-content:center; align-content:flex-start; gap:64px; width:1400px; box-sizing:border-box; padding:70px 60px 80px; background:linear-gradient(rgb(28 18 32 / .05) 1px, transparent 1px) 0 0 / 40px 40px, linear-gradient(90deg, rgb(28 18 32 / .05) 1px, transparent 1px) 0 0 / 40px 40px; }
+.mur__tirage { position:relative; width:374px; box-sizing:border-box; padding:12px 12px 16px; background:#ffffff; box-shadow:0 8px 30px -6px rgb(0 0 0 / .14); color:var(--neutres-encre); text-decoration:none; rotate:var(--angle); transition:rotate .25s ease-out, scale .25s ease-out; }
+.mur__tirage:hover, .mur__tirage:focus-visible { rotate:0deg; scale:1.03; z-index:2; }
+.mur__tirage:focus-visible { outline:2px solid var(--marque-rose); }
+.mur__tirage::before { content:""; position:absolute; top:-13px; left:calc(50% - 46px); width:92px; height:28px; background:rgb(216 30 91 / .55); rotate:var(--scotch); z-index:1; }
+.mur__tirage[data-gris]::before { filter:grayscale(1) opacity(.5); }
+.mur [data-gris] > * { filter:grayscale(1) opacity(.45); }
+.mur__tirage--0 { --angle:-2.6deg; --scotch:-4deg; top:4px; left:-8px; }
+.mur__tirage--1 { --angle:2deg; --scotch:3deg; top:34px; left:6px; }
+.mur__tirage--2 { --angle:-1.4deg; --scotch:-6deg; top:8px; left:2px; }
+.mur__tirage--3 { --angle:1.6deg; --scotch:2deg; top:-6px; left:14px; }
+.mur__tirage--4 { --angle:-2deg; --scotch:-3deg; top:22px; left:-10px; }
+.mur__tirage--5 { --angle:2.8deg; --scotch:5deg; top:0; left:4px; }
+.mur__legende { display:flex; justify-content:space-between; align-items:baseline; margin:14px 2px; }
+.mur__legende h3 { margin:0; font-family:var(--font-serif); font-size:24px; font-weight:400; line-height:30px; }
+.mur__legende span { font-family:'Chakra Petch', sans-serif; font-size:11px; font-weight:500; letter-spacing:.08em; text-transform:uppercase; }
+.mur__voir { display:flex; align-items:center; justify-content:center; height:44px; border-radius:999px; background:var(--neutres-encre); color:#ffffff; font-family:var(--font-sans); font-size:14px; font-weight:600; }
+.mur__autres { flex-basis:100%; display:flex; align-items:center; gap:16px; margin:16px 0 0; font-family:'Chakra Petch', sans-serif; font-size:12px; font-weight:500; letter-spacing:.08em; text-transform:uppercase; color:var(--neutres-encre); }
+.mur__autres::before, .mur__autres::after { content:""; flex:1; height:1px; background:currentColor; opacity:.3; }
+html[data-theme="dark"] .mur { background-image:linear-gradient(rgb(255 255 255 / .05) 1px, transparent 1px), linear-gradient(90deg, rgb(255 255 255 / .05) 1px, transparent 1px); }
+html[data-theme="dark"] .mur__tirage { background:#31263a; color:#f2eef1; }
+html[data-theme="dark"] .mur__voir { background:#f2eef1; color:#1c1220; }
+html[data-theme="dark"] .mur__autres { color:#f2eef1; }
+.bureautravaux__bas { position:absolute; left:0; top:0; width:100%; transition:translate .75s cubic-bezier(.65,0,.2,1); }
+.bureautravaux__table-lumineuse-1, .bureautravaux__cadre-table-1 { transition:height .75s cubic-bezier(.65,0,.2,1); }
+.bureautravaux__filtre-liquide { position:absolute; right:108px; top:272px; }

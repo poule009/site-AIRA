@@ -1,0 +1,11 @@
+/* Filtre collé en haut pendant le défilement, et cartes de la liste */
+.travaux__section-2 .tv-colle { order:0; position:sticky; top:var(--tv-haut, 0px); z-index:20; align-self:stretch; display:flex; justify-content:center; margin:0 -20px; padding:12px 8px; background:#f2f2f7; border-radius:24px 24px 0 0; }
+.travaux__section-2 .tv-autres { align-self:stretch; display:flex; align-items:center; gap:12px; margin:0; font-family:var(--font-sans); font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--neutres-texte-secondaire); }
+.tv-autres::before, .tv-autres::after { content:""; flex:1; height:1px; background:currentColor; opacity:.35; }
+[data-carte] > * { transition:filter .5s; }
+[data-gris] > * { filter:grayscale(1) opacity(.5); }
+.travaux__section-2 [class*="__bloc-"] { padding-bottom:20px; }
+.tv-voir { align-self:stretch; display:flex; align-items:center; justify-content:center; height:46px; margin-top:12px; border-radius:999px; background:var(--neutres-encre); color:#ffffff; font-family:var(--font-sans); font-size:14px; font-weight:600; }
+html[data-theme="dark"] .travaux__section-2 .tv-colle { background:#261c2c; }
+html[data-theme="dark"] .tv-autres { color:#b7adbb; }
+html[data-theme="dark"] .tv-voir { background:#f2eef1; color:#1c1220; }

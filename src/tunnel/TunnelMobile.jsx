@@ -1,12 +1,12 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useTunnel } from './TunnelContext.jsx'
 import { FeuilleCalcul, FeuilleEnvoi } from './Feuilles.jsx'
 import Compteur from './Compteur.jsx'
+import BarreTunnel from './BarreTunnel.jsx'
+import Besoin, { Vocaux } from './Besoin.jsx'
 import { BUDGETS, COMPLEXITES, DELAIS, NBSP, PRESTATIONS, VOLUMES, estimer, fcfa } from './estimation.js'
 import { retourSur } from '../retour.js'
-
-const VAGUE = 'M0 10 Q21.4 0 42.75 10 T85.50 10 T128.25 10 T171.00 10 T213.75 10 T256.50 10 T299.25 10 T342.00 10'
 
 // Ordre des écrans du mobile : l'étape 1 et l'étape 3 comptent chacune deux écrans.
 const PARCOURS = {
@@ -42,23 +42,11 @@ const Choix = ({ actif, children, onClick }) => (
   <button type="button" aria-pressed={actif} className={'tnm-choix' + (actif ? ' est-actif' : '')} onClick={onClick}>{children}</button>
 )
 
-function Ecran({ page, titre, sous, children, pied, onRetour, onAide }) {
-  const { etape } = PARCOURS[page]
+function Ecran({ page, titre, sous, plein, children, pied, onRetour, onAide }) {
   return (
-    <main className="tn tnm">
-      <div className="tnm__haut">
-        <button type="button" className="tnm__retour" onClick={onRetour}>
-          <svg width="10" height="18" viewBox="0 0 10 18" aria-hidden="true"><path d="M8.5 1.5L2 9l6.5 7.5" fill="none" stroke="#1c1220" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
-          Retour
-        </button>
-        <button type="button" className="tnm__aide" onClick={onAide}>Aide</button>
-      </div>
+    <main className={'tn tnm' + (plein ? ' tnm--plein' : '')}>
+      <BarreTunnel etape={PARCOURS[page].etape} onRetour={onRetour} onAide={onAide} />
       <header className="tnm__entete">
-        <svg aria-hidden="true" className="tnm__vague" viewBox="0 0 342 20" preserveAspectRatio="none">
-          <path d={VAGUE} pathLength="100" fill="none" stroke="#e3e3e8" strokeWidth="3" strokeLinecap="round" />
-          <path d={VAGUE} pathLength="100" fill="none" stroke="#d81e5b" strokeWidth="3" strokeLinecap="round" strokeDasharray={`${etape * 25} 100`} />
-        </svg>
-        <p className="tnm__etape">Étape {etape} sur 4</p>
         <h1 className="tnm__titre">{titre}</h1>
         {sous && <p className="tnm__sous">{sous}</p>}
       </header>
@@ -68,15 +56,15 @@ function Ecran({ page, titre, sous, children, pied, onRetour, onAide }) {
   )
 }
 
-// Bas de page : fourchette estimative (fond encre) + bouton.
+const Prix = ({ r }) => (
+  <p className="tnm__prix" aria-live="polite">Estimation : <b><Compteur texte={r.texte} duree={450} />{NBSP}FCFA</b></p>
+)
+
+// Bas de page : la fourchette (quand elle existe déjà) puis le bouton.
 function Pied({ r, libelle, onClick, sansFourchette }) {
-  if (sansFourchette) {
-    return <div className="tnm__pied tnm__pied--clair"><button type="button" className="tn-bouton" onClick={onClick}>{libelle}</button></div>
-  }
   return (
-    <div className="tnm__pied" aria-live="polite">
-      <p className="tnm__pied-etiquette">Fourchette estimative</p>
-      <p className="tnm__pied-montant"><Compteur texte={r.texte} duree={450} />{NBSP}<span>FCFA</span></p>
+    <div className="tnm__pied">
+      {!sansFourchette && <Prix r={r} />}
       <button type="button" className="tn-bouton" onClick={onClick}>{libelle}</button>
     </div>
   )
@@ -122,11 +110,9 @@ function Ligne({ titre, detail, onClick }) {
 }
 
 export default function TunnelMobile({ page }) {
-  const { etat, maj } = useTunnel()
+  const { etat, maj, vocaux } = useTunnel()
   const navigate = useNavigate()
   const [feuille, setFeuille] = useState(null)
-  const [lienOuvert, setLienOuvert] = useState(false)
-  const fichier = useRef(null)
   const p = PARCOURS[page]
   const r = estimer(etat, p.etape)
 
@@ -194,25 +180,8 @@ export default function TunnelMobile({ page }) {
 
   if (page === 'besoin') {
     return (
-      <Ecran {...commun} titre="Votre besoin." sous="Quelques lignes suffisent." pied={<Pied r={r} libelle="Voir mon estimation" onClick={suite} />}>
-        <div className="tnm-zone">
-          <textarea
-            className="tnm-zone__texte"
-            aria-label="Décrivez votre besoin"
-            placeholder="Ex. une application pour suivre nos commandes et nos livraisons, avec un espace pour chaque client."
-            value={etat.besoin}
-            onChange={(e) => maj({ besoin: e.target.value })}
-          />
-          {lienOuvert && (
-            <input className="tnm-zone__lien" aria-label="Lien de référence" placeholder="Figma, Drive, site existant…" value={etat.lien} onChange={(e) => maj({ lien: e.target.value })} autoFocus />
-          )}
-          {etat.fichier && <p className="tnm-zone__fichier">Fichier joint : {etat.fichier}</p>}
-          <div className="tnm-zone__actions">
-            <button type="button" className="tnm-puce" onClick={() => setLienOuvert((o) => !o)}><span aria-hidden="true">+</span>Ajouter un lien</button>
-            <button type="button" className="tnm-puce" onClick={() => fichier.current && fichier.current.click()}><span aria-hidden="true">+</span>Un fichier</button>
-            <input ref={fichier} type="file" hidden onChange={(e) => maj({ fichier: e.target.files && e.target.files[0] ? e.target.files[0].name : '' })} />
-          </div>
-        </div>
+      <Ecran {...commun} plein titre="Votre besoin.">
+        <Besoin prix={<Prix r={r} />} onContinuer={suite} />
       </Ecran>
     )
   }
@@ -236,7 +205,8 @@ export default function TunnelMobile({ page }) {
         <Ligne titre="Nature du projet" detail={nature} onClick={() => navigate('/devis')} />
         <Ligne titre="Existant graphique" detail={existant} onClick={() => navigate('/devis/existant')} />
         <Ligne titre="Budget et délais" detail={budgetDelai} onClick={() => navigate('/devis/budget')} />
-        <Ligne titre="Votre besoin" detail={etat.besoin ? etat.besoin : 'Non précisé'} onClick={() => navigate('/devis/besoin')} />
+        <Ligne titre="Votre besoin" detail={etat.besoin || (vocaux.length ? 'Message vocal' : 'Non précisé')} onClick={() => navigate('/devis/besoin')} />
+        <div className="tnm__vocaux"><Vocaux /></div>
         <Ligne titre="Comment l’estimation est calculée" onClick={() => setFeuille('calcul')} />
       </Ecran>
       {feuille === 'envoi' && <FeuilleEnvoi onFermer={() => setFeuille(null)} />}

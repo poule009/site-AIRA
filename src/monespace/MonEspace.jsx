@@ -1,4 +1,4 @@
-import { Suspense, lazy, useCallback, useEffect, useMemo, useState } from 'react'
+import { Suspense, lazy, useCallback, useEffect, useMemo, useState, useLayoutEffect } from 'react'
 import { Navigate, useNavigate, useParams } from 'react-router-dom'
 import { donnees } from './donnees.js'
 import { useBureau } from '../bureau/useBureau.jsx'
@@ -70,7 +70,7 @@ function MonEspaceBureau() {
     const e = ETAT_DE_PAGE[page]
     if (e && e !== etat) { setEtat(e); ecrire(CLE, e) }
   }, [page]) // eslint-disable-line react-hooks/exhaustive-deps
-  useEffect(() => { window.scrollTo(0, 0) }, [page])
+  useLayoutEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }) }, [page])
   useEffect(() => {
     const m = () => setHaut(Math.round(86 * mesure().echelle))
     m(); window.addEventListener('resize', m)

@@ -7,20 +7,31 @@ const systeme = () => (window.matchMedia && window.matchMedia('(prefers-color-sc
 
 export const themeActuel = () => (document.documentElement.getAttribute('data-theme') === 'dark' ? 'sombre' : 'clair')
 
-function appliquer(t) {
+function poser(t) {
   document.documentElement.setAttribute('data-theme', t === 'sombre' ? 'dark' : 'light')
   const meta = document.querySelector('meta[name="theme-color"]')
   if (meta) meta.setAttribute('content', t === 'sombre' ? '#1c1220' : '#ffffff')
   window.dispatchEvent(new CustomEvent(EVT, { detail: t }))
 }
 
+// Les couleurs sombres ne sont téléchargées que si on en a besoin.
+let styles = null
+let voulu = 'clair'
+function appliquer(t) {
+  voulu = t
+  if (t !== 'sombre') { poser(t); return Promise.resolve() }
+  styles = styles || import('./sombre.css').catch((e) => { styles = null; throw e })
+  return styles.then(() => { if (voulu === 'sombre') poser('sombre') })
+}
+
 export function initTheme() {
-  appliquer(lire() || systeme())
+  const pret = appliquer(lire() || systeme())
   if (window.matchMedia) {
     const mq = window.matchMedia('(prefers-color-scheme: dark)')
     const suivre = () => { if (!lire()) appliquer(systeme()) }
     if (mq.addEventListener) mq.addEventListener('change', suivre)
   }
+  return pret
 }
 
 export function basculerTheme() {

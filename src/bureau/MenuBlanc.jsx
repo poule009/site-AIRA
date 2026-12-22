@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { mesure } from './mesure.js'
 import BoutonTheme from '../theme/BoutonTheme.jsx'
+import FiltreLiquide from '../travaux/FiltreLiquide.jsx'
 import './MenuBlanc.css'
 
 // Menu de navigation blanc, fixe, identique sur toutes les pages en version ordinateur (public, audit, devis, connexion, Mon espace).
@@ -15,9 +16,15 @@ const LIENS = [
   ['Mon espace', '/connexion', (p) => p.startsWith('/mon-espace') || p.startsWith('/connexion')],
 ]
 
+// La page d'où l'on vient : la goutte repart de là, même si la barre est reconstruite.
+let dernier = null
+
 export default function MenuBlanc() {
   const { pathname } = useLocation()
   const ref = useRef(null)
+  const choix = LIENS.find(([, , actif]) => actif(pathname))?.[0] ?? null
+  const depart = useRef(dernier)
+  useEffect(() => { dernier = choix }, [choix])
   useEffect(() => {
     const maj = () => { const { echelle } = mesure(); ref.current?.style.setProperty('--mb-echelle', String(echelle)) }
     const ombre = () => ref.current?.classList.toggle('mb--ombre', window.scrollY > 4)
@@ -32,9 +39,7 @@ export default function MenuBlanc() {
         <Link to="/" className="mb__icone-aira-1" aria-label="AIRA, accueil" dangerouslySetInnerHTML={{ __html: ICONE }} />
         <Link to="/" className="mb__aira-1">AIRA</Link>
         <nav className="mb__menu-1" aria-label="Navigation principale">
-          {LIENS.map(([nom, vers, actif]) => (
-            <Link key={nom} to={vers} className={actif(pathname) ? 'mb__lien mb__lien--actif' : 'mb__lien'} aria-current={actif(pathname) ? 'page' : undefined}>{nom}</Link>
-          ))}
+          <FiltreLiquide variante="menu" nom="Pages du site" options={LIENS.map(([nom, vers]) => [nom, nom, vers])} choix={choix} depart={depart.current} />
         </nav>
         <Link to="/devis" className="mb__bouton"><span>Démarrer mon projet</span></Link>
         <BoutonTheme className="mb__theme" />

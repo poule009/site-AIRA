@@ -2,15 +2,14 @@ import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAudit } from './AuditContext.jsx'
 import Bouton from '../devis/Bouton.jsx'
-import HeaderAudit from './HeaderAudit.jsx'
-import Progression from './Progression.jsx'
+import BarreTunnel from '../tunnel/BarreTunnel.jsx'
 import ChoixLigne from './ChoixLigne.jsx'
 import ChampAudit from './ChampAudit.jsx'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './ContactAudit.css'
 import { retourSur } from '../retour.js'
 
-export default function ContactAudit({ onMenu }) {
+export default function ContactAudit() {
   const navigate = useNavigate()
   const d = useAudit()
   const [erreur, setErreur] = useState(false)
@@ -20,8 +19,7 @@ export default function ContactAudit({ onMenu }) {
   const envoyer = () => { if (!pret) { setErreur(true); return } d.envoyer().then(() => navigate('/audit/envoyee')) }
   return (
     <main className="contactaudit__racine">
-      <HeaderAudit onRetour={retour} onMenu={onMenu} />
-      <Progression className="contactaudit__progression-1" etape={2} />
+      <BarreTunnel etape={2} total={2} onRetour={retour} onAide={() => navigate('/aide')} />
       <div className="contactaudit__section-1">
         <div className="contactaudit__espace-1" aria-hidden="true" />
         <h2 className="contactaudit__ou-vous-repondre-1">{"Où vous"}<br />{"répondre ?"}</h2>

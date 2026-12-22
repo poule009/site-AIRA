@@ -8,10 +8,14 @@ const CLE = 'tunnel'
 export function TunnelProvider({ children }) {
   const [etat, setEtat] = useState(() => ({ ...ETAT_INITIAL, ...(lire(CLE, {}) || {}), contact: { ...ETAT_INITIAL.contact, ...((lire(CLE, {}) || {}).contact || {}) } }))
   useEffect(() => { ecrire(CLE, etat) }, [etat])
+  // Les vocaux restent en mémoire : ils sont trop lourds pour le stockage du navigateur.
+  const [vocaux, setVocaux] = useState([])
+  const ajouterVocal = useCallback((v) => setVocaux((l) => [...l, v]), [])
+  const retirerVocal = useCallback((url) => { URL.revokeObjectURL(url); setVocaux((l) => l.filter((v) => v.url !== url)) }, [])
   const maj = useCallback((patch) => setEtat((e) => ({ ...e, ...(typeof patch === 'function' ? patch(e) : patch) })), [])
   const majContact = useCallback((champ, v) => setEtat((e) => ({ ...e, contact: { ...e.contact, [champ]: v } })), [])
-  const remettre = useCallback(() => setEtat({ ...ETAT_INITIAL, contact: { ...ETAT_INITIAL.contact } }), [])
-  const valeur = useMemo(() => ({ etat, maj, majContact, remettre }), [etat, maj, majContact, remettre])
+  const remettre = useCallback(() => { setEtat({ ...ETAT_INITIAL, contact: { ...ETAT_INITIAL.contact } }); setVocaux([]) }, [])
+  const valeur = useMemo(() => ({ etat, maj, majContact, remettre, vocaux, ajouterVocal, retirerVocal }), [etat, maj, majContact, remettre, vocaux, ajouterVocal, retirerVocal])
   return <Ctx.Provider value={valeur}>{children}</Ctx.Provider>
 }
 

@@ -9,24 +9,11 @@
   .tnm-carte[aria-pressed="true"], .tnm-carte.est-actif { animation: vie-pop .34s var(--vie-ressort); }
   @keyframes vie-pop { 0% { transform: scale(.94) } 60% { transform: scale(1.03) } 100% { transform: scale(1) } }
 
-  /* Tunnel : la vague se trace, l'entête et le contenu arrivent en douceur */
+  /* Tunnel : la vague se trace */
   .tnm__vague path:last-child { animation: vie-trace .8s var(--vie-doux) both; }
   @keyframes vie-trace { from { stroke-dasharray: 0 100 } }
-  .tnm__etape, .tnm__titre, .tnm__sous { animation: vie-monte .5s var(--vie-doux) both; }
-  .tnm__titre { animation-delay: .05s } .tnm__sous { animation-delay: .1s }
-  .tnm__corps > *, .tnm-pile > *, .tnm-grille > * { animation: vie-monte .5s var(--vie-doux) both; }
-  .tnm-pile > :nth-child(2), .tnm-grille > :nth-child(2) { animation-delay: .06s }
-  .tnm-pile > :nth-child(3), .tnm-grille > :nth-child(3) { animation-delay: .12s }
-  .tnm-pile > :nth-child(4), .tnm-grille > :nth-child(4) { animation-delay: .18s }
-  .tnm-pile > :nth-child(n+5), .tnm-grille > :nth-child(n+5) { animation-delay: .24s }
   @keyframes vie-monte { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
   @keyframes vie-fondu { from { opacity: 0 } to { opacity: 1 } }
-  /* un transform sur un bloc qui contient un champ casserait champs.js : on se limite au fondu */
-  .tnm__corps > :has(input, textarea), .tnm-pile > :has(input, textarea), .connexion__contenu-1 > :has(input, textarea), .me-m__corps > :has(input, textarea), .tn-panneau :has(input) { animation-name: vie-fondu !important; }
-
-  /* Estimation : la carte de prix se pose avec un petit ressort */
-  .tnm-carte-prix { animation: vie-pose .6s var(--vie-ressort) both; }
-  @keyframes vie-pose { from { opacity: 0; transform: scale(.92) translateY(10px) } to { opacity: 1; transform: none } }
 
   /* Fenêtres : le panneau monte avec un léger ressort */
   .tn-panneau { animation: vie-feuille .45s var(--vie-ressort) both; }
@@ -43,19 +30,12 @@
   .tn-panneau--ok .tn-recu { animation-delay: .66s } .tn-panneau--ok .tn-bouton { animation-delay: .74s } .tn-panneau--ok .tn-lien--centre { animation-delay: .8s }
 
   /* Connexion */
-  .connexion__contenu-1 > * { animation: vie-monte .5s var(--vie-doux) both; }
-  .connexion__contenu-1 > :nth-child(2) { animation-delay: .05s } .connexion__contenu-1 > :nth-child(3) { animation-delay: .1s }
-  .connexion__contenu-1 > :nth-child(4) { animation-delay: .15s } .connexion__contenu-1 > :nth-child(5) { animation-delay: .2s }
-  .connexion__contenu-1 > :nth-child(n+6) { animation-delay: .25s }
   .connexion__pastwa-1, .connexion__pastem-1, .connexion__pastwa-2, .connexion__pastem-2 { transition: background-color .25s ease, transform .22s var(--vie-ressort); }
   .connexion__pastwa-1:active, .connexion__pastem-1:active, .connexion__pastwa-2:active, .connexion__pastem-2:active { transform: scale(.96); }
   .connexion__champ-1 { transition: box-shadow .2s ease, transform .22s var(--vie-doux); }
   .connexion__champ-1:focus-within { transform: translateY(-1px); }
 
-  /* Mon espace (mobile) : les blocs arrivent un à un, les onglets rebondissent */
-  .me-m__corps > * { animation: vie-monte .5s var(--vie-doux) both; }
-  .me-m__corps > :nth-child(2) { animation-delay: .06s } .me-m__corps > :nth-child(3) { animation-delay: .12s }
-  .me-m__corps > :nth-child(4) { animation-delay: .18s } .me-m__corps > :nth-child(n+5) { animation-delay: .24s }
+  /* Mon espace (mobile) : les onglets rebondissent */
   .me-m__onglets button { transition: transform .22s var(--vie-ressort), color .2s ease; }
   .me-m__onglets button:active { transform: scale(.9); }
   .me-m__onglets button[aria-current="page"], .me-m__onglets button[aria-selected="true"] { animation: vie-pop .34s var(--vie-ressort); }

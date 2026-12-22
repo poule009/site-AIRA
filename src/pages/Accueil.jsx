@@ -3,22 +3,19 @@ import Demonstration from '../components/Demonstration.jsx'
 import DetailCentre from '../components/DetailCentre.jsx'
 import PreuveSociale from '../components/PreuveSociale.jsx'
 import img27efb4 from '../assets/img/27efb4bfa9.webp'
-import img376860 from '../assets/img/3768609ee9.webp'
 import img4ddebf from '../assets/img/4ddebf7fe3.webp'
 import img7e18b1 from '../assets/img/7e18b13813.webp'
 import img80f9bd from '../assets/img/80f9bdd93c.png'
-import img8fea62 from '../assets/img/8fea62dd96.webp'
 import imgc6d8b4 from '../assets/img/c6d8b42924.webp'
-import imgff7442 from '../assets/img/ff7442b3f1.png'
 import svg0019d0b8 from '../assets/svg/vector-0019d0b8.svg'
 import svg32469f0e from '../assets/svg/vector-32469f0e.svg'
 import svg3d1e9c81 from '../assets/svg/vector-3d1e9c81.svg'
 import svg57de2e43 from '../assets/svg/vector-57de2e43.svg'
 import svg64592f20 from '../assets/svg/icone-64592f20.svg'
-import svg7fd101ab from '../assets/svg/icone-7fd101ab.svg'
 import svg9189586d from '../assets/svg/vector-9189586d.svg'
 import svgdb7d3fbf from '../assets/svg/icone-db7d3fbf.svg'
 import './Accueil.css'
+import CarteProjet from '../travaux/CarteProjet.jsx'
 
 export default function Accueil() {
   return (
@@ -51,52 +48,19 @@ export default function Accueil() {
           <h2 className="accueil__des-ecrans-a-juger-sur-piece-1">{"Des écrans à juger sur pièces."}</h2>
         </div>
         <div className="accueil__section-4">
-          <Link className="accueil__projet-jang-ia-1" to="/travaux/jang-ia">
-            <div className="accueil__visuels-1">
-              <img className="accueil__ecran-jang-parler-1" src={img27efb4} alt="Écran jang parler" />
-              <img className="accueil__ecran-jang-carte-1" src={img376860} alt="Écran jang carte" />
-              <img className="accueil__ecran-jang-cours-1" src={imgff7442} alt="Écran jang cours" />
-            </div>
-            <div className="accueil__bloc-1">
-              <div className="accueil__rangee-1">
-                <span className="accueil__application-mobile-1">{"Application mobile"}</span>
-                <span className="accueil__2026-1">{"2026"}</span>
-              </div>
-              <span className="accueil__jang-ia-1">{"Jàng IA"}</span>
-              <span className="accueil__une-application-pour-les-adu-1">{"Une application pour les adultes, de la première leçon à l’espace des formateurs."}</span>
-              <div className="accueil__espace-4" aria-hidden="true" />
-              <div className="accueil__rangee-2">
-                <div className="accueil__rangee-3">
-                  <span className="accueil__voir-le-detail-1">{"Voir le détail"}</span>
-                  <img className="accueil__icone-1" src={svg7fd101ab} alt="" aria-hidden="true" />
-                </div>
-              </div>
-            </div>
-          </Link>
-          <Link className="accueil__projet-ker-1" to="/travaux/ker">
-            <div className="accueil__visuels-2">
-              <img className="accueil__ecran-ker-bienvenue-1" src={img7e18b1} alt="Écran ker bienvenue" />
-              <img className="accueil__ecran-ker-produit-1" src={img8fea62} alt="Écran ker produit" />
-            </div>
-            <div className="accueil__bloc-2">
-              <div className="accueil__rangee-4">
-                <span className="accueil__concept-ui-1">{"Concept UI"}</span>
-                <span className="accueil__2026-2">{"2026"}</span>
-              </div>
-              <span className="accueil__ker-1">{"Kër"}</span>
-              <span className="accueil__un-concept-d-application-mob-1">{"Un concept d’application mobile, du catalogue au panier."}</span>
-              <div className="accueil__espace-5" aria-hidden="true" />
-              <div className="accueil__rangee-5">
-                <div className="accueil__rangee-6">
-                  <span className="accueil__voir-le-detail-2">{"Voir le détail"}</span>
-                  <img className="accueil__icone-2" src={svg7fd101ab} alt="" aria-hidden="true" />
-                </div>
-              </div>
-            </div>
-          </Link>
+          <CarteProjet cle="jang" />
+          <CarteProjet cle="ker" />
         </div>
       </div>
-      <PreuveSociale />
+      <div className="accueil__vague-de-section-1">
+        <img className="accueil__vector-2" src={svg3d1e9c81} alt="" aria-hidden="true" />
+      </div>
+      <div className="accueil__confiance">
+        <PreuveSociale />
+      </div>
+      <div className="accueil__vague-de-section-2">
+        <img className="accueil__vector-3" src={svg0019d0b8} alt="" aria-hidden="true" />
+      </div>
       <div className="accueil__titre-des-offres-1">
         <h2 className="accueil__nos-offres-1">{"Nos offres."}</h2>
         <div className="accueil__trait-en-vague-2">

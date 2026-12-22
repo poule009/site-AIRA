@@ -2,19 +2,17 @@ import { useRef, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useAudit } from './AuditContext.jsx'
 import Bouton from '../devis/Bouton.jsx'
-import HeaderAudit from './HeaderAudit.jsx'
-import Progression from './Progression.jsx'
+import BarreTunnel from '../tunnel/BarreTunnel.jsx'
 import CarteTache from './CarteTache.jsx'
 import ChoixLigne from './ChoixLigne.jsx'
 import ChampAudit from './ChampAudit.jsx'
 import Captures from './Captures.jsx'
 import DetailFacultatif from './DetailFacultatif.jsx'
-import svg42a03945 from '../assets/svg/vague-42a03945.svg'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './ProduitAudit.css'
 import { retourSur } from '../retour.js'
 
-export default function ProduitAudit({ onMenu }) {
+export default function ProduitAudit() {
   const navigate = useNavigate()
   const d = useAudit()
   const fichier = useRef(null)
@@ -24,11 +22,7 @@ export default function ProduitAudit({ onMenu }) {
   return (
     <main className="produitaudit__racine">
       <input ref={fichier} type="file" accept="image/*" multiple hidden onChange={(e) => { d.ajouterCaptures(e.target.files); e.target.value = '' }} />
-      <HeaderAudit onRetour={retour} onMenu={onMenu} />
-      <div className="produitaudit__progression-1">
-        <img className="produitaudit__vague-1" src={svg42a03945} alt="" aria-hidden="true" />
-        <p className="produitaudit__etape-1">{"Étape 1 sur 2"}</p>
-      </div>
+      <BarreTunnel etape={1} total={2} onRetour={retour} onAide={() => navigate('/aide')} />
       <div className="produitaudit__section-1">
         <div className="produitaudit__espace-1" aria-hidden="true" />
         <h2 className="produitaudit__votre-produit-1">{"Votre"}<br />{"produit."}</h2>

@@ -3,7 +3,7 @@
 .preuve__entete{display:contents}
 .preuve__texte{order:1;padding:0 24px}
 .preuve__defile{order:2}
-.preuve__avis{order:3}
+.preuve__carrousel{order:3}
 .preuve__chiffres{order:4;margin:20px 24px 0}
 .preuve__texte{display:flex;flex-direction:column;gap:14px}
 .preuve__marque{display:flex;align-items:center;gap:10px}
@@ -33,7 +33,7 @@
 .preuve__t6{font-weight:600;font-size:21px;letter-spacing:-.02em}
 .preuve__t7{font-family:var(--font-serif);font-size:26px;letter-spacing:-.01em}
 .preuve__t8{font-weight:700;font-size:17px;letter-spacing:.32em}
-.preuve__avis{margin-top:36px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 24px 12px;box-sizing:border-box;scrollbar-width:none}
+.preuve__avis{position:relative;margin-top:36px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 24px 12px;box-sizing:border-box;scrollbar-width:none}
 .preuve__avis::-webkit-scrollbar{display:none}
 .preuve__carte{flex:0 0 300px;scroll-snap-align:center;background:var(--neutres-surface);border:1px solid var(--neutres-bordure);border-radius:24px;padding:20px;box-sizing:border-box;display:flex;flex-direction:column;gap:16px;box-shadow:0 10px 30px rgba(28,18,32,.06)}
 .preuve__qui{display:flex;align-items:center;gap:12px}
@@ -48,6 +48,12 @@
 .preuve__visuel img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
 .preuve__projet{font-family:'Chakra Petch',sans-serif;font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--marque-rose-survol)}
 @media (prefers-reduced-motion:reduce){.preuve__piste{animation:none}}
+
+/* Les trois points sous les avis : celui de l'avis montré s'allonge */
+.preuve__points{display:flex;justify-content:center;margin-top:8px}
+.preuve__point{border:0;background:none;padding:10px 4px;cursor:pointer;display:flex}
+.preuve__point i{display:block;width:8px;height:8px;border-radius:4px;background:var(--neutres-texte-secondaire);opacity:.35;transition:width .35s ease,background-color .35s ease,opacity .35s ease}
+.preuve__point.est-actif i{width:26px;background:var(--marque-rose);opacity:1}
 
 /* Version ordinateur (page dessinée sur 1440 px) */
 .preuve--bureau{height:100%;padding:0;display:flex;flex-direction:column;justify-content:center}
@@ -70,3 +76,6 @@
 .preuve--bureau .preuve__nom{font-size:16px}.preuve--bureau .preuve__role{font-size:14px}
 .preuve--bureau .preuve__phrase{font-size:18px}
 .preuve--bureau .preuve__visuel{height:220px;border-radius:18px}
+.preuve--bureau .preuve__points{margin-top:20px}
+.preuve--bureau .preuve__carte{opacity:.6;transition:opacity .5s ease,transform .5s ease,box-shadow .5s ease}
+.preuve--bureau .preuve__carte.est-actif{opacity:1;transform:translateY(-8px);box-shadow:0 22px 48px rgba(28,18,32,.14)}

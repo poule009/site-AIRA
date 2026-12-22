@@ -1,0 +1,41 @@
+.fl { position:relative; display:inline-flex; padding:5px; border-radius:999px; isolation:isolate; --p:14px; }
+.fl__fond { position:absolute; inset:0; border-radius:999px; box-sizing:border-box; }
+.fl__goo { position:absolute; inset:-14px; pointer-events:none; }
+.fl__goo i { position:absolute; display:block; border-radius:999px; }
+.fl button, .fl__calque span { position:relative; display:flex; align-items:center; justify-content:center; height:42px; margin:0; padding:0 var(--p); border:0; background:none; font-family:var(--font-sans); font-size:14px; font-weight:600; line-height:20px; white-space:nowrap; }
+.fl button { cursor:pointer; border-radius:999px; -webkit-tap-highlight-color:transparent; }
+.fl button:focus-visible { outline:2px solid var(--marque-rose); }
+.fl__calque { position:absolute; inset:5px; display:flex; pointer-events:none; }
+@media (max-width:360px) { .fl { --p:10px; } }
+
+.fl--clair .fl__fond { background:#ffffff; border:1.5px solid var(--mobile-v2-gris-bordure); }
+.fl--clair .fl__goo i { background:var(--neutres-encre); }
+.fl--clair button { color:var(--neutres-encre); }
+.fl--clair .fl__calque { color:#ffffff; }
+html[data-theme="dark"] .fl--clair .fl__fond { background:#261c2c; border-color:#3c3046; }
+html[data-theme="dark"] .fl--clair .fl__goo i { background:#f2eef1; }
+html[data-theme="dark"] .fl--clair button { color:#f2eef1; }
+html[data-theme="dark"] .fl--clair .fl__calque { color:#1c1220; }
+
+.fl--sombre { --p:24px; }
+.fl--sombre .fl__fond { border:1.5px solid #5a4d62; }
+.fl--sombre .fl__goo i { background:#ffffff; }
+.fl--sombre button { color:#ffffff; }
+.fl--sombre .fl__calque { color:var(--neutres-encre); }
+
+/* Téléphone : un filtre un peu plus généreux */
+.fl--clair { padding:6px; --p:17px; }
+.fl--clair .fl__calque { inset:6px; }
+.fl--clair button, .fl--clair .fl__calque span { height:48px; font-size:15px; }
+@media (max-width:374px) { .fl--clair { --p:10px; } .fl--clair button, .fl--clair .fl__calque span { font-size:14px; } }
+
+/* Barre de navigation ordinateur */
+.fl--menu { --p:17px; }
+.fl--menu a { position:relative; display:flex; align-items:center; justify-content:center; height:42px; padding:0 var(--p); border-radius:999px; font-family:var(--font-sans); font-size:14px; font-weight:600; line-height:20px; white-space:nowrap; text-decoration:none; color:var(--neutres-encre); }
+.fl--menu a:hover:not([aria-current]) { color:var(--marque-rose); }
+.fl--menu .fl__goo i { background:var(--neutres-encre); }
+.fl--menu .fl__calque { color:#ffffff; }
+.fl--vide .fl__goo, .fl--vide .fl__calque { opacity:0; }
+html[data-theme="dark"] .fl--menu a { color:#f2eef1; }
+html[data-theme="dark"] .fl--menu .fl__goo i { background:#f2eef1; }
+html[data-theme="dark"] .fl--menu .fl__calque { color:#1c1220; }
