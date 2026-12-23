@@ -14,10 +14,9 @@ export function FeuilleEnvoi({ onFermer }) {
   const navigate = useNavigate()
   const [envoyee, setEnvoyee] = useState(false)
   const bureau = useBureau()
-  const c = etat.contact
+  const c = { ...etat.contact, canal: 'email' }
   const pret = contactValide(c)
-  const whatsapp = c.canal === 'whatsapp'
-  const valeur = whatsapp ? c.numero : c.email
+  const valeur = c.email.trim()
 
   const valider = () => {
     if (!pret) return
@@ -65,12 +64,12 @@ export function FeuilleEnvoi({ onFermer }) {
           bureau={bureau}
           prenom={c.prenom.trim()}
           etapes={[
-            ['Nous préparons votre devis', `Après étude, vous le recevrez ${whatsapp ? 'sur WhatsApp au' : 'par e-mail à'} ${valeur}`],
+            ['Nous préparons votre devis', `Après étude, vous le recevrez par e-mail à ${valeur}`],
             ['Vous décidez', 'Rien ne démarre sans votre accord'],
           ]}
           onSuivre={suivre}
           liens={[
-            [whatsapp ? 'Modifier le numéro' : 'Modifier l’adresse', () => setEnvoyee(false)],
+            ['Modifier l’adresse', () => setEnvoyee(false)],
             ['Retour à l’accueil', fermer],
             ['Besoin d’aide ?', () => navigate('/aide')],
           ]}
@@ -99,26 +98,13 @@ export function FeuilleEnvoi({ onFermer }) {
           <span className="tn-champ__libelle">Prénom</span>
           <input className="tn-champ__saisie" name="prenom" autoComplete="given-name" value={c.prenom} onChange={(e) => majContact('prenom', e.target.value)} />
         </label>
-        <div className="tn-champ">
-          <span className="tn-champ__libelle">Répondez-moi par</span>
-          <div className="tn-segments" role="group" aria-label="Canal de réponse">
-            {[['whatsapp', 'WhatsApp'], ['email', 'E-mail']].map(([v, l]) => (
-              <button key={v} type="button" aria-pressed={c.canal === v} className={'tn-segments__bouton' + (c.canal === v ? ' est-actif' : '')} onClick={() => majContact('canal', v)}>{l}</button>
-            ))}
-          </div>
-        </div>
         <label className="tn-champ">
-          <span className="tn-champ__libelle">{whatsapp ? 'Numéro WhatsApp' : 'Adresse e-mail'}</span>
-          <input
-            className="tn-champ__saisie"
-            name="joindre"
-            type={whatsapp ? 'tel' : 'email'}
-            inputMode={whatsapp ? 'tel' : 'email'}
-            autoComplete={whatsapp ? 'tel' : 'email'}
-            placeholder={whatsapp ? '77 123 45 67' : 'awa@agence-exemple.sn'}
-            value={valeur}
-            onChange={(e) => majContact(whatsapp ? 'numero' : 'email', e.target.value)}
-          />
+          <span className="tn-champ__libelle">Adresse e-mail</span>
+          <input className="tn-champ__saisie" name="joindre" type="email" inputMode="email" autoComplete="email" placeholder="awa@agence-exemple.sn" value={c.email} onChange={(e) => majContact('email', e.target.value)} />
+        </label>
+        <label className="tn-champ">
+          <span className="tn-champ__libelle">Numéro WhatsApp (facultatif)</span>
+          <input className="tn-champ__saisie" name="numero" type="tel" inputMode="tel" autoComplete="tel" placeholder="77 123 45 67" value={c.numero} onChange={(e) => majContact('numero', e.target.value)} />
         </label>
         <button type="button" className="tn-bouton" disabled={!pret} onClick={valider}>Envoyer ma demande</button>
         <button type="button" className="tn-lien tn-lien--centre" onClick={onFermer}>Revenir au récapitulatif</button>

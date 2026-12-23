@@ -24,6 +24,7 @@ const CodeAcces = lazy(() => import('./devis/CodeAcces.jsx'))
 const MonEspaceBureau = lazy(() => import('./bureau/EspaceBureau.jsx'))
 const ConnexionBureau = lazy(() => import('./bureau/ConnexionBureau.jsx'))
 const AideWhatsApp = lazy(() => import('./devis/AideWhatsApp.jsx'))
+const Admin = lazy(() => import('./admin/Admin.jsx'))
 
 const TITRES = {
   '/': 'AIRA',
@@ -88,6 +89,11 @@ export default function App() {
     return () => window.removeEventListener('keydown', surEchap)
   }, [menuOuvert])
 
+  // L'administration a sa propre mise en page : ni en-tête, ni menu, ni animations du site.
+  if (pathname === '/admin' || pathname.startsWith('/admin/')) {
+    return <Suspense fallback={<div style={{ minHeight: '100vh' }} />}><Admin /></Suspense>
+  }
+
   // Le parcours « Demander un devis » a ses propres barres : ni en-tête ni pied de page du site.
   const bureau = useBureau()
   const pageBureau = bureau && (CHEMINS_BUREAU.includes(pathname) || pathname === '/devis' || pathname.startsWith('/devis/') || pathname === '/audit' || pathname.startsWith('/audit/') || pathname === '/mon-espace' || pathname.startsWith('/mon-espace/') || pathname === '/connexion' || pathname.startsWith('/connexion/'))
@@ -126,11 +132,11 @@ export default function App() {
         <Route path="/a-propos" element={<AProposA />} />
         <Route path="*" element={<APrevoir />} />
       </Routes>
-      {!parcoursDevis && pathname !== '/mon-espace' && <Footer />}
+      {!parcoursDevis && !pathname.startsWith('/mon-espace') && <Footer />}
       {/* Placé ici pour démarrer les animations une fois la page arrivée */}
       <Animations pathname={pathname} />
       </Suspense>
-      {menuOuvert && <MenuOverlay onClose={() => setMenuOuvert(false)} demandes={pathname === '/mon-espace' ? () => { setMenuOuvert(false); navigate('/mon-espace?fenetre=demandes') } : undefined} />}
+      {menuOuvert && <MenuOverlay onClose={() => setMenuOuvert(false)} demandes={pathname === '/mon-espace' ? () => { setMenuOuvert(false); navigate('/mon-espace/demandes') } : undefined} />}
     </div>
   )
 }

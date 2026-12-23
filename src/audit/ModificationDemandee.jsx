@@ -20,7 +20,7 @@ export default function ModificationDemandee({ onMenu }) {
         <h2 className="modificationdemandee__modification-demandee-1">{"Modification"}<br />{"demandée."}</h2>
         <img className="modificationdemandee__trait-en-vague-1" src={svg8767f7c4} alt="" aria-hidden="true" />
         <div className="modificationdemandee__espace-2" aria-hidden="true" />
-        <p className="modificationdemandee__nous-vous-repondons-par-what-1">{"Nous vous répondons par WhatsApp ou par e-mail, selon votre choix."}</p>
+        <p className="modificationdemandee__nous-vous-repondons-par-what-1">{"Nous vous répondons par e-mail."}</p>
         <div className="modificationdemandee__espace-3" aria-hidden="true" />
         <p className="modificationdemandee__rien-ne-commence-sans-votre--1">{"Rien ne commence sans votre accord."}</p>
         <div className="modificationdemandee__espace-4" aria-hidden="true" />

@@ -18,11 +18,11 @@ export function AuditProvider({ children }) {
   }, [])
   const retirerCaptures = useCallback(() => setEtat((e) => ({ ...e, captures: [] })), [])
   const envoyer = useCallback(() => {
-    const { captures, ...reste } = etat
+    const { captures, ...reste } = { ...etat, canal: 'email' }
     ecrire('audit.brouillon', {})
     return envoyerDemande('audit', { ...reste, nombreCaptures: captures.length }, captures.map((blob) => ({ genre: 'capture', blob })))
   }, [etat])
-  const valeur = useMemo(() => ({ ...etat, maj, ajouterCaptures, retirerCaptures, envoyer }), [etat, maj, ajouterCaptures, retirerCaptures, envoyer])
+  const valeur = useMemo(() => ({ ...etat, canal: 'email', maj, ajouterCaptures, retirerCaptures, envoyer }), [etat, maj, ajouterCaptures, retirerCaptures, envoyer])
   return <Ctx.Provider value={valeur}>{children}</Ctx.Provider>
 }
 

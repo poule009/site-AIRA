@@ -6,12 +6,8 @@ import AuditExemple from './audit/AuditExemple.jsx'
 import AuditProduit from './audit/AuditProduit.jsx'
 import AuditProduitChoisi from './audit/AuditProduitChoisi.jsx'
 import AuditProduitErreur from './audit/AuditProduitErreur.jsx'
-import AuditContact from './audit/AuditContact.jsx'
-import AuditContactErreur from './audit/AuditContactErreur.jsx'
-import AuditContactWhatsapp from './audit/AuditContactWhatsapp.jsx'
 import AuditContactEmail from './audit/AuditContactEmail.jsx'
 import AuditContactEmailErreur from './audit/AuditContactEmailErreur.jsx'
-import AuditContactEmailRempli from './audit/AuditContactEmailRempli.jsx'
 import AuditEnvoyee from './audit/AuditEnvoyee.jsx'
 import AuditDevis from './audit/AuditDevis.jsx'
 import AuditModifier from './audit/AuditModifier.jsx'
@@ -56,12 +52,12 @@ export default function AuditBureau() {
       <Route path="produit" element={<AuditProduitDyn />} />
       <Route path="produit/choisi" element={<Navigate to="/audit/produit" replace />} />
       <Route path="produit/erreur" element={<AuditProduitErreurDyn />} />
-      <Route path="contact" element={<AuditContact />} />
-      <Route path="contact/erreur" element={<AuditContactErreur />} />
-      <Route path="contact/whatsapp" element={<AuditContactWhatsapp />} />
+      <Route path="contact" element={<Navigate to="/audit/contact/email" replace />} />
+      <Route path="contact/erreur" element={<Navigate to="/audit/contact/email-erreur" replace />} />
+      <Route path="contact/whatsapp" element={<Navigate to="/audit/contact/email" replace />} />
       <Route path="contact/email" element={<AuditContactEmail />} />
       <Route path="contact/email-erreur" element={<AuditContactEmailErreur />} />
-      <Route path="contact/email-rempli" element={<AuditContactEmailRempli />} />
+      <Route path="contact/email-rempli" element={<Navigate to="/audit/contact/email" replace />} />
       <Route path="envoyee" element={<AuditEnvoyee />} />
       <Route path="devis" element={<AuditDevis />} />
       <Route path="devis/modifier" element={<AuditModifier />} />

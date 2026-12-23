@@ -27,7 +27,7 @@ export default function BureauAuditAuditContactEmail() {
             <p className="bureauauditauditcontactemail__etape-2-sur-2-1">{"Étape 2 sur 2"}</p>
             <h2 className="bureauauditauditcontactemail__ou-vous-repondre-1">{"Où vous répondre ?"}</h2>
           </div>
-          <p className="bureauauditauditcontactemail__un-prenom-et-un-contact-suff-1">{"Un prénom et un contact suffisent. Nous répondons par WhatsApp ou par e-mail."}</p>
+          <p className="bureauauditauditcontactemail__un-prenom-et-un-contact-suff-1">{"Votre prénom et votre e-mail suffisent. WhatsApp reste facultatif."}</p>
         </div>
         <div className="bureauauditauditcontactemail__section-2">
           <div className="bureauauditauditcontactemail__bloc-2">
@@ -92,20 +92,13 @@ export default function BureauAuditAuditContactEmail() {
                       <div className="bureauauditauditcontactemail__champ-1">
                         <input className="bureauauditauditcontactemail__cliquez-pour-ecrire-1" name="audit.prenom" aria-label="Cliquez pour écrire" placeholder="Cliquez pour écrire" defaultValue={lire("champ.audit.prenom", '')} onChange={(e) => ecrire("champ.audit.prenom", e.target.value)} />
                       </div>
-                      <p className="bureauauditauditcontactemail__repondez-moi-par-1">{"Répondez-moi par"}</p>
-                      <Link className="bureauauditauditcontactemail__bloc-7" to="/audit/contact">
-                        <Link className="bureauauditauditcontactemail__carte-choix-1" to="/audit/contact">
-                          <span className="bureauauditauditcontactemail__whatsapp-1">{"WhatsApp"}</span>
-                        </Link>
-                        <div className="bureauauditauditcontactemail__carte-choix-2">
-                          <span className="bureauauditauditcontactemail__e-mail-1">{"E-mail"}</span>
-                          <span className="bureauauditauditcontactemail__x-1">{"✓"}</span>
-                          <div className="bureauauditauditcontactemail__anneau-1" />
-                        </div>
-                      </Link>
-                      <p className="bureauauditauditcontactemail__adresse-e-mail-1">{"Adresse e-mail"}</p>
-                      <div className="bureauauditauditcontactemail__champ-2">
+                      <p className="bureauauditauditcontactemail__adresse-e-mail-1" style={{ top: 189 }}>{"Adresse e-mail"}</p>
+                      <div className="bureauauditauditcontactemail__champ-2" style={{ top: 219 }}>
                         <input className="bureauauditauditcontactemail__exemple-prenom-agence-sn-1" name="audit.email" aria-label="Exemple : prenom@agence.sn" placeholder="Exemple : prenom@agence.sn" defaultValue={lire("champ.audit.email", '')} onChange={(e) => ecrire("champ.audit.email", e.target.value)} />
+                      </div>
+                      <p className="bureauauditauditcontactemail__adresse-e-mail-1" style={{ width: "auto" }}>{"Numéro WhatsApp (facultatif)"}</p>
+                      <div className="bureauauditauditcontactemail__champ-2">
+                        <input className="bureauauditauditcontactemail__exemple-prenom-agence-sn-1" name="audit.tel" type="tel" aria-label="Numéro WhatsApp (facultatif)" placeholder="Exemple : 77 000 00 00" defaultValue={lire("champ.audit.tel", '')} onChange={(e) => ecrire("champ.audit.tel", e.target.value)} />
                       </div>
                     </div>
                     <div className="bureauauditauditcontactemail__ruban-1" />

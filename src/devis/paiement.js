@@ -6,9 +6,9 @@ import { appelerServeur, synchroniser } from './compte.js'
 export const ANNONCE = 'Mode test : aucun argent n’est débité. Ouverture de la page de paiement…'
 const ECHEC = 'La page de paiement ne s’ouvre pas. Réessayez dans un instant.'
 
-export async function payer(prevenir) {
+export async function payer(prevenir, dossier) {
   prevenir(ANNONCE)
-  const r = await appelerServeur('paiement', { action: 'creer' })
+  const r = await appelerServeur('paiement', { action: 'creer', dossier })
   if (r?.url) window.location.assign(r.url)
   else prevenir(ECHEC)
 }

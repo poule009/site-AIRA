@@ -41,7 +41,7 @@ export function deconnecter() {
   ecrire('session', false)
 }
 
-async function jetonValide() {
+export async function jetonValide() {
   const c = lire('compte', null)
   if (!c) return null
   if (Date.now() < c.fin - 60000) return c.jeton
@@ -70,7 +70,8 @@ export async function synchroniser() {
   try {
     const jeton = await jetonValide()
     if (!jeton) return
-    const r = await fetch(`${BASE_URL}/rest/v1/dossiers?select=*`, { headers: entetes(jeton), signal: AbortSignal.timeout ? AbortSignal.timeout(8000) : undefined })
+    const moi = encodeURIComponent(lire('compte', null)?.email || '')
+    const r = await fetch(`${BASE_URL}/rest/v1/dossiers?email=eq.${moi}&select=*&order=maj.desc`, { headers: entetes(jeton), signal: AbortSignal.timeout ? AbortSignal.timeout(8000) : undefined })
     if (!r.ok) return
     const [ligne] = await r.json()
     const dossier = ligne && ETAPES[ligne.etat] ? ligne : null

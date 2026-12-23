@@ -3,7 +3,6 @@ import { useNavigate } from 'react-router-dom'
 import { useAudit } from './AuditContext.jsx'
 import Bouton from '../devis/Bouton.jsx'
 import BarreTunnel from '../tunnel/BarreTunnel.jsx'
-import ChoixLigne from './ChoixLigne.jsx'
 import ChampAudit from './ChampAudit.jsx'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './ContactAudit.css'
@@ -13,7 +12,7 @@ export default function ContactAudit() {
   const navigate = useNavigate()
   const d = useAudit()
   const [erreur, setErreur] = useState(false)
-  const joignable = d.canal === 'whatsapp' ? d.numero.replace(/\D/g, '').length >= 9 : /^\S+@\S+\.\S+$/.test(d.email)
+  const joignable = /^\S+@\S+\.\S+$/.test(d.email.trim())
   const pret = d.prenom.trim().length > 0 && joignable
   const retour = () => retourSur(navigate)
   const envoyer = () => { if (!pret) { setErreur(true); return } d.envoyer().then(() => navigate('/audit/envoyee')) }
@@ -29,14 +28,9 @@ export default function ContactAudit() {
       <div className="contactaudit__formulaire-contact-1">
         <ChampAudit className="contactaudit__champ-prenom-1" id="prenom" libelle="Prénom" valeur={d.prenom} onChange={(v) => d.maj("prenom", v)} placeholder="Touchez pour écrire" autoComplete="given-name" />
         <div className="contactaudit__espace-3" aria-hidden="true" />
-        <p className="contactaudit__repondez-moi-par-1">{"Répondez-moi par"}</p>
-        <div className="contactaudit__espace-4" aria-hidden="true" />
-        <div className="contactaudit__canaux-1">
-          <ChoixLigne className="contactaudit__choix-whatsapp-1" libelle="WhatsApp" selectionne={d.canal === "whatsapp"} onClick={() => d.maj("canal", "whatsapp")} />
-          <ChoixLigne className="contactaudit__choix-e-mail-1" libelle="E-mail" selectionne={d.canal === "email"} onClick={() => d.maj("canal", "email")} />
-        </div>
+        <ChampAudit className="contactaudit__champ-contact-1" id="contact" libelle="Adresse e-mail" valeur={d.email} onChange={(v) => d.maj("email", v)} placeholder="Exemple : prenom@agence.sn" type="email" inputMode="email" autoComplete="email" />
         <div className="contactaudit__espace-5" aria-hidden="true" />
-        <ChampAudit className="contactaudit__champ-contact-1" id="contact" libelle={d.canal === "whatsapp" ? "Numéro WhatsApp" : "Adresse e-mail"} valeur={d.canal === "whatsapp" ? d.numero : d.email} onChange={(v) => d.maj(d.canal === "whatsapp" ? "numero" : "email", v)} placeholder={d.canal === "whatsapp" ? "Exemple : 77 000 00 00" : "Exemple : prenom@agence.sn"} type={d.canal === "whatsapp" ? "tel" : "email"} inputMode={d.canal === "whatsapp" ? "tel" : "email"} autoComplete={d.canal === "whatsapp" ? "tel" : "email"} />
+        <ChampAudit className="contactaudit__champ-contact-1" id="numero" libelle="Numéro WhatsApp (facultatif)" valeur={d.numero} onChange={(v) => d.maj("numero", v)} placeholder="Exemple : 77 000 00 00" type="tel" inputMode="tel" autoComplete="tel" />
         <div className="contactaudit__espace-6" aria-hidden="true" />
         <div className="contactaudit__recapitulatif-1">
           <p className="contactaudit__audit-ux-express-1">{"Audit UX express"}</p>
@@ -46,7 +40,7 @@ export default function ContactAudit() {
         <>
         {erreur && !pret && (
           <>
-      <p className="contactaudit__msg-erreur-1">{"Indiquez votre prénom et votre contact."}</p>
+      <p className="contactaudit__msg-erreur-1">{"Indiquez votre prénom et votre adresse e-mail."}</p>
       <div className="contactaudit__espace-8" aria-hidden="true" />
           </>
         )}

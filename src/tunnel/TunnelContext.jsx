@@ -39,10 +39,8 @@ export const ETAPES = [
   { n: 4, chemin: '/devis/estimation', titre: 'Récapitulatif' },
 ]
 
-export const contactValide = (c) => {
-  const joignable = c.canal === 'whatsapp' ? c.numero.replace(/\D/g, '').length >= 9 : /^\S+@\S+\.\S+$/.test(c.email)
-  return c.prenom.trim().length > 0 && joignable
-}
+// L’e-mail est obligatoire : c’est avec lui que le client se connecte. WhatsApp reste facultatif.
+export const contactValide = (c) => c.prenom.trim().length > 0 && /^\S+@\S+\.\S+$/.test(c.email.trim())
 
 export const aCreer = (e) => [e.creerLogo && 'logo', e.creerCharte && 'charte', e.creerDS && e.prestation !== 'design-system' && 'design system'].filter(Boolean).join(', ')
 

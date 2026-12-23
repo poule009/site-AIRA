@@ -10,10 +10,10 @@ export default function BureauAuditAuditEnvoyee() {
   const prenom = String(lire('champ.audit.prenom', '') || '').trim()
   const email = String(lire('champ.audit.email', '') || '').trim()
   const tel = String(lire('champ.audit.tel', '') || '').trim()
-  const canal = email && !tel ? 'email' : 'whatsapp'
+  const canal = 'email'
   // la version ordinateur n'enregistrait pas la demande : Mon espace la perdait
   useEffect(() => {
-    if (!prenom || !(tel || email)) return
+    if (!prenom || !email) return
     const demande = { prenom, canal, numero: tel, email, appareil: lire('audit.appareil-choisi', ''), tache: (lire('audit.taches', []) || [])[0] || '', lien: lire('champ.audit.lien', '') }
     const derniere = (lire('demandes', []) || []).filter((d) => d.type === 'audit').pop()
     if (derniere && Object.keys(demande).every((k) => derniere[k] === demande[k])) return

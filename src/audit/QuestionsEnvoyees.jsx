@@ -20,7 +20,7 @@ export default function QuestionsEnvoyees({ onMenu }) {
         <h2 className="questionsenvoyees__questions-envoyees-1">{"Questions"}<br />{"envoyées."}</h2>
         <img className="questionsenvoyees__trait-en-vague-1" src={svg8767f7c4} alt="" aria-hidden="true" />
         <div className="questionsenvoyees__espace-2" aria-hidden="true" />
-        <p className="questionsenvoyees__nous-vous-repondons-par-what-1">{"Nous vous répondons par WhatsApp ou par e-mail, selon votre choix."}</p>
+        <p className="questionsenvoyees__nous-vous-repondons-par-what-1">{"Nous vous répondons par e-mail."}</p>
         <div className="questionsenvoyees__espace-3" aria-hidden="true" />
         <p className="questionsenvoyees__c-etait-votre-serie-de-quest-1">{"C’était votre série de questions comprise dans l’audit."}</p>
         <div className="questionsenvoyees__espace-4" aria-hidden="true" />
