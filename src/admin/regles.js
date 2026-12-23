@@ -87,7 +87,9 @@ export const enLien = (u) => (/^https?:\/\//i.test(u) ? u.trim() : `https://${u.
 
 /* outils : { modale(cfg), faire(patch, texte, genre, message), editer(), etude() } */
 export function actionsDe(d, tarifs, o) {
-  const moitie = fmt(d.total / 2), moitieAudit = fmt(tarifs.audit / 2), pr = prenomDe(d)
+  // téléphone et ordinateur demandés ensemble : deux audits
+  const prixAudit = d.deux ? tarifs.audit * 2 : tarifs.audit
+  const moitie = fmt(d.total / 2), moitieAudit = fmt(prixAudit / 2), pr = prenomDe(d)
   const salut = pr ? `Bonjour ${pr}` : 'Bonjour'
   const A = (label, run, genre, off) => ({ label, run, off: !!off, genre: genre || 'plein' })
   const M = (titre, texte, ok, champs, fait) => () => o.modale({ kicker: nomDe(d), titre, texte, ok, champs, fait })
@@ -170,8 +172,8 @@ export function actionsDe(d, tarifs, o) {
       f.actions = [A('Publier en étude de cas', () => o.etude(nomDe(d), d.quoi), 'blanc')]
       break
     case 'a_nouveau':
-      f.texte = 'Envoyez le devis de l’audit.'; f.gros = `${fmt(tarifs.audit)} FCFA`
-      f.actions = [A('Envoyer le devis', M('Envoyer le devis d’audit', `Acompte : ${moitieAudit} FCFA, solde avant le rapport.`, 'Envoyer', [], () => o.faire({ statut: 'a_devis', total: tarifs.audit, version: d.version + 1, envoye_le: new Date().toISOString() }, `Devis d’audit envoyé : ${fmt(tarifs.audit)} FCFA.`, 'etape', 'Devis envoyé.'))), A('Poser une question', question(), 'blanc')]
+      f.texte = 'Envoyez le devis de l’audit.'; f.gros = `${fmt(prixAudit)} FCFA`
+      f.actions = [A('Envoyer le devis', M('Envoyer le devis d’audit', `Acompte : ${moitieAudit} FCFA, solde avant le rapport.`, 'Envoyer', [], () => o.faire({ statut: 'a_devis', total: prixAudit, version: d.version + 1, envoye_le: new Date().toISOString() }, `Devis d’audit envoyé : ${fmt(prixAudit)} FCFA.`, 'etape', 'Devis envoyé.'))), A('Poser une question', question(), 'blanc')]
       break
     case 'a_devis':
       f.titre = attente; f.texte = 'Devis d’audit envoyé.'; f.gros = `${fmt(d.total)} FCFA`

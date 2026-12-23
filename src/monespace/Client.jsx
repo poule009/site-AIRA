@@ -20,18 +20,27 @@ const sousTitre = (d) => (d.quoi && d.quoi !== nomDemande(d) ? d.quoi : `Demande
 
 const Pastille = ({ d }) => { const e = E.etape(d); return <span className="me-pastille" style={{ background: e.couleurs[0], color: e.couleurs[1] }}>{e.pastille}</span> }
 
+const ONDE = 'M0 14 Q6.25 2 12.5 14 T25 14 T37.5 14 T50 14 T62.5 14 T75 14 T87.5 14 T100 14'
 function Frise({ d }) {
   const pos = E.position(d)
   if (pos < 0) return null
+  const noms = E.estAudit(d) ? E.NOMS_AUDIT : E.NOMS
+  const plein = Math.min(100, (pos / (noms.length - 1)) * 100), id = `mc-onde-${d.id}`
   return (
-    <ol className="mc-frise">
-      {(E.estAudit(d) ? E.NOMS_AUDIT : E.NOMS).map((nom, k) => (
-        <li key={nom} className={k < pos ? 'fait' : k === pos ? 'ici' : ''} aria-current={k === pos ? 'step' : undefined}>
-          <span className="mc-rond">{k < pos && <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>}</span>
-          <span>{nom}</span>
-        </li>
-      ))}
-    </ol>
+    <div className="mc-frise">
+      <svg className="mc-onde" viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true">
+        <defs><clipPath id={id}><rect x="0" y="0" width={plein} height="28" /></clipPath></defs>
+        <path d={ONDE} className="fond" /><path d={ONDE} className="plein" clipPath={`url(#${id})`} />
+      </svg>
+      <ol>
+        {noms.map((nom, k) => (
+          <li key={nom} className={k < pos ? 'fait' : k === pos ? 'ici' : ''} aria-current={k === pos ? 'step' : undefined}>
+            <span className="mc-rond">{k < pos && <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>}</span>
+            <span>{nom}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
   )
 }
 
@@ -70,7 +79,7 @@ function Fenetre({ cfg, fermer }) {
 export default function Client({ bureau }) {
   const navigate = useNavigate()
   const { page = '' } = useParams()
-  const [params] = useSearchParams()
+  const [params, setParams] = useSearchParams()
   const [donnees, setDonnees] = useState(null)
   const [panne, setPanne] = useState(false)
   const [fenetre, setFenetre] = useState(null)
@@ -112,7 +121,10 @@ export default function Client({ bureau }) {
   const echanges = d ? donnees.echanges.filter((x) => x.dossier_id === d.id) : []
   const prenom = (d?.prenom || '').split(' ')[0]
 
+  // Une réponse change l'ordre d'urgence : on reste sur le dossier où le client vient d'agir.
+  const rester = () => { if (params.get('d') !== d.id) setParams({ d: d.id }, { replace: true }) }
   const agir = async (action, texte, ecran, confirmation) => {
+    rester()
     try {
       await agirSurDossier(d.id, action, texte, ecran)
       if (confirmation) setToast(confirmation)
@@ -129,6 +141,7 @@ export default function Client({ bureau }) {
     const mot = brouillon.trim()
     if (!mot) return
     setEnvoi(true)
+    rester()
     try {
       await agirSurDossier(d.id, 'message', mot)
       setBrouillon('')
