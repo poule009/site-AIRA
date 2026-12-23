@@ -41,6 +41,8 @@ export const DELAIS = [
 export const AJOUTS = { logo: 100000, charte: 150000, designSystem: 200000 }
 export const SUPPLEMENT_URGENT = 0.2
 export const PRIX_AUDIT = 200000
+// Un design system seul ne descend jamais sous ce montant.
+export const MINIMUM_DS = 200000
 
 export const ETAT_INITIAL = {
   prestation: 'creation',
@@ -70,7 +72,9 @@ export function estimer(e, etape = 4) {
   if (prestation.id === 'audit') {
     return { prestation, volume, complexite, delai, base: PRIX_AUDIT, marge: 0, lignes: [], ajouts: 0, bas: PRIX_AUDIT, haut: PRIX_AUDIT, texte: fcfa(PRIX_AUDIT), dsSeul }
   }
-  const base = Math.round(volume.ecrans * complexite.prix * prestation.coef)
+  const calcul = Math.round(volume.ecrans * complexite.prix * prestation.coef)
+  const auMinimum = dsSeul && calcul < MINIMUM_DS
+  const base = auMinimum ? MINIMUM_DS : calcul
   const marge = Math.round(base * MARGE)
   const lignes = []
   let ajouts = 0
@@ -89,8 +93,8 @@ export function estimer(e, etape = 4) {
       lignes.push({ cle: 'delai', libelle: `Délai · ${delai.libelle.toLowerCase()}`, valeur: 'Inclus', ajout: 0 })
     }
   }
-  const bas = base - marge + ajouts + urgent
+  const bas = base - (auMinimum ? 0 : marge) + ajouts + urgent
   const haut = base + marge + ajouts + urgent
 
-  return { prestation, volume, complexite, delai, base, marge, lignes, ajouts, bas, haut, texte: fourchette(bas, haut), dsSeul }
+  return { prestation, volume, complexite, delai, base, marge, lignes, ajouts, bas, haut, texte: fourchette(bas, haut), dsSeul, auMinimum }
 }

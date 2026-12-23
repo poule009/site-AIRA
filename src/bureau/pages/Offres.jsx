@@ -140,6 +140,12 @@ export default function BureauOffres() {
             <p className="bureauoffres__votre-produit-existe-mais-se-1">{"Votre produit existe, mais ses utilisateurs s'y perdent."}</p>
             <p className="bureauoffres__les-problemes-classes-par-pr-1">{"Les problèmes classés par priorité · rapport en 5 jours ouvrés"}</p>
             <Link className="bureauoffres__voir-l-audit-express-1" to="/audit">{"Voir l'audit express"}</Link>
+            <h2 className="bureauoffres__audit-ux-express-1" style={{ top: 566, width: 'auto' }}>{"Design system"}</h2>
+            <p className="bureauoffres__200-000-1" style={{ top: 576, left: 'auto', right: 44, width: 'auto' }}>{"dès 200 000"}</p>
+            <img className="bureauoffres__pointilles-3" src={svgcdcca969} alt="" aria-hidden="true" style={{ top: 587, left: 246, width: 164 }} />
+            <p className="bureauoffres__votre-produit-existe-mais-se-1" style={{ top: 608 }}>{"Vos pages ne se ressemblent pas entre elles."}</p>
+            <p className="bureauoffres__les-problemes-classes-par-pr-1" style={{ top: 630 }}>{"Composants et règles réutilisables · 1 à 5 écrans simples"}</p>
+            <Link className="bureauoffres__demander-ce-devis-1" to="/devis" state={{ prestation: 'design-system' }} style={{ top: 654 }}>{"Demander ce devis"}</Link>
             <p className="bureauoffres__servi-avec-chaque-formule-de-1">{"— Servi avec chaque formule de maquettes —"}</p>
             <p className="bureauoffres__un-prototype-cliquable-1">{"Un prototype cliquable"}</p>
             <p className="bureauoffres__le-fichier-figma-source-1">{"Le fichier Figma source"}</p>

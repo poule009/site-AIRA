@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
+import { useLocation } from 'react-router-dom'
 import { ecrire, lire } from '../stockage.js'
 import { ETAT_INITIAL, estimer } from './estimation.js'
 
@@ -10,6 +11,9 @@ let VOCAUX = []
 export function TunnelProvider({ children }) {
   const [etat, setEtat] = useState(() => ({ ...ETAT_INITIAL, ...(lire(CLE, {}) || {}), contact: { ...ETAT_INITIAL.contact, ...((lire(CLE, {}) || {}).contact || {}) } }))
   useEffect(() => { ecrire(CLE, etat) }, [etat])
+  // Une offre choisie sur la page Offres arrive déjà cochée.
+  const voulue = useLocation().state?.prestation
+  useEffect(() => { if (voulue) setEtat((e) => ({ ...e, prestation: voulue })) }, [voulue])
   // Les vocaux restent en mémoire : ils sont trop lourds pour le stockage du navigateur.
   const [vocaux, setVocaux] = useState(() => VOCAUX)
   useEffect(() => { VOCAUX = vocaux }, [vocaux])

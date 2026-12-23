@@ -8,6 +8,7 @@ import img80f9bd from '../assets/img/80f9bdd93c.png'
 import imgc6d8b4 from '../assets/img/c6d8b42924.webp'
 import svg45f2c0c6 from '../assets/svg/vector-45f2c0c6.svg'
 import svgdb7d3fbf from '../assets/svg/icone-db7d3fbf.svg'
+import Planche from './Planche.jsx'
 import './Offres.css'
 
 export default function Offres() {
@@ -42,6 +43,13 @@ export default function Offres() {
           </div>
           <span className="offres__200-000-fcfa-1">{"200 000 FCFA"}</span>
         </a>
+        <a className="offres__ligne-audit-ux-express-1" href="#offre-design-system" onClick={(e) => { e.preventDefault(); document.getElementById("offre-design-system")?.scrollIntoView({ behavior: 'smooth' }) }}>
+          <div className="offres__nom-et-delai-3">
+            <span className="offres__audit-ux-express-1">{"Création de"}<br />{"design system"}</span>
+            <span className="offres__rapport-en-5-jours-ouvres-1">{"Composants réutilisables"}</span>
+          </div>
+          <span className="offres__200-000-fcfa-1">{"Dès 200 000 FCFA"}</span>
+        </a>
       </div>
       <div className="offres__bandeau-zone-1">
         <div className="offres__bandeau-prix-1">
@@ -49,7 +57,7 @@ export default function Offres() {
           <Link className="offres__bouton-1" to="/devis">
             <span className="offres__bouton-2">{"Estimer mon projet"}</span>
           </Link>
-          <p className="offres__bandeau-note">{"Fourchette en 4 étapes. Montants sans création de logo, charte ni design system."}</p>
+          <p className="offres__bandeau-note">{"Fourchette immédiate. Montants sans création de logo, charte ni design system."}</p>
         </div>
       </div>
       <div className="offres__offres-zone-1">
@@ -139,6 +147,22 @@ export default function Offres() {
               <p className="offres__a-corriger-ensuite-1">{"À corriger ensuite"}</p>
             </div>
           </div>
+        </div>
+        <div className="offres__offre-maquettes-d-applicatio-1" id="offre-design-system">
+          <h2 className="offres__maquettes-d-application-2">{"Création de"}<br />{"design system"}</h2>
+          <div className="offres__espace-7" aria-hidden="true" />
+          <p className="offres__vos-developpeurs-attendent-l-1">{"Vos pages ne se ressemblent pas entre elles."}</p>
+          <div className="offres__espace-8" aria-hidden="true" />
+          <p className="offres__des-200-000-fcfa-2">{"Dès 200 000 FCFA"}</p>
+          <p className="offres__8-ecrans-simples-sur-mobile-1">{"Pour 1 à 5 écrans simples"}</p>
+          <div className="offres__espace-9" aria-hidden="true" />
+          <Link className="offres__bouton-6" to="/devis" state={{ prestation: 'design-system' }}>
+            <span className="offres__bouton-7">{"Demander ce devis"}</span>
+          </Link>
+          <div className="offres__espace-10" aria-hidden="true" />
+          <DetailCentre className="offres__detail-application-1" titre="Ce que vous recevez" contenu="Les couleurs, les typographies et les composants réutilisables, avec leurs règles d’utilisation, dans un fichier Figma." />
+          <div className="offres__espace-11" aria-hidden="true" />
+          <Planche />
         </div>
       </div>
       <div className="offres__section-2">

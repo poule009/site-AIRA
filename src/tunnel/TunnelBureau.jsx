@@ -51,12 +51,12 @@ function Ticket({ r, etape, etat, onCalcul }) {
               <Ligne gauche="Écrans estimés" droite={`≈ ${r.volume.ecrans} écrans`} />
               <Ligne gauche="Complexité" droite={r.complexite.nom.toLowerCase()} />
               <Ligne gauche="Prix par écran" droite={`${fcfa(r.complexite.prix * r.prestation.coef)} / écran`} />
-              <Ligne gauche="Base de travail" droite={fcfa(r.base)} />
+              <Ligne gauche={r.auMinimum ? 'Minimum design system' : 'Base de travail'} droite={fcfa(r.base)} />
               <Ligne gauche="Marge d’estimation" droite="± 15 %" />
             </>
           ) : (
             <>
-              <Ligne gauche={`Écrans · ${r.volume.ecrans} × ${fcfa(r.complexite.prix * r.prestation.coef)}`} droite={fcfa(r.base)} />
+              <Ligne gauche={r.auMinimum ? 'Minimum design system' : `Écrans · ${r.volume.ecrans} × ${fcfa(r.complexite.prix * r.prestation.coef)}`} droite={fcfa(r.base)} />
               <Ligne gauche="Marge d’estimation" droite="± 15 %" />
               {r.lignes.map((l) => <Ligne key={l.cle} gauche={l.libelle} droite={l.valeur} />)}
             </>
