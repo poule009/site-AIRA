@@ -10,7 +10,7 @@ export const MARGE = 0.15
 export const PRESTATIONS = [
   { id: 'creation', nom: 'Création complète', detail: 'Partir de zéro.', coef: 1 },
   { id: 'refonte', nom: 'Refonte d’existant', detail: 'Améliorer ce qui existe déjà.', coef: 1 },
-  { id: 'audit', nom: 'Audit UX', detail: 'Un regard d’expert sur votre produit.', coef: 0.4 },
+  { id: 'audit', nom: 'Audit UX', detail: 'Forfait de 200 000 FCFA.', coef: 0 },
   { id: 'design-system', nom: 'Design system seul', detail: 'Composants et règles réutilisables.', coef: 0.6 },
 ]
 
@@ -27,6 +27,9 @@ export const COMPLEXITES = [
   { id: 'complexe', nom: 'Complexe', detail: 'Dashboard analytique, parcours multiples', detailLong: 'Dashboard analytique, parcours multiples, logique avancée.', prix: 90000 },
 ]
 
+// Design system seul : mêmes niveaux et mêmes prix, exemples reformulés.
+export const DETAILS_DS = { simple: 'Les écrans d’un site vitrine', intermediaire: 'Les écrans d’une application métier', complexe: 'Tableaux de bord, parcours multiples' }
+
 export const BUDGETS = [
   { id: '<300', libelle: 'Moins de 300 000 FCFA', min: 0, max: 300000 },
   { id: '300-700', libelle: '300 000 – 700 000 FCFA', min: 300000, max: 700000 },
@@ -41,17 +44,18 @@ export const DELAIS = [
   { id: 'flexible', libelle: 'Flexible' },
 ]
 
-// Ajouts fixes quand l'élément n'existe pas encore (« à concevoir par l'agence »).
+// Ajouts fixes, comptés seulement si le client demande à l'agence de les créer.
 export const AJOUTS = { logo: 100000, charte: 150000, designSystem: 200000 }
 export const SUPPLEMENT_URGENT = 0.2
+export const PRIX_AUDIT = 200000
 
 export const ETAT_INITIAL = {
   prestation: 'creation',
   volume: '6-15',
   complexite: 'intermediaire',
-  logo: true,
-  charte: false,
-  designSystem: false,
+  creerLogo: false,
+  creerCharte: false,
+  creerDS: false,
   budget: '700-1000',
   delai: '2-3-mois',
   besoin: '',
@@ -71,15 +75,19 @@ export function estimer(e, etape = 4) {
   const delai = trouve(DELAIS, e.delai)
   const dsSeul = prestation.id === 'design-system'
 
+  // L'audit est un forfait : aucun calcul par écran, aucune option.
+  if (prestation.id === 'audit') {
+    return { prestation, volume, complexite, budget, delai, base: PRIX_AUDIT, marge: 0, lignes: [], ajouts: 0, bas: PRIX_AUDIT, haut: PRIX_AUDIT, texte: fcfa(PRIX_AUDIT), verdict: null, dsSeul }
+  }
   const base = Math.round(volume.ecrans * complexite.prix * prestation.coef)
   const marge = Math.round(base * MARGE)
   const lignes = []
   let ajouts = 0
   if (etape >= 2) {
-    if (e.logo) lignes.push({ cle: 'logo', libelle: 'Logo', valeur: 'Fourni', ajout: 0 })
-    else { lignes.push({ cle: 'logo', libelle: 'Logo à créer', valeur: `+ ${fcfa(AJOUTS.logo)}`, ajout: AJOUTS.logo }); ajouts += AJOUTS.logo }
-    if (!e.charte) { lignes.push({ cle: 'charte', libelle: 'Charte graphique à créer', valeur: `+ ${fcfa(AJOUTS.charte)}`, ajout: AJOUTS.charte }); ajouts += AJOUTS.charte }
-    if (!e.designSystem && !dsSeul) { lignes.push({ cle: 'ds', libelle: 'Design system à créer', valeur: `+ ${fcfa(AJOUTS.designSystem)}`, ajout: AJOUTS.designSystem }); ajouts += AJOUTS.designSystem }
+    const ajouter = (cle, libelle, prix) => { lignes.push({ cle, libelle, valeur: `+ ${fcfa(prix)}`, ajout: prix }); ajouts += prix }
+    if (e.creerLogo) ajouter('logo', 'Logo à créer', AJOUTS.logo)
+    if (e.creerCharte) ajouter('charte', 'Charte graphique à créer', AJOUTS.charte)
+    if (e.creerDS && !dsSeul) ajouter('ds', 'Design system à créer', AJOUTS.designSystem)
   }
   let urgent = 0
   if (etape >= 3) {

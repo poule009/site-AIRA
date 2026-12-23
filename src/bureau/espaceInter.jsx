@@ -47,6 +47,9 @@ function installerSaisie(racine, nav, canal) {
       fin.push(ecouteur(e, 'click', () => nav('/connexion/email')))
     }
   }
+  // contact déjà donné à l'envoi de la demande : on ne le redemande pas
+  const recu = window.history.state?.usr
+  if (!champ.value && recu?.valeur && recu.canal === canal) champ.value = recu.valeur
   fin.push(ecouteur(champ, 'input', () => effacerErreur(champ)))
   fin.push(ecouteur(racine, 'click', (ev) => {
     const a = ev.target.closest && ev.target.closest('a[href$="/connexion/code"]')

@@ -102,7 +102,7 @@ export default function BureauAuditAuditProduit() {
                         <p className="bureauauditauditproduit__ajouter-des-captures-d-ecran-1">{"Ajouter des captures d’écran"}</p>
                         <Link className="bureauauditauditproduit__cliquez-ici-pour-choisir-des-1" to="/audit/produit/choisi">{"Cliquez ici pour choisir des images"}</Link>
                       </div>
-                      <p className="bureauauditauditproduit__appareils-a-tester-1">{"Appareils à tester"}</p>
+                      <p className="bureauauditauditproduit__appareils-a-tester-1">{"Appareils à tester · les deux = 2 audits"}</p>
                       <div className="bureauauditauditproduit__bloc-8">
                         <div className="bureauauditauditproduit__carte-choix-1">
                           <p className="bureauauditauditproduit__telephone-1">{"Téléphone"}</p>
@@ -131,8 +131,8 @@ export default function BureauAuditAuditProduit() {
                           <p className="bureauauditauditproduit__etape-1-sur-2-2">{"Étape 1 sur 2"}</p>
                         </div>
                         <div className="bureauauditauditproduit__bloc-13">
-                          <p className="bureauauditauditproduit__quelle-tache-voulez-vous-qu--1">{"Quelles tâches voulez-vous vérifier ?"}</p>
-                          <p className="bureauauditauditproduit__plusieurs-choix-possibles-1">{"Plusieurs choix possibles."}</p>
+                          <p className="bureauauditauditproduit__quelle-tache-voulez-vous-qu--1">{"Quelle tâche voulez-vous vérifier ?"}</p>
+                          <p className="bureauauditauditproduit__plusieurs-choix-possibles-1">{"Une tâche par audit. Une autre ? Notez-la en détail."}</p>
                           <div className="bureauauditauditproduit__bloc-14">
                             <div className="bureauauditauditproduit__carte-choix-3">
                               <div className="bureauauditauditproduit__bloc-15">

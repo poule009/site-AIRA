@@ -1,7 +1,7 @@
 import Icone from '../components/Icone.jsx'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { donnees } from './donnees.js'
+import { donnees, infos } from './donnees.js'
 import { ecrire, lire } from '../stockage.js'
 import './mobile.css'
 
@@ -24,14 +24,23 @@ const S = {
 }
 const ETATS = {
   envoyee: { cur: 1, b: 'En cours d’étude', bg: '#fbe8ee', c: '#a1123f', t: 'Nous étudions votre demande.', x: 'Elle est bien reçue. Nous revenons vers vous sur WhatsApp avec un devis détaillé.', c1: 'Compléter ma demande', a1: { o: 'echanges' } },
-  devis: { cur: 1, b: 'Devis à valider', bg: '#1c1220', c: '#fff', t: 'Votre devis est prêt.', x: 'Prenez le temps de le lire. Rien ne démarre sans votre accord.', c1: 'Accepter le devis', a1: { e: 'acompte', t: 'Devis accepté. Place à l’acompte.' }, c2: 'Voir le devis détaillé', a2: { v: 'devis' }, d: ['Votre devis', '520 000', 'Acompte 260 000 · Solde 260 000. Valable jusqu’au 4 janvier.'] },
-  acompte: { cur: 2, b: 'Acompte à régler', bg: '#1c1220', c: '#fff', t: 'Un dernier pas avant le lancement.', x: 'L’acompte permet de réserver votre place dans notre planning.', c1: 'Payer l’acompte · 260 000 FCFA', a1: { v: 'paiement' }, c2: 'Revoir le devis', a2: { v: 'devis' }, d: ['Acompte à régler', '260 000', '50 % du devis. Paiement sécurisé.'] },
+  devis: { cur: 1, b: 'Devis à valider', bg: '#1c1220', c: '#fff', t: 'Votre devis est prêt.', x: 'Prenez le temps de le lire. Rien ne démarre sans votre accord.', c1: 'Accepter le devis', a1: { e: 'acompte', t: 'Devis accepté. Place à l’acompte.' }, c2: 'Voir le devis détaillé', a2: { v: 'devis' }, d: ['Votre devis', '650 000', 'Acompte 325 000 · Solde 325 000. Valable jusqu’au 4 janvier.'] },
+  acompte: { cur: 2, b: 'Acompte à régler', bg: '#1c1220', c: '#fff', t: 'Un dernier pas avant le lancement.', x: 'L’acompte permet de réserver votre place dans notre planning.', c1: 'Payer l’acompte · 325 000 FCFA', a1: { v: 'paiement' }, c2: 'Revoir le devis', a2: { v: 'devis' }, d: ['Acompte à régler', '325 000', '50 % du devis. Paiement sécurisé.'] },
   maquettes: { cur: 3, b: 'Maquettes en cours', bg: '#fbe8ee', c: '#a1123f', t: 'Vos maquettes sont en cours.', x: 'Acompte reçu, merci. L’équipe dessine vos écrans. Vous serez prévenue dès qu’ils sont prêts.', c1: 'Écrire à l’équipe', a1: { o: 'echanges' }, c2: 'Voir mon reçu', a2: { o: 'documents' } },
   valider: { cur: 3, b: 'Maquettes à valider', bg: '#1c1220', c: '#fff', t: 'Vos maquettes sont prêtes.', x: 'Regardez chaque écran à votre rythme. Validez, ou demandez des retouches.', c1: 'Voir les maquettes', a1: { v: 'maquettes' }, c2: 'Valider les maquettes', a2: { e: 'prototype', t: 'Maquettes validées. Le prototype démarre.' } },
   prototype: { cur: 3, b: 'Prototype à valider', bg: '#1c1220', c: '#fff', t: 'Votre prototype est cliquable.', x: 'Testez-le comme un vrai visiteur. Dites-nous si quelque chose vous gêne.', c1: 'Ouvrir le prototype', a1: { v: 'prototype' }, c2: 'Valider le prototype', a2: { e: 'solde', t: 'Prototype validé. Dernière étape : le solde.' } },
-  solde: { cur: 4, b: 'Solde à régler', bg: '#1c1220', c: '#fff', t: 'Dernière étape : le solde.', x: 'Réglez le solde pour recevoir tous vos fichiers.', c1: 'Régler le solde · 260 000 FCFA', a1: { v: 'paiement' }, c2: 'Voir le détail', a2: { o: 'paiements' }, d: ['Solde à régler', '260 000', 'Les 50 % restants. Fichiers livrés dès réception.'] },
+  solde: { cur: 4, b: 'Solde à régler', bg: '#1c1220', c: '#fff', t: 'Dernière étape : le solde.', x: 'Réglez le solde pour recevoir tous vos fichiers.', c1: 'Régler le solde · 325 000 FCFA', a1: { v: 'paiement' }, c2: 'Voir le détail', a2: { o: 'paiements' }, d: ['Solde à régler', '325 000', 'Les 50 % restants. Fichiers livrés dès réception.'] },
   termine: { cur: 5, b: 'Terminée', bg: '#e4f3ea', c: '#17613c', t: 'Votre projet est livré.', x: 'Merci pour votre confiance. Tous vos fichiers sont disponibles.', c1: 'Télécharger tout (ZIP)', a1: { dl: 1 }, c2: 'Laisser un avis', a2: { t: 'Merci ! L’avis s’ouvrira ici.' } },
   refusee: { cur: -1, b: 'Clôturée', bg: '#efeaf2', c: '#4a4050', t: 'Cette demande est clôturée.', x: 'Elle n’ira pas plus loin. Vous pouvez en lancer une nouvelle quand vous voulez.', c1: 'Nouvelle demande', a1: { v: 'nouveau' }, c2: 'Nous écrire', a2: { o: 'echanges' } },
+}
+// Montants des étapes : ceux de la demande en cours.
+const montants = (e, I) => JSON.parse(JSON.stringify(e).replaceAll('650 000', I.total).replaceAll('325 000', I.moitie))
+const ETATS_AUDIT = {
+  devis: (I) => ({ b: 'Accord à donner', t: 'Votre audit est confirmé.', x: 'Le prix est fixe. Rien ne démarre sans votre accord.', c1: 'Accepter', c2: 'Voir le détail', a1: { e: 'acompte', t: 'Merci. Place à l’acompte.' }, d: ['Votre audit', I.total, `Acompte ${I.moitie} · Solde ${I.moitie}.`] }),
+  acompte: (I) => ({ c1: `Payer l’acompte · ${I.moitie} FCFA`, c2: 'Revoir le détail', d: ['Acompte à régler', I.moitie, '50 % du prix. Paiement sécurisé.'] }),
+  maquettes: () => ({ b: 'Audit en cours', t: 'Votre audit est en cours.', x: 'Acompte reçu, merci. L’équipe vérifie votre parcours. Vous serez prévenu dès que le rapport est prêt.' }),
+  solde: (I) => ({ t: 'Votre rapport est prêt.', x: 'Réglez le solde pour le recevoir.', c1: `Régler le solde · ${I.moitie} FCFA`, d: ['Solde à régler', I.moitie, 'Les 50 % restants. Rapport envoyé dès réception.'] }),
+  termine: () => ({ t: 'Votre rapport est livré.', x: 'Merci pour votre confiance. Votre rapport est disponible.', c1: 'Télécharger le rapport' }),
 }
 const TABS = [['projet', 'Projet', 'M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z'], ['echanges', 'Échanges', 'M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.6A8 8 0 1 1 21 12z'], ['paiements', 'Paiements', 'M3 7h18v12H3zM3 11h18M7 15h3'], ['documents', 'Documents', 'M7 3h8l4 4v14H7zM14 3v5h5']]
 const NOMS = ['Demande', 'Devis', 'Acompte', 'Maquettes', 'Livraison']
@@ -64,10 +73,13 @@ export default function MonEspaceMobile() {
   const D = useRef(donnees()).current
   const lu = lire(CLE, 'envoyee')
   const R = D.demande || {}
-  const titreDemande = R.prestation ? R.prestation + (R.volume ? ' · ' + R.volume + ' écrans' : '') : 'Votre demande'
+  const titreDemande = R.prestation ? R.prestation + (R.volume ? ' · ' + R.volume + ' écrans' : R.audit && R.appareil ? ' · ' + R.appareil : '') : 'Votre demande'
+  const audit = !!R.audit
+  const noms = audit ? ['Demande', 'Accord', 'Acompte', 'Audit', 'Rapport'] : NOMS
+  const par = D.canal === 'E-mail' ? 'par e-mail' : 'sur WhatsApp'
   const fourch = R.fourchette || '425\u00a0000 – 575\u00a0000'
   const [f, setF] = useState({ etat: ETATS[lu] ? lu : 'envoyee', vue: D.nbDemandes ? 'home' : 'nouveau', onglet: 'projet', draft: '', toast: '', filtre: 'Toutes', modSel: 'Le budget', mod: '', raison: 'Le prix est trop élevé', ref: '', moyen: 'Wave', num: '77 123 45 67', retSel: 'Accueil', ret: '', nom: D.nom, waNum: D.wa, mail: D.mail, canal: D.canal })
-  const [msgs, setMsgs] = useState([{ me: false, t: 'Bonjour' + (D.prenomCourt ? ' ' + D.prenomCourt : '') + ', votre demande est bien reçue. Nous préparons votre devis.', d: 'Aujourd’hui, 14 h 40' }, { me: true, t: 'Merci ! Pouvez-vous me dire quand je le reçois ?', d: 'Aujourd’hui, 14 h 52' }, { me: false, t: 'Sous 24 h, directement ici et sur WhatsApp.', d: 'Aujourd’hui, 14 h 55' }])
+  const [msgs, setMsgs] = useState([{ me: false, t: 'Bonjour' + (D.prenomCourt ? ' ' + D.prenomCourt : '') + ', votre demande est bien reçue. ' + (D.demande && D.demande.audit ? 'Nous vérifions que l’audit est faisable.' : 'Nous préparons votre devis.'), d: 'Aujourd’hui, 14 h 40' }, { me: true, t: 'Merci ! Pouvez-vous me dire quand je le reçois ?', d: 'Aujourd’hui, 14 h 52' }, { me: false, t: 'Sous 24 h, directement ici et sur WhatsApp.', d: 'Aujourd’hui, 14 h 55' }])
   const sc = useRef(null)
   const tm = useRef(0)
   const set = (o) => setF((p) => ({ ...p, ...o }))
@@ -84,21 +96,23 @@ export default function MonEspaceMobile() {
   }, [])
   const inp = (k) => (ev) => set({ [k]: ev.target.value })
   const { etat, vue, onglet } = f
-  const e = ETATS[etat]
+  const e = audit && ETATS_AUDIT[etat] ? { ...ETATS[etat], ...ETATS_AUDIT[etat](infos()) } : montants(ETATS[etat], infos())
   const i = ORDER.indexOf(etat)
+  const I = infos()
+  const suite = audit ? ['envoyee', 'devis', 'acompte', 'maquettes', 'solde', 'termine'] : ORDER
   const ref = etat === 'refusee'
   const home = vue === 'home'
   const dl = act({ dl: 1 })
   const p1 = i >= 3, p2 = i >= 7, due1 = etat === 'acompte', due2 = etat === 'solde'
   const bd = (t) => st('display:inline-block;padding:5px 12px;border-radius:999px;font-size:14px;font-weight:600;' + (t === 'ok' ? 'background:#e4f3ea;color:#17613c' : t === 'due' ? 'background:#1c1220;color:#fff' : 'background:#efeaf2;color:#4a4050'))
   const J = [{ t: 'Demande envoyée', d: D.jour || 'Aujourd’hui' }]
-  if (i >= 1 || ref) J.push({ t: 'Devis reçu', d: '16 décembre' })
-  if (ref) J.push({ t: 'Devis refusé', d: 'Aujourd’hui' })
+  if (i >= 1 || ref) J.push({ t: I.x('Devis reçu', 'Audit confirmé'), d: '16 décembre' })
+  if (ref) J.push({ t: I.x('Devis refusé', 'Demande refusée'), d: 'Aujourd’hui' })
   if (i >= 3) J.push({ t: 'Acompte reçu', d: 'Aujourd’hui, 15 h 40' })
-  if (i >= 4) J.push({ t: 'Maquettes livrées', d: 'Aujourd’hui, 16 h 05' })
-  if (i >= 7) J.push({ t: 'Solde reçu, projet livré', d: 'Aujourd’hui, 16 h 30' })
+  if (i >= 4) J.push({ t: I.x('Maquettes livrées', 'Rapport prêt'), d: 'Aujourd’hui, 16 h 05' })
+  if (i >= 7) J.push({ t: I.x('Solde reçu, projet livré', 'Solde reçu, rapport livré'), d: 'Aujourd’hui, 16 h 30' })
   else if (!ref) J.push({ t: 'Prochaine étape', d: 'À venir', next: true })
-  const payOk = act(etat === 'solde' ? { e: 'termine', t: 'Solde reçu, merci. Votre projet est livré.' } : { e: 'maquettes', t: 'Acompte reçu, merci. Vos maquettes démarrent.' })
+  const payOk = act(etat === 'solde' ? { e: 'termine', t: I.x('Solde reçu, merci. Votre projet est livré.', 'Solde reçu, merci. Votre rapport est livré.') } : { e: 'maquettes', t: I.x('Acompte reçu, merci. Vos maquettes démarrent.', 'Acompte reçu, merci. L’audit démarre.') })
   const showDark = !!e.d
 
   const accueil = (
@@ -109,13 +123,13 @@ export default function MonEspaceMobile() {
         <p style={st('margin:0;font-size:14px;color:#6e6470')}>{titreDemande}</p>
         <span style={st(`display:inline-flex;align-items:center;gap:8px;margin:10px 0 14px;padding:6px 14px 6px 12px;border-radius:999px;font-size:14px;font-weight:600;background:${e.bg};color:${e.c}`)}><span style={st(`width:8px;height:8px;border-radius:4px;background:${e.c}`)} />{e.b}</span>
         <h1 style={st("margin:0 0 10px;font-family:'Kalnia',Georgia,serif;font-weight:400;font-size:32px;line-height:1.1")}>{e.t}</h1>
-        <p style={st('margin:0 0 20px;font-size:16px;line-height:23px;color:#6e6470')}>{e.x}</p>
+        <p style={st('margin:0 0 20px;font-size:16px;line-height:23px;color:#6e6470')}>{etat !== 'envoyee' ? e.x : audit ? `Elle est bien reçue. Sous 24 h ouvrées, nous vous confirmons ${par} que c’est faisable, au même prix.` : `Elle est bien reçue. Nous revenons vers vous ${par} avec un devis détaillé.`}</p>
         <div style={st('position:relative;width:310px;max-width:100%;height:68px;margin:0 0 18px')}>
           <svg width="310" height="48" viewBox="0 0 310 48" aria-hidden="true" style={{ position: 'absolute', left: 0, top: 0 }}>
             <path d="M20 24 Q53.75 4 87.5 24 T155 24 T222.5 24 T290 24" fill="none" stroke="#e3e3e8" strokeWidth="3" strokeLinecap="round" />
             <path d="M20 24 Q53.75 4 87.5 24 T155 24 T222.5 24 T290 24" pathLength="100" fill="none" stroke="#d81e5b" strokeWidth="3" strokeLinecap="round" strokeDasharray={`${Math.max(0, Math.min(e.cur, 4)) * 25} 100`} />
           </svg>
-          {NOMS.map((nom, k) => {
+          {noms.map((nom, k) => {
             const done = k < e.cur, cur = k === e.cur
             return (
               <div key={nom} style={st(`position:absolute;top:10px;left:${20 + k * 67.5 - 30}px;width:60px;text-align:center`)}>
@@ -131,9 +145,9 @@ export default function MonEspaceMobile() {
 
       {(showDark || etat === 'envoyee') && (
         <section style={st('margin-top:14px;background:#1c1220;border-radius:24px;padding:20px;color:#fff')}>
-          <p style={{ ...S.lab, color: '#f48fb0' }}>{showDark ? e.d[0] : 'Votre fourchette estimative'}</p>
+          <p style={{ ...S.lab, color: '#f48fb0' }}>{showDark ? e.d[0] : audit ? 'Le prix de votre audit' : 'Votre fourchette estimative'}</p>
           <p style={st('margin:8px 0 6px;font-size:30px;line-height:36px;font-weight:700;letter-spacing:-.5px')}>{showDark ? e.d[1] : fourch}<span style={st('font-size:15px;font-weight:500;color:#d9d3dd;margin-left:6px')}>FCFA</span></p>
-          <p style={st('margin:0;font-size:14px;line-height:20px;color:#d9d3dd')}>{showDark ? e.d[2] : 'Estimation indicative. Le devis définitif vous est transmis après l’étude de votre demande.'}</p>
+          <p style={st('margin:0;font-size:14px;line-height:20px;color:#d9d3dd')}>{showDark ? e.d[2] : audit ? 'Prix fixe. Rien à payer avant d’avoir accepté.' : 'Estimation indicative. Le devis définitif vous est transmis après l’étude de votre demande.'}</p>
         </section>
       )}
 
@@ -141,14 +155,14 @@ export default function MonEspaceMobile() {
         <section style={S.card}>
           <p style={S.lab}>Qui fait quoi</p>
           <div style={st('display:flex;gap:12px;margin:14px 0')}><span style={st('flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:18px;background:#e4f3ea;color:#17613c;font-weight:700')}>✓</span><div><p style={st('margin:0;font-size:16px;font-weight:600')}>À vous : rien pour l’instant</p><p style={st('margin:2px 0 0;font-size:14px;line-height:20px;color:#6e6470')}>Vous pouvez compléter votre besoin si vous voulez, sans obligation.</p></div></div>
-          <div style={st('display:flex;gap:12px')}><span style={st('flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:18px;background:#fbe8ee;color:#a1123f;font-weight:700')}>…</span><div><p style={st('margin:0;font-size:16px;font-weight:600')}>Chez nous : votre devis</p><p style={st('margin:2px 0 0;font-size:14px;line-height:20px;color:#6e6470')}>Nous préparons le devis détaillé. Réponse sous 24 h.</p></div></div>
+          <div style={st('display:flex;gap:12px')}><span style={st('flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:18px;background:#fbe8ee;color:#a1123f;font-weight:700')}>…</span><div><p style={st('margin:0;font-size:16px;font-weight:600')}>{audit ? 'Chez nous : votre audit' : 'Chez nous : votre devis'}</p><p style={st('margin:2px 0 0;font-size:14px;line-height:20px;color:#6e6470')}>{audit ? 'Nous vérifions que l’audit est faisable. Réponse sous 24 h.' : 'Nous préparons le devis détaillé. Réponse sous 24 h.'}</p></div></div>
         </section>
       )}
 
       {etat === 'termine' && (
         <>
           <section style={S.card}>
-            <p style={{ ...S.lab, marginBottom: 10 }}>Vos livrables</p>
+            <p style={{ ...S.lab, marginBottom: 10 }}>{I.x('Vos livrables', 'Votre rapport')}</p>
             <LigneDoc nom="Fichiers sources" sous="Figma · 48 Mo" type="LIEN" go={dl} bord="border:1px solid #e3e3e8" />
             <LigneDoc nom="Charte et design system" sous="PDF · 12 pages" type="PDF" go={dl} bord="border:1px solid #e3e3e8" />
             <LigneDoc nom="Exports" sous="ZIP · 36 Mo" type="ZIP" go={dl} bord="border:1px solid #e3e3e8" />
@@ -164,7 +178,7 @@ export default function MonEspaceMobile() {
       {ref && (
         <section style={S.card}>
           <p style={{ ...S.lab, marginBottom: 10 }}>Ce qui reste disponible</p>
-          <LigneDoc nom="Devis AIRA-2026-014" sous="PDF · 2 pages" type="PDF" go={act({ v: 'devis' })} bord="border:1px solid #e3e3e8" />
+          <LigneDoc nom={I.x('Devis AIRA-2026-014', 'Audit AIRA-2026-014')} sous="PDF · 2 pages" type="PDF" go={act({ v: 'devis' })} bord="border:1px solid #e3e3e8" />
         </section>
       )}
 
@@ -209,15 +223,15 @@ export default function MonEspaceMobile() {
   const paiements = (
     <>
       <h1 style={S.h1}>Paiements</h1>
-      <p style={st('margin:0 0 14px;font-size:15px;color:#6e6470')}>Total du devis : 520 000 FCFA.</p>
+      <p style={st('margin:0 0 14px;font-size:15px;color:#6e6470')}>{I.x('Total du devis', 'Prix de l’audit')} : {I.total} FCFA.</p>
       {[['Acompte · 50 %', p1, due1], ['Solde · 50 %', p2, due2]].map(([nom, ok, due]) => (
         <section key={nom} style={st('margin-bottom:12px;background:#fff;border-radius:24px;padding:20px')}>
           <p style={st('margin:0;font-size:14px;color:#6e6470')}>{nom}</p>
-          <p style={st('margin:4px 0 12px;font-size:28px;line-height:34px;font-weight:700')}>260 000<span style={st('font-size:14px;font-weight:500;color:#6e6470;margin-left:6px')}>FCFA</span></p>
+          <p style={st('margin:4px 0 12px;font-size:28px;line-height:34px;font-weight:700')}>{I.moitie}<span style={st('font-size:14px;font-weight:500;color:#6e6470;margin-left:6px')}>FCFA</span></p>
           <span style={bd(ok ? 'ok' : due ? 'due' : 'wait')}>{ok ? 'Payé' : due ? 'À régler' : 'À venir'}</span>
         </section>
       ))}
-      {(due1 || due2) && <button type="button" onClick={act({ v: 'paiement' })} style={S.prim}>{due1 ? 'Payer l’acompte · 260 000 FCFA' : 'Régler le solde · 260 000 FCFA'}</button>}
+      {(due1 || due2) && <button type="button" onClick={act({ v: 'paiement' })} style={S.prim}>{due1 ? `Payer l’acompte · ${I.moitie} FCFA` : `Régler le solde · ${I.moitie} FCFA`}</button>}
       {p1 && <button type="button" onClick={act({ o: 'documents' })} style={{ ...S.secB, marginTop: 10 }}>Voir mon reçu</button>}
     </>
   )
@@ -227,9 +241,9 @@ export default function MonEspaceMobile() {
       <h1 style={S.h1}>Documents</h1>
       <p style={st('margin:0 0 14px;font-size:15px;color:#6e6470')}>Tout est là, à télécharger.</p>
       <LigneDoc nom="Récapitulatif de la demande" sous="Envoyé aujourd’hui" type="PDF" go={dl} />
-      <LigneDoc nom="Devis AIRA-2026-014" sous={i >= 1 || ref ? '520 000 FCFA' : 'Disponible quand le devis est prêt'} type="PDF" go={dl} op={i >= 1 || ref ? 1 : 0.5} />
-      <LigneDoc nom="Reçu de l’acompte" sous={i >= 3 ? '260 000 FCFA' : 'Disponible après paiement'} type="PDF" go={dl} op={i >= 3 ? 1 : 0.5} />
-      <LigneDoc nom="Fichiers du projet" sous={i >= 7 ? 'Figma, charte et exports' : 'Livrés avec le solde'} type="ZIP" go={dl} op={i >= 7 ? 1 : 0.5} />
+      <LigneDoc nom={I.x('Devis AIRA-2026-014', 'Audit AIRA-2026-014')} sous={i >= 1 || ref ? I.total + ' FCFA' : I.x('Disponible quand le devis est prêt', 'Disponible après confirmation')} type="PDF" go={dl} op={i >= 1 || ref ? 1 : 0.5} />
+      <LigneDoc nom="Reçu de l’acompte" sous={i >= 3 ? I.moitie + ' FCFA' : 'Disponible après paiement'} type="PDF" go={dl} op={i >= 3 ? 1 : 0.5} />
+      <LigneDoc nom="Fichiers du projet" sous={i >= 7 ? I.x('Figma, charte et exports', 'Rapport PDF') : 'Livrés avec le solde'} type="ZIP" go={dl} op={i >= 7 ? 1 : 0.5} />
     </>
   )
 
@@ -241,21 +255,21 @@ export default function MonEspaceMobile() {
   const vues = {
     devis: (
       <>
-        <h1 style={S.h1}>Votre devis est prêt.</h1>
-        <p style={S.p15}>Prenez le temps de le lire. Rien ne démarre sans votre accord.</p>
+        <h1 style={S.h1}>{I.x('Votre devis est prêt.', 'Votre audit est confirmé.')}</h1>
+        <p style={S.p15}>{I.x('Prenez le temps de le lire. Rien ne démarre sans votre accord.', 'Le prix est fixe. Rien ne démarre sans votre accord.')}</p>
         <section style={st('background:#fff;border-radius:24px;padding:20px')}>
           <p style={S.lab}>Détail du devis · N° AIRA-2026-014</p>
-          {ligne('Création complète, 6 à 15 écrans', '380 000')}{ligne('Charte et design system', '90 000')}{ligne('Prototype cliquable', '50 000', true)}
-          <div style={st('display:flex;justify-content:space-between;align-items:baseline;padding:14px 0 0;border-top:2px solid #1c1220')}><span style={st('font-size:16px;font-weight:700')}>Total</span><span style={st('font-size:26px;font-weight:700')}>520 000<span style={st('font-size:14px;font-weight:500;color:#6e6470;margin-left:6px')}>FCFA</span></span></div>
-          <p style={st('margin:8px 0 0;font-size:14px;line-height:20px;color:#6e6470')}>Acompte 260 000 · Solde 260 000. Valable jusqu’au 4 janvier.</p>
+          {ligne(I.ligne, I.total)}{ligne(I.x('Prototype cliquable', 'Rapport avec les priorités'), 'Inclus', true)}
+          <div style={st('display:flex;justify-content:space-between;align-items:baseline;padding:14px 0 0;border-top:2px solid #1c1220')}><span style={st('font-size:16px;font-weight:700')}>Total</span><span style={st('font-size:26px;font-weight:700')}>{I.total}<span style={st('font-size:14px;font-weight:500;color:#6e6470;margin-left:6px')}>FCFA</span></span></div>
+          <p style={st('margin:8px 0 0;font-size:14px;line-height:20px;color:#6e6470')}>Acompte {I.moitie} · Solde {I.moitie}. Valable jusqu’au 4 janvier.</p>
         </section>
-        <section style={S.card}><p style={S.lab}>Ce qui est inclus</p>{['Maquettes de tous les écrans', 'Une charte et un design system à votre image', 'Un prototype cliquable à tester', 'Un suivi sur WhatsApp à chaque étape'].map(L)}</section>
-        <div style={{ marginTop: 14 }}><LigneDoc nom="Devis AIRA-2026-014" sous="PDF · 2 pages" type="PDF" go={dl} /></div>
+        <section style={S.card}><p style={S.lab}>Ce qui est inclus</p>{[I.x('Maquettes de tous les écrans', 'Un parcours vérifié de bout en bout'), I.x('Une charte et un design system à votre image', 'Des corrections classées par priorité'), I.x('Un prototype cliquable à tester', 'Un rapport clair au format PDF'), 'Un suivi sur WhatsApp à chaque étape'].map(L)}</section>
+        <div style={{ marginTop: 14 }}><LigneDoc nom={I.x('Devis AIRA-2026-014', 'Audit AIRA-2026-014')} sous="PDF · 2 pages" type="PDF" go={dl} /></div>
         {etat === 'devis' && (
           <div style={{ marginTop: 8 }}>
             {bouton('Accepter le devis', act({ e: 'acompte', t: 'Devis accepté. Place à l’acompte.' }), S.prim)}
             {bouton('Demander une modification', act({ v: 'devisModifier' }), S.secB, { marginTop: 10 })}
-            <button type="button" onClick={act({ v: 'devisRefuser' })} style={st('display:block;margin:8px auto 0;min-height:48px;padding:0 12px;border:0;background:none;font-size:15px;font-weight:600;color:#b8174c;text-decoration:underline')}>Refuser le devis</button>
+            <button type="button" onClick={act({ v: 'devisRefuser' })} style={st('display:block;margin:8px auto 0;min-height:48px;padding:0 12px;border:0;background:none;font-size:15px;font-weight:600;color:#b8174c;text-decoration:underline')}>{I.x('Refuser le devis', 'Refuser')}</button>
           </div>
         )}
       </>
@@ -287,14 +301,14 @@ export default function MonEspaceMobile() {
         <h1 style={S.h1}>{payTitre}</h1>
         <section style={st('margin:12px 0 14px;background:#1c1220;border-radius:24px;padding:20px;color:#fff')}>
           <p style={{ ...S.lab, color: '#f48fb0' }}>Récapitulatif</p>
-          <p style={st('margin:8px 0 4px;font-size:30px;line-height:36px;font-weight:700')}>260 000<span style={st('font-size:15px;font-weight:500;color:#d9d3dd;margin-left:6px')}>FCFA</span></p>
+          <p style={st('margin:8px 0 4px;font-size:30px;line-height:36px;font-weight:700')}>{I.moitie}<span style={st('font-size:15px;font-weight:500;color:#d9d3dd;margin-left:6px')}>FCFA</span></p>
           <p style={st('margin:0;font-size:14px;color:#d9d3dd')}>Site vitrine · Création complète · {etat === 'solde' ? 'Solde 50 %' : 'Acompte 50 %'}</p>
         </section>
         <p style={{ ...S.lab, marginBottom: 10 }}>Moyen de paiement</p>
         <Radios liste={['Wave', 'Orange Money', 'Carte bancaire']} val={f.moyen} on={(t) => set({ moyen: t })} />
         <label htmlFor="me-num" style={st('display:block;margin:14px 0 8px;font-size:14px;font-weight:600')}>{f.moyen === 'Carte bancaire' ? 'Numéro de carte' : 'Numéro ' + f.moyen}</label>
         <input id="me-num" type="tel" value={f.num} onChange={inp('num')} style={{ ...S.inp, minHeight: 56, fontSize: 18, fontWeight: 600 }} />
-        {bouton('Payer 260 000 FCFA', payOk, S.prim, { marginTop: 18 })}
+        {bouton(`Payer ${I.moitie} FCFA`, payOk, S.prim, { marginTop: 18 })}
         <p style={st('margin:12px 0 0;text-align:center;font-size:14px;line-height:20px;color:#6e6470')}>Paiement sécurisé. Vous confirmez sur votre téléphone.</p>
         <button type="button" onClick={act({ v: 'paiementEchec' })} style={st('display:block;margin:4px auto 0;min-height:44px;padding:0 12px;border:0;background:none;font-size:14px;font-weight:600;color:#6e6470;text-decoration:underline')}>Simuler un échec</button>
       </>
@@ -418,7 +432,7 @@ export default function MonEspaceMobile() {
         {!home && (D.demande || vue !== 'nouveau') && <Retour onClick={act(BACK[vue] || {})} label={BACK_LABEL[vue] || 'Retour'} />}
         {corps}
         {home && onglet === 'projet' && (
-          <button type="button" onClick={() => { set({ etat: ORDER[(i + 1) % 8], toast: '' }) }} style={st('display:block;margin:10px auto 0;min-height:44px;padding:0 12px;border:0;background:none;font-size:14px;font-weight:600;color:#6e6470;text-decoration:underline')}>{i < 7 ? 'Démo : passer à l’étape suivante' : 'Démo : recommencer le parcours'}</button>
+          <button type="button" onClick={() => { set({ etat: suite[(suite.indexOf(etat) + 1) % suite.length], toast: '' }) }} style={st('display:block;margin:10px auto 0;min-height:44px;padding:0 12px;border:0;background:none;font-size:14px;font-weight:600;color:#6e6470;text-decoration:underline')}>{i < 7 ? 'Démo : passer à l’étape suivante' : 'Démo : recommencer le parcours'}</button>
         )}
       </div>
       {home && (

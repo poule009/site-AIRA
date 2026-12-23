@@ -888,3 +888,26 @@
 /* Un seul bouton d'action : « Demander cet audit » est dans la barre fixe en bas */
 .offreaudit__bouton-demander-cet-audit-1,
 .offreaudit__bouton-demander-cet-audit-2 { display:none !important; }
+
+/* Page audit : mêmes cartes et même bas de page que les autres pages */
+.offreaudit__carte { align-self:stretch; display:flex; flex-direction:column; align-items:center; gap:12px; padding:24px 16px; background:var(--neutres-surface); border-radius:20px; box-shadow:0 2px 6px 0 rgb(26 13 26 / 0.14); }
+.offreaudit__lignes { align-self:stretch; text-align:left; }
+.offreaudit__carte-bouton { width:100%; height:52px; flex-shrink:0; }
+.offreaudit__precision { display:block; font-weight:400; font-size:14px; color:#6e6470; }
+.offreaudit__racine .offres__inclus { align-self:stretch; }
+.offreaudit__whatsapp { width:342px; max-width:100%; margin-bottom:32px; }
+.offreaudit__liens { display:flex; gap:24px; margin-top:20px; }
+.offreaudit__liens a { color:#fff; font-family:var(--font-sans); font-size:15px; text-decoration:none; }
+.offreaudit__carte + .offreaudit__pour-les-agences-tech-sans-d-1 { margin-top:20px; }
+.offreaudit__prix { margin-top:24px; font-family:var(--font-sans); font-size:52px; font-weight:700; line-height:56px; letter-spacing:-0.02em; color:#1c1220; text-align:center; }
+.offreaudit__prix span { font-size:20px; letter-spacing:0; }
+.offreaudit__prix-phrase { margin-top:8px; font-family:var(--font-sans); font-size:17px; color:#6e6470; text-align:center; }
+.offreaudit__chiffres { align-self:stretch; display:grid; grid-template-columns:1fr 1fr 1fr; margin:32px 0 16px; }
+.offreaudit__chiffres p { display:flex; flex-direction:column; align-items:center; gap:4px; font-family:var(--font-sans); font-size:13px; color:#6e6470; text-align:center; }
+.offreaudit__chiffres p + p { border-left:1px solid #e6e0d8; }
+.offreaudit__chiffres strong { font-family:var(--font-serif); font-weight:400; font-size:36px; line-height:40px; color:#d81e5b; }
+/* Vagues : toute la largeur, sur tous les téléphones */
+.offreaudit__vector-1, .offreaudit__vector-2, .offreaudit__vector-3 { width:100%; }
+/* Bas de page : rien ne doit rester caché derrière la barre fixe */
+.offreaudit__racine .offreaudit__pied-de-page-1 { padding-bottom:152px; }
+.offreaudit__racine .offreaudit__whatsapp { align-self:stretch; width:auto; max-width:none; }

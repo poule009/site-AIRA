@@ -8,6 +8,8 @@ import { ecrire, lire } from '../stockage.js'
 export async function envoyerDemande(type, donnees) {
   // Journal local : chaque demande est gardée dans le navigateur, même sans formulaire hébergé.
   ecrire('demandes', [...lire('demandes', []), { type, recue: new Date().toISOString(), ...donnees }])
+  // une nouvelle demande repart de « En cours d’étude » dans Mon espace
+  if (type === 'devis' || type === 'audit') ecrire('espace.etat', 'envoyee')
   if (!URL_FORMULAIRE) {
     if (import.meta.env.DEV) console.info('[AIRA] VITE_FORM_URL absent : demande non envoyée', type, donnees)
     return { ok: false, raison: 'non-configure' }

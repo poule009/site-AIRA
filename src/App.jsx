@@ -4,6 +4,7 @@ import { Navigate, Route, Routes, useNavigate } from 'react-router-dom'
 import Header from './components/Header.jsx'
 import Footer from './components/Footer.jsx'
 import MenuOverlay from './components/MenuOverlay.jsx'
+import useEnTeteCache from './components/useEnTeteCache.js'
 import { AccueilA, OffresA, TravauxA, EtudeJangIAA, EtudeKerA, EtudeNattA, EtudeNdawalA, EtudeWerA, EtudeYoonA, AProposA, CHEMINS_BUREAU } from './bureau/routes.jsx'
 import { useBureau } from './bureau/useBureau.jsx'
 import Animations from './animations/Animations.jsx'
@@ -50,6 +51,7 @@ export default function App() {
   const [menuOuvert, setMenuOuvert] = useState(false)
   const location = useGlisse(famille) // la page affichée : elle change au moment où le passage glissé commence
   const { pathname } = location
+  useEnTeteCache(pathname)
   const navigate = useNavigate()
 
   // useLayoutEffect : on est déjà en haut quand la nouvelle page s'affiche, elle ne saute pas.
@@ -73,6 +75,12 @@ export default function App() {
     return () => document.removeEventListener('click', surClic, true)
   }, [navigate])
 
+  // Le haut des écrans « demande » ouvre le même menu que le reste du site.
+  useEffect(() => {
+    const ouvrir = () => setMenuOuvert(true)
+    window.addEventListener('aira:menu', ouvrir)
+    return () => window.removeEventListener('aira:menu', ouvrir)
+  }, [])
   useEffect(() => {
     document.body.style.overflow = menuOuvert ? 'hidden' : ''
     const surEchap = (e) => e.key === 'Escape' && setMenuOuvert(false)

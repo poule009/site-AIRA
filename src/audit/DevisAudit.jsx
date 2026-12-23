@@ -158,7 +158,7 @@ export default function DevisAudit({ onMenu }) {
         </div>
         <div className="devisaudit__espace-10" aria-hidden="true" />
         <DetailCentre className="devisaudit__detail-ce-qui-n-est-pas-comp-1" titre="Ce qui n’est pas compris" contenu={"Tests utilisateurs, refonte des autres écrans et développement."} />
-        <DetailCentre className="devisaudit__detail-annulation-1" titre="Annulation" contenu={"Conditions à confirmer."} />
+        <DetailCentre className="devisaudit__detail-annulation-1" titre="Annulation" contenu={"Avant le premier paiement : gratuite. Après, si le travail n’a pas commencé : remboursé. Travail commencé : le premier paiement est gardé, rien de plus à payer."} />
       </div>
       <div className="devisaudit__vague-de-section-3">
         <img className="devisaudit__vector-3" src={svg3d1e9c81} alt="" aria-hidden="true" />

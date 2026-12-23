@@ -164,7 +164,7 @@ export default function BureauDevisAideSiteAttente() {
                             <div className="bureaudevisaidesiteattente__bloc-21">
                               <p className="bureaudevisaidesiteattente__maquettes-de-site-1">{"Maquettes de site"}</p>
                               <img className="bureaudevisaidesiteattente__pointilles-2" src={svg014979c2} alt="" aria-hidden="true" />
-                              <p className="bureaudevisaidesiteattente__des-150-000-1">{"Dès 150 000"}</p>
+                              <p className="bureaudevisaidesiteattente__des-150-000-1">{"Dès 63 750"}</p>
                             </div>
                             <div className="bureaudevisaidesiteattente__bloc-22">
                               <p className="bureaudevisaidesiteattente__maquettes-d-application-1">{"Maquettes d’application"}</p>

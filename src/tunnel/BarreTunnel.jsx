@@ -1,9 +1,10 @@
+import '../components/Header.css'
 import './BarreTunnel.css'
 
 const VAGUE = 'M0 10 Q21.4 0 42.75 10 T85.5 10 T128.25 10 T171 10 T213.75 10 T256.5 10 T299.25 10 T342 10'
 
-// Haut des écrans « demande » (devis et audit) : retour, avancement, aide. Ni logo ni menu.
-export default function BarreTunnel({ etape, total = 4, onRetour, onAide }) {
+// Haut des écrans « demande » (devis et audit) : retour, avancement, menu. Pas de logo.
+export default function BarreTunnel({ etape, total = 4, onRetour }) {
   return (
     <div className="barretunnel" data-site-header>
       <button type="button" className="barretunnel__retour" aria-label="Retour" onClick={onRetour}>
@@ -13,7 +14,9 @@ export default function BarreTunnel({ etape, total = 4, onRetour, onAide }) {
         <path d={VAGUE} pathLength="100" fill="none" stroke="#e3e3e8" strokeWidth="6" strokeLinecap="round" />
         <path d={VAGUE} pathLength="100" fill="none" stroke="#d81e5b" strokeWidth="6" strokeLinecap="round" strokeDasharray={`${(etape / total) * 100} 100`} />
       </svg>
-      <button type="button" className="barretunnel__aide" onClick={onAide}>Aide</button>
+      <button type="button" className="header__bouton-menu-1 barretunnel__menu" aria-label="Ouvrir le menu" onClick={() => window.dispatchEvent(new Event('aira:menu'))}>
+        <span className="header__menu-1">Menu</span>
+      </button>
     </div>
   )
 }

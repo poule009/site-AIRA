@@ -124,7 +124,7 @@ export default function BureauAuditAuditContactErreur() {
                         </div>
                         <div className="bureauauditauditcontacterreur__bloc-12">
                           <h2 className="bureauauditauditcontacterreur__audit-ux-express-1">{"Audit UX express"}</h2>
-                          <p className="bureauauditauditcontacterreur__taches-selectionnees-1">{"Tâches sélectionnées"}</p>
+                          <p className="bureauauditauditcontacterreur__taches-selectionnees-1">{"Tâche sélectionnée"}</p>
                           <p className="bureauauditauditcontacterreur__200-000-fcfa-5-jours-ouvres-1">{"200 000 FCFA · 5 jours ouvrés"}</p>
                           <img className="bureauauditauditcontacterreur__dash-1" src={svg5e5e145c} alt="" aria-hidden="true" />
                           <div className="bureauauditauditcontacterreur__bloc-13">

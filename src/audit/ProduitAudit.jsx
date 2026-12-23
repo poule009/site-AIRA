@@ -1,15 +1,16 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
+import { ecrire } from '../stockage.js'
 import { useNavigate } from 'react-router-dom'
 import { useAudit } from './AuditContext.jsx'
 import Bouton from '../devis/Bouton.jsx'
 import BarreTunnel from '../tunnel/BarreTunnel.jsx'
 import CarteTache from './CarteTache.jsx'
-import ChoixLigne from './ChoixLigne.jsx'
 import ChampAudit from './ChampAudit.jsx'
 import Captures from './Captures.jsx'
 import DetailFacultatif from './DetailFacultatif.jsx'
 import svg8767f7c4 from '../assets/svg/trait-en-vague-8767f7c4.svg'
 import './ProduitAudit.css'
+import FiltreLiquide from '../travaux/FiltreLiquide.jsx'
 import { retourSur } from '../retour.js'
 
 export default function ProduitAudit() {
@@ -17,6 +18,7 @@ export default function ProduitAudit() {
   const d = useAudit()
   const fichier = useRef(null)
   const [erreur, setErreur] = useState(false)
+  useEffect(() => { ecrire('audit.appareil-choisi', d.appareil) }, [d.appareil])
   const retour = () => retourSur(navigate)
   const continuer = () => { if (!d.tache) { setErreur(true); return } navigate('/audit/contact') }
   return (
@@ -43,7 +45,7 @@ export default function ProduitAudit() {
         <div className="produitaudit__espace-5" aria-hidden="true" />
         <p className="produitaudit__quelle-tache-voulez-vous-qu--1">{"Quelle tâche voulez-vous qu’on vérifie ?"}</p>
         <div className="produitaudit__espace-6" aria-hidden="true" />
-        <p className="produitaudit__choisissez-en-une-seule-1">{"Choisissez-en une seule."}</p>
+        <p className="produitaudit__choisissez-en-une-seule-1">{"Une tâche par audit."}</p>
         <div className="produitaudit__espace-7" aria-hidden="true" />
         <>
       <div className="produitaudit__taches-2">
@@ -63,13 +65,12 @@ export default function ProduitAudit() {
           </>
         )}
       </>
+        <p className="produitaudit__choisissez-en-une-seule-1" style={{ marginTop: 14 }}>{"Une autre tâche ? Notez-la en détail, elle sera chiffrée à part."}</p>
         <div className="produitaudit__espace-9" aria-hidden="true" />
         <p className="produitaudit__sur-quel-appareil-1">{"Sur quel appareil ?"}</p>
         <div className="produitaudit__espace-10" aria-hidden="true" />
-        <div className="produitaudit__appareils-1">
-          <ChoixLigne className="produitaudit__choix-telephone-1" libelle="Téléphone" selectionne={d.appareil === "telephone"} onClick={() => d.maj("appareil", d.appareil === "telephone" ? "" : "telephone")} />
-          <ChoixLigne className="produitaudit__choix-ordinateur-1" libelle="Ordinateur" selectionne={d.appareil === "ordinateur"} onClick={() => d.maj("appareil", d.appareil === "ordinateur" ? "" : "ordinateur")} />
-        </div>
+        <FiltreLiquide variante="clair" nom="Appareil" options={[["telephone","Téléphone"],["ordinateur","Ordinateur"],["deux","Les deux"]]} choix={d.appareil} onChoix={(c) => d.maj("appareil", d.appareil === c ? "" : c)} />
+        {d.appareil === "deux" && <p className="produitaudit__choisissez-en-une-seule-1" style={{ marginTop: 14 }}>{"Un audit par appareil : 2 audits, 400 000 FCFA, 8 jours ouvrés."}</p>}
         <div className="produitaudit__espace-11" aria-hidden="true" />
         <DetailFacultatif className="produitaudit__detail-facultatif-1" titre="Ajouter un détail (facultatif)" valeur={d.detail} onChange={(v) => d.maj("detail", v)} placeholder="Exemple : « Les gens abandonnent au moment de commander. »" />
         <div className="produitaudit__espace-12" aria-hidden="true" />
@@ -87,7 +88,7 @@ export default function ProduitAudit() {
         <div className="produitaudit__espace-15" aria-hidden="true" />
       </div>
       <div className="produitaudit__barre-fixe-1">
-        <p className="produitaudit__rappel-de-prix-1">{"200 000 FCFA · rapport en 5 jours ouvrés"}</p>
+        <p className="produitaudit__rappel-de-prix-1">{d.appareil === "deux" ? "400 000 FCFA · 2 audits en 8 jours ouvrés" : "200 000 FCFA · rapport en 5 jours ouvrés"}</p>
         <Bouton className="produitaudit__bouton-continuer-2" onClick={continuer}>Continuer</Bouton>
       </div>
     </main>

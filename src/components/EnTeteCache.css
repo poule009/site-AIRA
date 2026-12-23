@@ -1,0 +1,6 @@
+@media (max-width: 1099px) {
+  html [data-site-header] { transition: transform .3s ease, background-color .25s ease; }
+  html.entete-cache [data-site-header]:not(:has(:focus-visible)) { transform: translateY(-100%); }
+  html .travaux__section-2 .tv-colle { transition: top .3s ease; }
+  html.entete-cache .travaux__section-2 { --tv-haut: 0px !important; }
+}

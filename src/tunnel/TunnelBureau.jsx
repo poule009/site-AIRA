@@ -5,11 +5,11 @@ import { mesure } from '../bureau/mesure.js'
 import { useTunnel } from './TunnelContext.jsx'
 import { FeuilleCalcul, FeuilleEnvoi } from './Feuilles.jsx'
 import Compteur from './Compteur.jsx'
-import { BUDGETS, COMPLEXITES, DELAIS, NBSP, PRESTATIONS, VOLUMES, estimer, fcfa } from './estimation.js'
+import { BUDGETS, COMPLEXITES, DELAIS, NBSP, PRESTATIONS, VOLUMES, estimer, fcfa, DETAILS_DS } from './estimation.js'
 
 const ETAPES = {
   prestation: { n: 1, label: 'Nature du projet', titre: 'Que voulez-vous ?', retour: '/offres', suivant: '/devis/existant' },
-  existant: { n: 2, label: 'Votre existant graphique', titre: 'Votre existant graphique.', retour: '/devis', suivant: '/devis/budget' },
+  existant: { n: 2, label: 'Créations en option', titre: 'Créations en option.', retour: '/devis', suivant: '/devis/budget' },
   budget: { n: 3, label: 'Budget, délais et contexte', titre: 'Budget et délais.', retour: '/devis/existant', suivant: '/devis/estimation' },
   estimation: { n: 4, label: 'Récapitulatif', titre: 'Votre estimation.', retour: '/devis/budget', suivant: null },
 }
@@ -39,7 +39,7 @@ function OuiNon({ titre, detail, valeur, onChange, note }) {
           <button type="button" aria-pressed={!valeur} className={'tnb-option tnb-option--oui' + (!valeur ? ' est-actif' : '')} onClick={() => onChange(false)}>Non</button>
         </div>
       </div>
-      {!valeur && note && (
+      {valeur && note && (
         <div className="tnb-note">
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 13.5l.7-3L10.8 3l2.2 2.2-7.6 7.6z" fill="none" stroke="#b8174c" strokeWidth="1.5" strokeLinejoin="round" /></svg>
           <span>À concevoir par l’agence – inclus dans le périmètre</span>
@@ -57,7 +57,7 @@ const Ligne = ({ gauche, droite }) => (
 function Ticket({ r, etape, etat, onCalcul }) {
   const fin = {
     1: 'Elle se précise à chaque étape.',
-    2: 'Ce que vous n’avez pas encore entre dans le périmètre.',
+    2: 'Les créations demandées entrent dans le périmètre.',
     3: r.verdict ? r.verdict.texte : '',
     4: 'Estimation indicative. Un devis définitif vous sera transmis après étude de votre demande.',
   }[etape]
@@ -114,7 +114,7 @@ export default function TunnelBureau({ page }) {
   }, [])
   useLayoutEffect(() => { setFeuille(null); window.scrollTo({ top: 0, behavior: 'instant' }) }, [page])
 
-  const continuer = () => (e.suivant ? navigate(e.suivant) : setFeuille('envoi'))
+  const continuer = () => (page === 'prestation' && etat.prestation === 'audit' ? navigate('/audit') : e.suivant ? navigate(e.suivant) : setFeuille('envoi'))
   const libelleBouton = page === 'budget' ? 'Voir mon estimation' : page === 'estimation' ? 'Envoyer ma demande' : 'Continuer'
 
   return (
@@ -144,24 +144,30 @@ export default function TunnelBureau({ page }) {
                 <div className="tnb-grille tnb-grille--2">
                   {PRESTATIONS.map((x) => <Option key={x.id} className="tnb-option--haute" actif={etat.prestation === x.id} onClick={() => maj({ prestation: x.id })}><span className="tnb-option__titre">{x.nom}</span><span className="tnb-option__detail">{x.detail}</span></Option>)}
                 </div>
-                <Question>Combien d’écrans, à peu près ?</Question>
+                {etat.prestation === 'refonte' && (
+                  <label className="tn-champ tn-champ--site">
+                    <span className="tn-champ__libelle">Adresse de votre site actuel <span>(facultatif)</span></span>
+                    <input className="tnb-saisie" inputMode="url" placeholder="www.votre-site.sn" value={etat.lien} onChange={(ev) => maj({ lien: ev.target.value })} />
+                  </label>
+                )}
+                <Question>{r.dsSeul ? 'Combien d’écrans doit-il couvrir ?' : 'Combien d’écrans, à peu près ?'}</Question>
                 <div className="tnb-grille tnb-grille--4">
                   {VOLUMES.map((v) => <Option key={v.id} actif={etat.volume === v.id} onClick={() => maj({ volume: v.id })}>{v.libelle} écrans</Option>)}
                 </div>
                 <Question>Quelle complexité ?</Question>
                 <div className="tnb-grille tnb-grille--3">
-                  {COMPLEXITES.map((c) => <Option key={c.id} className="tnb-option--haute" actif={etat.complexite === c.id} onClick={() => maj({ complexite: c.id })}><span className="tnb-option__titre">{c.nom}</span><span className="tnb-option__detail">{c.detailLong}</span></Option>)}
+                  {COMPLEXITES.map((c) => <Option key={c.id} className="tnb-option--haute" actif={etat.complexite === c.id} onClick={() => maj({ complexite: c.id })}><span className="tnb-option__titre">{c.nom}</span><span className="tnb-option__detail">{r.dsSeul ? `${DETAILS_DS[c.id]}.` : c.detailLong}</span></Option>)}
                 </div>
               </>
             )}
 
             {page === 'existant' && (
               <>
-                <h2 className="tnb-titre-serif">Qu’avez-vous déjà ?</h2>
-                <p className="tnb-sous">Trois réponses rapides pour savoir d’où l’on part.</p>
-                <OuiNon titre="Un logo" detail="Votre identité visuelle, prête à l’emploi." valeur={etat.logo} onChange={(v) => maj({ logo: v })} />
-                <OuiNon titre="Une charte graphique" detail="Couleurs, typographies et règles d’usage." valeur={etat.charte} onChange={(v) => maj({ charte: v })} note />
-                <OuiNon titre="Un design system" detail="Composants et styles réutilisables d’un écran à l’autre." valeur={etat.designSystem} onChange={(v) => maj({ designSystem: v })} note />
+                <h2 className="tnb-titre-serif">Que faut-il créer ?</h2>
+                <p className="tnb-sous">Répondez oui seulement si vous voulez que nous le fassions.</p>
+                <OuiNon titre="Un logo" detail="Votre identité visuelle, prête à l’emploi. 100 000 FCFA." valeur={etat.creerLogo} onChange={(v) => maj({ creerLogo: v })} />
+                <OuiNon titre="Une charte graphique" detail="Couleurs, typographies et règles d’usage. 150 000 FCFA." valeur={etat.creerCharte} onChange={(v) => maj({ creerCharte: v })} />
+                {!r.dsSeul && <OuiNon titre="Un design system" detail="Composants et styles réutilisables d’un écran à l’autre. 200 000 FCFA." valeur={etat.creerDS} onChange={(v) => maj({ creerDS: v })} />}
               </>
             )}
 
@@ -192,8 +198,8 @@ export default function TunnelBureau({ page }) {
             {page === 'estimation' && (
               <>
                 <h2 className="tnb-titre-serif">Vérifiez votre demande.</h2>
-                <Bloc titre="Nature du projet" onModifier={() => navigate('/devis')} lignes={[['Prestation', r.prestation.nom], ['Volume', `${r.volume.libelle} écrans`], ['Complexité', r.complexite.nom]]} />
-                <Bloc titre="Existant graphique" onModifier={() => navigate('/devis/existant')} lignes={[['Logo', etat.logo ? 'Oui' : 'Non · à concevoir par l’agence'], ['Charte graphique', etat.charte ? 'Oui' : 'Non · à concevoir par l’agence'], ['Design system', etat.designSystem ? 'Oui' : 'Non · à concevoir par l’agence']]} />
+                <Bloc titre="Nature du projet" onModifier={() => navigate('/devis')} lignes={[['Prestation', r.prestation.nom], ...(etat.prestation === 'refonte' && etat.lien ? [['Site actuel', etat.lien]] : []), ['Volume', `${r.volume.libelle} écrans`], ['Complexité', r.complexite.nom]]} />
+                <Bloc titre="Créations en option" onModifier={() => navigate('/devis/existant')} lignes={[['Logo', etat.creerLogo ? 'À créer' : 'Non demandé'], ['Charte graphique', etat.creerCharte ? 'À créer' : 'Non demandée'], ...(r.dsSeul ? [] : [['Design system', etat.creerDS ? 'À créer' : 'Non demandé']])]} />
                 <Bloc dernier titre="Budget, délais et contexte" onModifier={() => navigate('/devis/budget')} lignes={[['Budget envisagé', r.budget.libelle], ['Délai', r.delai.libelle], ['Besoin', etat.besoin || 'Non précisé'], ['Pièce jointe', etat.fichier || (etat.lien ? 'Lien joint' : 'Aucune')]]} />
               </>
             )}

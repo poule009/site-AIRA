@@ -1,0 +1,27 @@
+.logo { display:block; flex-shrink:0; }
+.logo__guides { display:none; }
+.logo g:not(.logo__guides) path { fill:#FBF3EF; }
+/* Petite icône : entière dès l'ouverture, puis ses formes se reposent vite, une à une. */
+.logo__a path { animation:logo-a 11.6s ease-out infinite; }
+@keyframes logo-a { 0%,86.21% { opacity:1 } 88.79%,89.22% { opacity:0 } 93.10%,100% { opacity:1 } }
+.logo__b path { animation:logo-b 11.6s ease-out infinite; }
+@keyframes logo-b { 0%,86.21% { opacity:1 } 88.79%,91.38% { opacity:0 } 95.26%,100% { opacity:1 } }
+.logo__c path { animation:logo-c 11.6s ease-out infinite; }
+@keyframes logo-c { 0%,86.21% { opacity:1 } 88.79%,93.53% { opacity:0 } 97.41%,100% { opacity:1 } }
+.logo__d path { animation:logo-d 11.6s ease-out infinite; }
+@keyframes logo-d { 0%,86.21% { opacity:1 } 88.79%,95.69% { opacity:0 } 99.57%,100% { opacity:1 } }
+/* Grande icône (menu) : la construction complète, avec ses traits. */
+.logo--grand .logo__guides { display:inline; }
+.logo--grand path, .logo--grand circle { stroke:#FBF3EF; stroke-dasharray:1; }
+.logo--grand g:not(.logo__guides) path { stroke-width:.2; stroke-opacity:0; }
+.logo--grand .logo__guides > * { fill:none; stroke-width:.18; animation:logo-guides 12.4s ease-in-out infinite; }
+.logo--grand .logo__a path { animation:logo-grand-a 12.4s ease-in-out infinite; }
+@keyframes logo-grand-a { 0%,0.81% { stroke-dashoffset:1; stroke-opacity:1; fill-opacity:0; opacity:1 } 6.45% { stroke-dashoffset:0; stroke-opacity:1; fill-opacity:0 } 9.68% { stroke-dashoffset:0; stroke-opacity:0; fill-opacity:1 } 96.77% { fill-opacity:1; opacity:1 } 100% { fill-opacity:1; stroke-opacity:0; opacity:0 } }
+.logo--grand .logo__b path { animation:logo-grand-b 12.4s ease-in-out infinite; }
+@keyframes logo-grand-b { 0%,2.82% { stroke-dashoffset:1; stroke-opacity:1; fill-opacity:0; opacity:1 } 8.47% { stroke-dashoffset:0; stroke-opacity:1; fill-opacity:0 } 11.69% { stroke-dashoffset:0; stroke-opacity:0; fill-opacity:1 } 96.77% { fill-opacity:1; opacity:1 } 100% { fill-opacity:1; stroke-opacity:0; opacity:0 } }
+.logo--grand .logo__c path { animation:logo-grand-c 12.4s ease-in-out infinite; }
+@keyframes logo-grand-c { 0%,4.84% { stroke-dashoffset:1; stroke-opacity:1; fill-opacity:0; opacity:1 } 10.89% { stroke-dashoffset:0; stroke-opacity:1; fill-opacity:0 } 14.11% { stroke-dashoffset:0; stroke-opacity:0; fill-opacity:1 } 96.77% { fill-opacity:1; opacity:1 } 100% { fill-opacity:1; stroke-opacity:0; opacity:0 } }
+.logo--grand .logo__d path { animation:logo-grand-d 12.4s ease-in-out infinite; }
+@keyframes logo-grand-d { 0%,7.26% { stroke-dashoffset:1; stroke-opacity:1; fill-opacity:0; opacity:1 } 12.90% { stroke-dashoffset:0; stroke-opacity:1; fill-opacity:0 } 16.13% { stroke-dashoffset:0; stroke-opacity:0; fill-opacity:1 } 96.77% { fill-opacity:1; opacity:1 } 100% { fill-opacity:1; stroke-opacity:0; opacity:0 } }
+@keyframes logo-guides { 0% { stroke-dashoffset:1; opacity:.7 } 4.03% { stroke-dashoffset:0 } 11.29% { stroke-dashoffset:0; opacity:.7 } 16.13%,100% { stroke-dashoffset:0; opacity:0 } }
+@media (prefers-reduced-motion:reduce) { .logo path, .logo circle { animation:none !important; } .logo__guides { display:none !important; } }

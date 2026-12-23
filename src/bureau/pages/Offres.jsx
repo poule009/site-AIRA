@@ -123,16 +123,16 @@ export default function BureauOffres() {
             <h2 className="bureauoffres__la-carte-1">{"La carte"}</h2>
             <p className="bureauoffres__les-formules-1">{"— Les formules —"}</p>
             <h2 className="bureauoffres__maquettes-de-site-1">{"Maquettes de site"}</h2>
-            <p className="bureauoffres__des-150-000-1">{"dès 150 000"}</p>
+            <p className="bureauoffres__des-150-000-1">{"dès 63 750"}</p>
             <img className="bureauoffres__pointilles-1" src={svgf0377788} alt="" aria-hidden="true" />
             <p className="bureauoffres__vous-lancez-ou-refaites-un-s-1">{"Vous lancez ou refaites un site."}</p>
-            <p className="bureauoffres__3-pages-simples-ordinateur-e-1">{"3 pages simples, ordinateur et mobile · dès 6 jours ouvrés*"}</p>
+            <p className="bureauoffres__3-pages-simples-ordinateur-e-1">{"1 à 5 écrans simples · dès 6 jours ouvrés*"}</p>
             <Link className="bureauoffres__demander-ce-devis-1" to="/devis">{"Demander ce devis"}</Link>
             <h2 className="bureauoffres__maquettes-d-application-1">{"Maquettes d'application"}</h2>
-            <p className="bureauoffres__des-200-000-1">{"dès 200 000"}</p>
+            <p className="bureauoffres__des-200-000-1">{"dès 127 500"}</p>
             <img className="bureauoffres__pointilles-2" src={svg0745f977} alt="" aria-hidden="true" />
             <p className="bureauoffres__vos-developpeurs-attendent-l-1">{"Vos développeurs attendent les écrans."}</p>
-            <p className="bureauoffres__8-ecrans-simples-sur-mobile--1">{"8 écrans simples sur mobile · dès 7 jours ouvrés*"}</p>
+            <p className="bureauoffres__8-ecrans-simples-sur-mobile--1">{"1 à 5 écrans intermédiaires · dès 7 jours ouvrés*"}</p>
             <Link className="bureauoffres__demander-ce-devis-2" to="/devis">{"Demander ce devis"}</Link>
             <h2 className="bureauoffres__audit-ux-express-1">{"Audit UX express"}</h2>
             <p className="bureauoffres__200-000-1">{"200 000"}</p>
@@ -144,11 +144,11 @@ export default function BureauOffres() {
             <p className="bureauoffres__un-prototype-cliquable-1">{"Un prototype cliquable"}</p>
             <p className="bureauoffres__le-fichier-figma-source-1">{"Le fichier Figma source"}</p>
             <p className="bureauoffres__un-guide-pour-les-developpeu-1">{"Un guide pour les développeurs"}</p>
-            <p className="bureauoffres__couleurs-textes-composants-e-1">{"Couleurs, textes, composants. Créé pour vous si besoin : 200 000 FCFA."}</p>
+            <p className="bureauoffres__couleurs-textes-composants-e-1">{"Couleurs, textes, composants."}</p>
             <p className="bureauoffres__un-tour-de-retours-1">{"Un tour de retours"}</p>
             <p className="bureauoffres__nos-erreurs-sont-toujours-co-1">{"Nos erreurs sont toujours corrigées gratuitement."}</p>
             <p className="bureauoffres__une-charte-de-base-1">{"Votre charte et votre logo"}</p>
-            <p className="bureauoffres__couleurs-et-polices-si-vous--1">{"Si vous n'en avez pas, nous les créons : charte 150 000, logo 100 000 FCFA."}</p>
+            <p className="bureauoffres__couleurs-et-polices-si-vous--1">{"Sur demande : charte 150 000, logo 100 000, design system 200 000 FCFA."}</p>
             <div className="bureauoffres__filet-1" />
             <p className="bureauoffres__prix-en-fcfa-a-partir-de-vot-1">{"Prix en FCFA. * À partir de votre accord, de la première moitié payée et des accès donnés."}</p>
           </div>

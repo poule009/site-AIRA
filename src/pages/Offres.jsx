@@ -26,14 +26,14 @@ export default function Offres() {
             <span className="offres__maquettes-de-site-1">{"Maquettes de site"}</span>
             <span className="offres__des-6-jours-ouvres-1">{"Dès 6 jours ouvrés*"}</span>
           </div>
-          <span className="offres__des-150-000-fcfa-1">{"Dès 150 000 FCFA"}</span>
+          <span className="offres__des-150-000-fcfa-1">{"Dès 63 750 FCFA"}</span>
         </a>
         <a className="offres__ligne-maquettes-d-applicatio-1" href="#offre-maquettes-d-application" onClick={(e) => { e.preventDefault(); document.getElementById("offre-maquettes-d-application")?.scrollIntoView({ behavior: 'smooth' }) }}>
           <div className="offres__nom-et-delai-2">
             <span className="offres__maquettes-d-application-1">{"Maquettes"}<br />{"d’application"}</span>
             <span className="offres__des-7-jours-ouvres-1">{"Dès 7 jours ouvrés*"}</span>
           </div>
-          <span className="offres__des-200-000-fcfa-1">{"Dès 200 000 FCFA"}</span>
+          <span className="offres__des-200-000-fcfa-1">{"Dès 127 500 FCFA"}</span>
         </a>
         <a className="offres__ligne-audit-ux-express-1" href="#offre-audit-ux-express" onClick={(e) => { e.preventDefault(); document.getElementById("offre-audit-ux-express")?.scrollIntoView({ behavior: 'smooth' }) }}>
           <div className="offres__nom-et-delai-3">
@@ -45,10 +45,11 @@ export default function Offres() {
       </div>
       <div className="offres__bandeau-zone-1">
         <div className="offres__bandeau-prix-1">
-          <p className="offres__voyez-votre-prix-avant-de-la-1">{"Voyez votre prix avant de laisser vos coordonnées."}</p>
+          <p className="offres__voyez-votre-prix-avant-de-la-1">{"Voyez votre estimation avant de laisser vos coordonnées."}</p>
           <Link className="offres__bouton-1" to="/devis">
-            <span className="offres__bouton-2">{"Calculer un prix"}</span>
+            <span className="offres__bouton-2">{"Estimer mon projet"}</span>
           </Link>
+          <p className="offres__bandeau-note">{"Fourchette en 4 étapes. Montants sans création de logo, charte ni design system."}</p>
         </div>
       </div>
       <div className="offres__offres-zone-1">
@@ -57,8 +58,8 @@ export default function Offres() {
           <div className="offres__espace-2" aria-hidden="true" />
           <p className="offres__vous-lancez-ou-refaites-un-s-1">{"Vous lancez ou refaites un site."}</p>
           <div className="offres__espace-3" aria-hidden="true" />
-          <p className="offres__des-150-000-fcfa-2">{"Dès 150 000 FCFA"}</p>
-          <p className="offres__3-pages-simples-ordinateur-e-1">{"3 pages simples, ordinateur et mobile"}</p>
+          <p className="offres__des-150-000-fcfa-2">{"Dès 63 750 FCFA"}</p>
+          <p className="offres__3-pages-simples-ordinateur-e-1">{"Pour 1 à 5 écrans simples"}</p>
           <p className="offres__des-6-jours-ouvres-2">{"Dès 6 jours ouvrés*"}</p>
           <div className="offres__espace-4" aria-hidden="true" />
           <Link className="offres__bouton-3" to="/devis">
@@ -91,8 +92,8 @@ export default function Offres() {
           <div className="offres__espace-7" aria-hidden="true" />
           <p className="offres__vos-developpeurs-attendent-l-1">{"Vos développeurs attendent les écrans."}</p>
           <div className="offres__espace-8" aria-hidden="true" />
-          <p className="offres__des-200-000-fcfa-2">{"Dès 200 000 FCFA"}</p>
-          <p className="offres__8-ecrans-simples-sur-mobile-1">{"8 écrans simples sur mobile"}</p>
+          <p className="offres__des-200-000-fcfa-2">{"Dès 127 500 FCFA"}</p>
+          <p className="offres__8-ecrans-simples-sur-mobile-1">{"Pour 1 à 5 écrans intermédiaires"}</p>
           <p className="offres__des-7-jours-ouvres-2">{"Dès 7 jours ouvrés*"}</p>
           <div className="offres__espace-9" aria-hidden="true" />
           <Link className="offres__bouton-6" to="/devis">
@@ -143,43 +144,22 @@ export default function Offres() {
       <div className="offres__section-2">
         <h2 className="offres__compris-avec-vos-maquettes-1">{"Compris avec vos maquettes."}</h2>
         <div className="offres__espace-17" aria-hidden="true" />
-        <div className="offres__bloc-1">
-          <div className="offres__ligne-comprise-1">
-            <img className="offres__icone-1" src={svgdb7d3fbf} alt="" aria-hidden="true" />
-            <div className="offres__bloc-2">
-              <p className="offres__livrable-1">{"Un prototype cliquable"}</p>
-            </div>
+        <div className="offres__inclus">
+          <div className="offres__inclus-liste">
+            <p className="offres__inclus-ligne"><img src={svgdb7d3fbf} alt="" aria-hidden="true" width="14" height="14" />{"Un prototype cliquable"}</p>
+            <p className="offres__inclus-ligne"><img src={svgdb7d3fbf} alt="" aria-hidden="true" width="14" height="14" />{"Un guide pour les développeurs"}</p>
+            <p className="offres__inclus-ligne"><img src={svgdb7d3fbf} alt="" aria-hidden="true" width="14" height="14" />{"Le fichier Figma source"}</p>
+            <p className="offres__inclus-ligne"><img src={svgdb7d3fbf} alt="" aria-hidden="true" width="14" height="14" />{"Un tour de retours, nos erreurs corrigées gratuitement"}</p>
           </div>
-          <div className="offres__ligne-comprise-2">
-            <img className="offres__icone-2" src={svgdb7d3fbf} alt="" aria-hidden="true" />
-            <div className="offres__bloc-3">
-              <p className="offres__livrable-2">{"Un guide pour les développeurs"}</p>
-              <p className="offres__detail-1">{"Couleurs, textes, composants. Créé pour vous si besoin : 200 000 FCFA."}</p>
-            </div>
-          </div>
-          <div className="offres__ligne-comprise-3">
-            <img className="offres__icone-3" src={svgdb7d3fbf} alt="" aria-hidden="true" />
-            <div className="offres__bloc-4">
-              <p className="offres__livrable-3">{"Le fichier Figma source"}</p>
-            </div>
-          </div>
-          <div className="offres__ligne-comprise-4">
-            <img className="offres__icone-4" src={svgdb7d3fbf} alt="" aria-hidden="true" />
-            <div className="offres__bloc-5">
-              <p className="offres__livrable-4">{"Un tour de retours"}</p>
-              <p className="offres__detail-2">{"Nos erreurs sont toujours corrigées gratuitement."}</p>
-            </div>
-          </div>
-          <div className="offres__ligne-comprise-5">
-            <img className="offres__icone-5" src={svgdb7d3fbf} alt="" aria-hidden="true" />
-            <div className="offres__bloc-6">
-              <p className="offres__livrable-5">{"Votre charte et votre logo"}</p>
-              <p className="offres__detail-3">{"Si vous n’en avez pas, nous les créons : charte 150 000, logo 100 000 FCFA."}</p>
-            </div>
+          <div className="offres__inclus-options">
+            <p className="offres__inclus-titre">{"En option, sur demande"}</p>
+            <p className="offres__option-ligne"><span>{"Charte graphique"}</span><strong>{"150 000 FCFA"}</strong></p>
+            <p className="offres__option-ligne"><span>{"Logo"}</span><strong>{"100 000 FCFA"}</strong></p>
+            <p className="offres__option-ligne"><span>{"Design system"}</span><strong>{"200 000 FCFA"}</strong></p>
           </div>
         </div>
         <div className="offres__espace-18" aria-hidden="true" />
-        <DetailCentre className="offres__detail-non-compris-1" titre="Ce qui n’est pas compris" contenu="Le développement, l’hébergement, le nom de domaine, les textes, les photos, la recherche et les tests. Logo, charte et design system : en option, si vous n’en avez pas. Un écran ajouté après validation a son propre devis." />
+        <DetailCentre className="offres__detail-non-compris-1" titre="Ce qui n’est pas compris" contenu="Le développement, l’hébergement, le nom de domaine, les textes, les photos, la recherche et les tests. Logo, charte et design system : en option, sur demande. Un écran ajouté après validation a son propre devis." />
       </div>
       <div className="offres__section-3">
         <h2 className="offres__deux-options-1">{"Deux options."}</h2>
@@ -198,8 +178,8 @@ export default function Offres() {
         <h2 className="offres__vos-questions-1">{"Vos questions."}</h2>
         <div className="offres__espace-19" aria-hidden="true" />
         <div className="offres__bloc-7">
-          <Accordeon className="offres__question-comment-le-prix-est-1" question="Comment le prix est-il calculé ?" reponse="Écran simple : 25 000 FCFA. Standard : 50 000. Complexe : 90 000. Chaque version dessinée, ordinateur ou mobile, compte comme un écran. Options : logo 100 000, charte 150 000, design system 200 000. Délai urgent : + 20 %." />
-          <Accordeon className="offres__question-quand-le-prix-devie-1" question="Quand le prix devient-il ferme ?" reponse="Quand vous validez la liste des écrans. Si un designer doit confirmer un point, le prix devient ferme après votre accord." />
+          <Accordeon className="offres__question-comment-le-prix-est-1" question="Comment le prix est-il calculé ?" reponse="Vous voyez d’abord une fourchette (± 15 %). Écran simple : 25 000 FCFA. Intermédiaire : 50 000. Complexe : 90 000. Seulement si vous demandez leur création : logo 100 000, charte 150 000, design system 200 000. Délai urgent : + 20 %." />
+          <Accordeon className="offres__question-quand-le-prix-devie-1" question="Quand le prix devient-il ferme ?" reponse="Vous recevez d’abord une estimation. Le prix devient ferme quand vous validez la liste des écrans. Si un designer doit confirmer un point, le prix devient ferme après votre accord." />
           <Accordeon className="offres__question-et-apres-le-tour-de-1" question="Et après le tour de retours ?" reponse="Le travail en plus coûte 40 000 FCFA par jour. La correction de nos erreurs reste gratuite." />
         </div>
         <div className="offres__espace-20" aria-hidden="true" />

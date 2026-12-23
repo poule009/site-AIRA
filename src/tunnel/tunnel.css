@@ -193,3 +193,8 @@
 .tn-panneau--ok .tn-lien--centre + .tn-lien--centre { margin-top:0; }
 
 
+
+.tn-champ--site { margin:18px 0 0; }
+.tn-champ--site .tn-champ__libelle span { font-weight:400; color:#6e6470; }
+.tn-champ--site .tnb-saisie { width:100%; box-sizing:border-box; }
+html[data-theme="dark"] .tn-champ--site .tn-champ__libelle span { color:#bfb5c2; }

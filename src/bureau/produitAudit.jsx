@@ -19,7 +19,7 @@ function installer(racine, nav, { erreur }) {
   if (cartesAppareils.some((c) => !c) || cartesTaches.some((c) => !c)) return undefined
 
   let appareils = lire('audit.appareils', [])
-  let taches = lire('audit.taches', [])
+  let taches = lire('audit.taches', []).slice(0, 1) // une tâche par audit
   let capture = lire('audit.capture', null)
   const champLien = q(racine, 'input[name="audit.lien"]')
   const note = q(racine, '[class*="__note-a-la-main-1"]')
@@ -31,6 +31,7 @@ function installer(racine, nav, { erreur }) {
   const coche = (parent, classe) => { const p = document.createElement('p'); p.className = P + classe; p.textContent = '✓'; parent.appendChild(p) }
 
   const dessinerCartes = () => {
+    ecrire('audit.appareil-choisi', appareils.length === 2 ? 'deux' : appareils[0] === 'Ordinateur' ? 'ordinateur' : appareils[0] ? 'telephone' : '')
     cartesAppareils.forEach((carte, i) => {
       nettoyer(carte)
       const actif = appareils.includes(APPAREILS[i])
@@ -45,13 +46,13 @@ function installer(racine, nav, { erreur }) {
     })
   }
 
-  const rendreInteractif = (carte, nom, liste, maj) => {
+  const rendreInteractif = (carte, nom, liste, maj, unSeul = false) => {
     Object.assign(carte.style, { cursor: 'pointer', userSelect: 'none' })
-    carte.setAttribute('role', 'checkbox')
+    carte.setAttribute('role', unSeul ? 'radio' : 'checkbox')
     carte.setAttribute('tabindex', '0')
     const basculer = () => {
       const n = liste()
-      maj(n.includes(nom) ? n.filter((x) => x !== nom) : [...n, nom])
+      maj(n.includes(nom) ? n.filter((x) => x !== nom) : unSeul ? [nom] : [...n, nom])
       dessinerCartes()
       verifier()
     }
@@ -59,7 +60,7 @@ function installer(racine, nav, { erreur }) {
     on(carte, 'keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); basculer() } })
   }
   cartesAppareils.forEach((c, i) => rendreInteractif(c, APPAREILS[i], () => appareils, (v) => { appareils = v; ecrire('audit.appareils', v) }))
-  cartesTaches.forEach((c, i) => rendreInteractif(c, TACHES[i], () => taches, (v) => { taches = v; ecrire('audit.taches', v) }))
+  cartesTaches.forEach((c, i) => rendreInteractif(c, TACHES[i], () => taches, (v) => { taches = v; ecrire('audit.taches', v) }, true))
 
   // Capture d'écran : vrai sélecteur de fichier
   const zone = q(racine, '[class*="__bloc-7"]')

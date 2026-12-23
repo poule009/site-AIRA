@@ -101,7 +101,7 @@ export default function BureauAuditAuditProduitChoisi() {
                         <p className="bureauauditauditproduitchoisi__capture-d-ecran-ajoutee-1">{"Capture d’écran ajoutée"}</p>
                         <p className="bureauauditauditproduitchoisi__cliquez-ici-pour-choisir-des-1">{"capture-exemple.png · exemple de démonstration"}</p>
                       </div>
-                      <p className="bureauauditauditproduitchoisi__appareils-a-tester-1">{"Appareils à tester"}</p>
+                      <p className="bureauauditauditproduitchoisi__appareils-a-tester-1">{"Appareils à tester · les deux = 2 audits"}</p>
                       <div className="bureauauditauditproduitchoisi__bloc-8">
                         <div className="bureauauditauditproduitchoisi__carte-choix-1">
                           <p className="bureauauditauditproduitchoisi__telephone-1">{"Téléphone"}</p>
@@ -134,8 +134,8 @@ export default function BureauAuditAuditProduitChoisi() {
                           <p className="bureauauditauditproduitchoisi__etape-1-sur-2-2">{"Étape 1 sur 2"}</p>
                         </div>
                         <div className="bureauauditauditproduitchoisi__bloc-13">
-                          <p className="bureauauditauditproduitchoisi__quelle-tache-voulez-vous-qu--1">{"Quelles tâches voulez-vous vérifier ?"}</p>
-                          <p className="bureauauditauditproduitchoisi__plusieurs-choix-possibles-1">{"Plusieurs choix possibles."}</p>
+                          <p className="bureauauditauditproduitchoisi__quelle-tache-voulez-vous-qu--1">{"Quelle tâche voulez-vous vérifier ?"}</p>
+                          <p className="bureauauditauditproduitchoisi__plusieurs-choix-possibles-1">{"Une tâche par audit. Une autre ? Notez-la en détail."}</p>
                           <div className="bureauauditauditproduitchoisi__bloc-14">
                             <div className="bureauauditauditproduitchoisi__carte-choix-3">
                               <div className="bureauauditauditproduitchoisi__bloc-15">

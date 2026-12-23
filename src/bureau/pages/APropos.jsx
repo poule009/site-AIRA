@@ -275,7 +275,7 @@ export default function BureauAPropos() {
           <h2 className="bureauapropos__ce-qu-on-nous-demande-le-plu-1">{"Ce qu'on nous demande le "}<Sig>{"plus."}</Sig></h2>
           <div className="bureauapropos__cadre-48">
             <h2 className="bureauapropos__comment-le-prix-est-il-calcu-1">{"Comment le prix est-il calculé ?"}</h2>
-            <p className="bureauapropos__selon-ce-que-vous-demandez-a-1">{"Selon ce que vous demandez : à partir de 150 000 FCFA pour un site, 200 000 pour une application, et 25 000, 50 000 ou 90 000 FCFA par écran selon sa complexité. Le calculateur l'affiche avant vos coordonnées."}</p>
+            <p className="bureauapropos__selon-ce-que-vous-demandez-a-1">{"Selon ce que vous demandez : à partir de 63 750 FCFA pour un site, 127 500 pour une application, et 25 000, 50 000 ou 90 000 FCFA par écran selon sa complexité. Le calculateur l'affiche avant vos coordonnées."}</p>
           </div>
           <div className="bureauapropos__cadre-49">
             <h2 className="bureauapropos__quand-le-prix-devient-il-fer-1">{"Quand le prix devient-il ferme ?"}</h2>

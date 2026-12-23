@@ -154,7 +154,7 @@ export default function BureauDevisDevisChanger() {
                             <div className="bureaudevisdevischanger__bloc-16">
                               <p className="bureaudevisdevischanger__maquettes-de-site-1">{"Maquettes de site"}</p>
                               <img className="bureaudevisdevischanger__pointilles-2" src={svg3d83af37} alt="" aria-hidden="true" />
-                              <p className="bureaudevisdevischanger__des-150-000-1">{"Dès 150 000"}</p>
+                              <p className="bureaudevisdevischanger__des-150-000-1">{"Dès 63 750"}</p>
                             </div>
                             <div className="bureaudevisdevischanger__bloc-17">
                               <p className="bureaudevisdevischanger__maquettes-d-application-1">{"Maquettes d’application"}</p>

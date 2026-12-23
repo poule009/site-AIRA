@@ -7,7 +7,7 @@ import MenuBlanc from '../bureau/MenuBlanc.jsx'
 import { mesure } from '../bureau/mesure.js'
 import { ecrire, lire } from '../stockage.js'
 import { NavCtx } from './nav.jsx'
-import { ETATS, ETAT_DE_PAGE, TITRES } from './etats.jsx'
+import { ETATS, ETAT_DE_PAGE, TITRES, TEXTES_AUDIT } from './etats.jsx'
 import * as Ecrans from './Ecrans.jsx'
 import { A } from './nav.jsx'
 import './monespace.css'
@@ -17,7 +17,8 @@ const PAGES = Object.keys(TITRES)
 const cap = (k) => k[0].toUpperCase() + k.slice(1)
 
 function Aside({ etat, page }) {
-  const e = ETATS[etat] || ETATS.envoyee
+  const base = ETATS[etat] || ETATS.envoyee
+  const e = donnees().demande && donnees().demande.audit ? { ...base, texte: TEXTES_AUDIT[etat] || base.texte } : base
   const nouveau = page === 'nouveau'
   return (
     <aside className="me-aside">
@@ -29,16 +30,16 @@ function Aside({ etat, page }) {
           <>
             <A to="main" aria-current="true" className="me-demande me-demande--actif">
               <span className="me-demande__titre">{(donnees().demande || {}).prestation || 'Ma demande'}</span>
-              <span className="me-demande__sous">{donnees().demande ? donnees().demande.volume + ' écrans · ' + donnees().demande.complexite : 'Votre demande'}</span>
+              <span className="me-demande__sous">{!donnees().demande ? 'Votre demande' : donnees().demande.audit ? donnees().demande.appareil || 'Audit' : donnees().demande.volume + ' écrans · ' + donnees().demande.complexite}</span>
               <span className="me-pastille" style={{ background: e.bg, color: e.couleur }}>{e.icone}{e.texte}</span>
             </A>
-            <A to="mesDemandes" className="me-demande me-demande--fin">
+            {!donnees().demande && (<A to="mesDemandes" className="me-demande me-demande--fin">
               <span className="me-demande__titre">Audit UX express</span>
               <span className="me-demande__sous">Rapport remis le 12 décembre</span>
               <span className="me-pastille" style={{ background: '#e4f3ea', color: '#17613c' }}>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#17613c" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>Terminée
               </span>
-            </A>
+            </A>)}
           </>
         )}
         <A to="nouveau" className="me-nouvelle">

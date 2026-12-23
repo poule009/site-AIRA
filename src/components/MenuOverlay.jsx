@@ -13,7 +13,7 @@ export default function MenuOverlay({ onClose, demandes }) {
     <div className="menu" role="dialog" aria-modal="true" aria-label="Menu">
       <div className="menu__colonne">
         <div className="menu__haut">
-          <Link className="menu__marque" to="/" onClick={onClose}><Icone /></Link>
+          <Link className="menu__marque" to="/" onClick={onClose}><Icone taille={72} /></Link>
           <button className="menu__fermer" type="button" onClick={onClose} aria-label="Fermer le menu">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" /></svg>
           </button>

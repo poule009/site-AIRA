@@ -1,11 +1,11 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { useTunnel } from './TunnelContext.jsx'
+import { useTunnel, aCreer } from './TunnelContext.jsx'
 import { FeuilleCalcul, FeuilleEnvoi } from './Feuilles.jsx'
 import Compteur from './Compteur.jsx'
 import BarreTunnel from './BarreTunnel.jsx'
 import Besoin, { Vocaux } from './Besoin.jsx'
-import { BUDGETS, COMPLEXITES, DELAIS, NBSP, PRESTATIONS, VOLUMES, estimer, fcfa } from './estimation.js'
+import { BUDGETS, COMPLEXITES, DELAIS, NBSP, PRESTATIONS, VOLUMES, estimer, fcfa, DETAILS_DS } from './estimation.js'
 import { retourSur } from '../retour.js'
 
 // Ordre des écrans du mobile : l'étape 1 et l'étape 3 comptent chacune deux écrans.
@@ -83,13 +83,22 @@ function Existant({ titre, detail, valeur, onChange, note }) {
           <button type="button" aria-pressed={!valeur} className={!valeur ? 'est-actif' : ''} onClick={() => onChange(false)}>Non</button>
         </div>
       </div>
-      {!valeur && note && (
+      {valeur && note && (
         <div className="tnm-note">
           <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 13.5l.7-3L10.8 3l2.2 2.2-7.6 7.6z" fill="none" stroke="#b8174c" strokeWidth="1.5" strokeLinejoin="round" /></svg>
           <span>À concevoir par l’agence – inclus dans le périmètre</span>
         </div>
       )}
     </div>
+  )
+}
+
+function SiteActuel({ valeur, onChange }) {
+  return (
+    <label className="tn-champ tn-champ--site">
+      <span className="tn-champ__libelle">Adresse de votre site actuel <span>(facultatif)</span></span>
+      <input className="tn-champ__saisie" inputMode="url" placeholder="www.votre-site.sn" value={valeur} onChange={(e) => onChange(e.target.value)} />
+    </label>
   )
 }
 
@@ -120,7 +129,7 @@ export default function TunnelMobile({ page }) {
 
   const retour = () => (p.precedent ? navigate(p.precedent) : retourSur(navigate))
   const aide = () => navigate('/aide')
-  const suite = () => navigate(p.suivant)
+  const suite = () => navigate(page === 'prestation' && etat.prestation === 'audit' ? '/audit' : p.suivant)
   const commun = { page, onRetour: retour, onAide: aide }
 
   if (page === 'prestation') {
@@ -129,21 +138,22 @@ export default function TunnelMobile({ page }) {
         <div className="tnm-pile tnm-pile--large">
           {PRESTATIONS.map((x) => <Carte key={x.id} serif actif={etat.prestation === x.id} titre={x.nom} detail={x.detail} onClick={() => maj({ prestation: x.id })} />)}
         </div>
+        {etat.prestation === 'refonte' && <SiteActuel valeur={etat.lien} onChange={(v) => maj({ lien: v })} />}
       </Ecran>
     )
   }
 
   if (page === 'ampleur') {
     return (
-      <Ecran {...commun} titre="Ampleur du projet." pied={<Pied r={r} libelle="Continuer" onClick={suite} />}>
-        <p className="tnm-question">Combien d’écrans, à peu près ?</p>
+      <Ecran {...commun} titre={r.dsSeul ? 'Votre design system.' : 'Ampleur du projet.'} pied={<Pied r={r} libelle="Continuer" onClick={suite} />}>
+        <p className="tnm-question">{r.dsSeul ? 'Combien d’écrans doit-il couvrir ?' : 'Combien d’écrans, à peu près ?'}</p>
         <div className="tnm-grille">
           {VOLUMES.map((v) => <Choix key={v.id} actif={etat.volume === v.id} onClick={() => maj({ volume: v.id })}>{v.libelle} écrans</Choix>)}
         </div>
         <div style={{ height: 22 }} />
         <p className="tnm-question">Quelle complexité ?</p>
         <div className="tnm-pile">
-          {COMPLEXITES.map((c) => <Carte key={c.id} actif={etat.complexite === c.id} titre={c.nom} detail={c.detail} onClick={() => maj({ complexite: c.id })} />)}
+          {COMPLEXITES.map((c) => <Carte key={c.id} actif={etat.complexite === c.id} titre={c.nom} detail={r.dsSeul ? DETAILS_DS[c.id] : c.detail} onClick={() => maj({ complexite: c.id })} />)}
         </div>
       </Ecran>
     )
@@ -151,11 +161,11 @@ export default function TunnelMobile({ page }) {
 
   if (page === 'existant') {
     return (
-      <Ecran {...commun} titre="Qu’avez-vous déjà ?" sous="Trois réponses rapides pour savoir d’où l’on part." pied={<Pied r={r} libelle="Continuer" onClick={suite} />}>
+      <Ecran {...commun} titre="Que faut-il créer ?" sous="Répondez oui seulement si vous voulez que nous le fassions." pied={<Pied r={r} libelle="Continuer" onClick={suite} />}>
         <div className="tnm-pile tnm-pile--existant">
-          <Existant titre="Un logo" detail="Votre identité visuelle" valeur={etat.logo} onChange={(v) => maj({ logo: v })} />
-          <Existant titre="Une charte graphique" detail="Couleurs, typos, règles" valeur={etat.charte} onChange={(v) => maj({ charte: v })} note />
-          <Existant titre="Un design system" detail="Composants réutilisables" valeur={etat.designSystem} onChange={(v) => maj({ designSystem: v })} note />
+          <Existant titre="Un logo" detail="Votre identité visuelle · 100 000 FCFA" valeur={etat.creerLogo} onChange={(v) => maj({ creerLogo: v })} />
+          <Existant titre="Une charte graphique" detail="Couleurs, typos, règles · 150 000 FCFA" valeur={etat.creerCharte} onChange={(v) => maj({ creerCharte: v })} />
+          {!r.dsSeul && <Existant titre="Un design system" detail="Composants réutilisables · 200 000 FCFA" valeur={etat.creerDS} onChange={(v) => maj({ creerDS: v })} />}
         </div>
       </Ecran>
     )
@@ -187,8 +197,8 @@ export default function TunnelMobile({ page }) {
   }
 
   // estimation
-  const nature = `${r.prestation.nom} · ${r.volume.libelle} écrans · ${r.complexite.nom.toLowerCase()}`
-  const existant = [etat.logo ? 'Logo fourni' : 'Logo à créer', etat.charte ? 'charte fournie' : 'charte à créer', etat.designSystem ? 'design system fourni' : 'design system à créer'].join(' · ')
+  const nature = `${r.prestation.nom} · ${r.volume.libelle} écrans · ${r.complexite.nom.toLowerCase()}` + (etat.prestation === 'refonte' && etat.lien ? ` · ${etat.lien}` : '')
+  const existant = aCreer(etat) ? `À créer : ${aCreer(etat)}` : 'Rien à créer'
   const budgetDelai = `${r.budget.libelle} · ${r.delai.libelle.toLowerCase()}`
   return (
     <>
@@ -203,7 +213,7 @@ export default function TunnelMobile({ page }) {
         </div>
         <div style={{ height: 8 }} />
         <Ligne titre="Nature du projet" detail={nature} onClick={() => navigate('/devis')} />
-        <Ligne titre="Existant graphique" detail={existant} onClick={() => navigate('/devis/existant')} />
+        <Ligne titre="Créations en option" detail={existant} onClick={() => navigate('/devis/existant')} />
         <Ligne titre="Budget et délais" detail={budgetDelai} onClick={() => navigate('/devis/budget')} />
         <Ligne titre="Votre besoin" detail={etat.besoin || (vocaux.length ? 'Message vocal' : 'Non précisé')} onClick={() => navigate('/devis/besoin')} />
         <div className="tnm__vocaux"><Vocaux /></div>

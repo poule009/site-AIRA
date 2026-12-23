@@ -122,7 +122,7 @@ export default function BureauAuditAuditContactWhatsapp() {
                         </div>
                         <div className="bureauauditauditcontactwhatsapp__bloc-12">
                           <h2 className="bureauauditauditcontactwhatsapp__audit-ux-express-1">{"Audit UX express"}</h2>
-                          <p className="bureauauditauditcontactwhatsapp__taches-selectionnees-1">{"Tâches sélectionnées"}</p>
+                          <p className="bureauauditauditcontactwhatsapp__taches-selectionnees-1">{"Tâche sélectionnée"}</p>
                           <p className="bureauauditauditcontactwhatsapp__200-000-fcfa-5-jours-ouvres-1">{"200 000 FCFA · 5 jours ouvrés"}</p>
                           <img className="bureauauditauditcontactwhatsapp__dash-1" src={svg9ccf2ce0} alt="" aria-hidden="true" />
                           <Link className="bureauauditauditcontactwhatsapp__bloc-13" to="/audit/envoyee">

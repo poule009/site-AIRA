@@ -1,5 +1,5 @@
 import { MenuFixe } from './interactions.jsx'
-import { Route, Routes } from 'react-router-dom'
+import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import ConnWhatsapp from './espace/ConnWhatsapp.jsx'
 import ConnEmail from './espace/ConnEmail.jsx'
 import ConnCode from './espace/ConnCode.jsx'
@@ -16,11 +16,16 @@ const CodeDyn = connexionCode(ConnCode)
 const CodeIncorrectDyn = connexionCode(ConnCodeIncorrect)
 const CodeRenvoyeDyn = connexionCode(ConnCodeRenvoye)
 
+function Saisie() {
+  const { state } = useLocation()
+  return state?.canal === 'email' ? <Navigate to="/connexion/email" replace state={state} /> : <WhatsappDyn />
+}
+
 export default function ConnexionBureau() {
   return (
     <MenuFixe>
     <Routes>
-      <Route index element={<WhatsappDyn />} />
+      <Route index element={<Saisie />} />
       <Route path="email" element={<EmailDyn />} />
       <Route path="code" element={<CodeDyn />} />
       <Route path="code-incorrect" element={<CodeIncorrectDyn />} />

@@ -1,4 +1,5 @@
-import { Navigate, Route, Routes } from 'react-router-dom'
+import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
+import { useTarifAudit } from './tarifAudit.js'
 import { useBureau } from '../bureau/useBureau.jsx'
 import AuditBureau from '../bureau/AuditBureau.jsx'
 import { AuditProvider } from './AuditContext.jsx'
@@ -22,6 +23,7 @@ import CorrectionDemandee from './CorrectionDemandee.jsx'
 
 export default function AuditRoutes({ onMenu }) {
   const bureau = useBureau()
+  useTarifAudit(useLocation().pathname, bureau)
   if (bureau) return <AuditBureau />
   return (
     <AuditProvider>

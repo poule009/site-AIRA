@@ -4,12 +4,15 @@ import { ETAT_INITIAL, estimer } from './estimation.js'
 
 const Ctx = createContext(null)
 const CLE = 'tunnel'
+// Gardés tant que le site reste ouvert, pour ne pas les perdre en passant par le menu.
+let VOCAUX = []
 
 export function TunnelProvider({ children }) {
   const [etat, setEtat] = useState(() => ({ ...ETAT_INITIAL, ...(lire(CLE, {}) || {}), contact: { ...ETAT_INITIAL.contact, ...((lire(CLE, {}) || {}).contact || {}) } }))
   useEffect(() => { ecrire(CLE, etat) }, [etat])
   // Les vocaux restent en mémoire : ils sont trop lourds pour le stockage du navigateur.
-  const [vocaux, setVocaux] = useState([])
+  const [vocaux, setVocaux] = useState(() => VOCAUX)
+  useEffect(() => { VOCAUX = vocaux }, [vocaux])
   const ajouterVocal = useCallback((v) => setVocaux((l) => [...l, v]), [])
   const retirerVocal = useCallback((url) => { URL.revokeObjectURL(url); setVocaux((l) => l.filter((v) => v.url !== url)) }, [])
   const maj = useCallback((patch) => setEtat((e) => ({ ...e, ...(typeof patch === 'function' ? patch(e) : patch) })), [])
@@ -24,7 +27,7 @@ export const useTunnel = () => useContext(Ctx)
 // Les 4 étapes ; le mobile découpe l'étape 1 en deux écrans et l'étape 3 en deux écrans.
 export const ETAPES = [
   { n: 1, chemin: '/devis', titre: 'Nature du projet' },
-  { n: 2, chemin: '/devis/existant', titre: 'Votre existant graphique' },
+  { n: 2, chemin: '/devis/existant', titre: 'Créations en option' },
   { n: 3, chemin: '/devis/budget', titre: 'Budget, délais et contexte' },
   { n: 4, chemin: '/devis/estimation', titre: 'Récapitulatif' },
 ]
@@ -33,6 +36,8 @@ export const contactValide = (c) => {
   const joignable = c.canal === 'whatsapp' ? c.numero.replace(/\D/g, '').length >= 9 : /^\S+@\S+\.\S+$/.test(c.email)
   return c.prenom.trim().length > 0 && joignable
 }
+
+export const aCreer = (e) => [e.creerLogo && 'logo', e.creerCharte && 'charte', e.creerDS && e.prestation !== 'design-system' && 'design system'].filter(Boolean).join(', ')
 
 export function resumeTexte(e) {
   const r = estimer(e, 4)

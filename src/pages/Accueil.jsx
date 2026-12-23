@@ -72,7 +72,7 @@ export default function Accueil() {
         <div className="accueil__espace-6" aria-hidden="true" />
         <p className="accueil__vous-lancez-ou-refaites-un-s-1">{"Vous lancez ou refaites un site."}</p>
         <div className="accueil__espace-7" aria-hidden="true" />
-        <p className="accueil__des-150-000-fcfa-1">{"Dès 150 000 FCFA"}</p>
+        <p className="accueil__des-150-000-fcfa-1">{"Dès 63 750 FCFA"}</p>
         <p className="accueil__3-pages-simples-ordinateur-e-1">{"3 pages simples, ordinateur et mobile"}</p>
         <p className="accueil__des-6-jours-ouvres-1">{"Dès 6 jours ouvrés*"}</p>
         <div className="accueil__espace-8" aria-hidden="true" />
@@ -191,12 +191,12 @@ export default function Accueil() {
             <img className="accueil__icone-7" src={svgdb7d3fbf} alt="" aria-hidden="true" />
             <div className="accueil__bloc-8">
               <p className="accueil__livrable-5">{"Votre charte et votre logo"}</p>
-              <p className="accueil__detail-3">{"Si vous n’en avez pas, nous les créons : charte 150 000, logo 100 000 FCFA."}</p>
+              <p className="accueil__detail-3">{"Sur demande : charte 150 000, logo 100 000 FCFA."}</p>
             </div>
           </div>
         </div>
         <div className="accueil__espace-22" aria-hidden="true" />
-        <DetailCentre className="accueil__detail-non-compris-1" titre="Ce qui n’est pas compris" contenu="Le développement, l’hébergement, le nom de domaine, les textes, les photos, la recherche et les tests. Logo, charte et design system : en option, si vous n’en avez pas. Un écran ajouté après validation a son propre devis." />
+        <DetailCentre className="accueil__detail-non-compris-1" titre="Ce qui n’est pas compris" contenu="Le développement, l’hébergement, le nom de domaine, les textes, les photos, la recherche et les tests. Logo, charte et design system : en option, sur demande. Un écran ajouté après validation a son propre devis." />
       </div>
       <div className="accueil__section-6">
         <h2 className="accueil__de-votre-idee-a-la-decision-1">{"De votre idée à la décision."}</h2>

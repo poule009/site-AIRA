@@ -1432,3 +1432,14 @@
   color:var(--neutres-texte-secondaire);
   white-space:nowrap;
 }
+
+.offres__bandeau-note { margin: 12px 0 0; font-size: 13px; text-align: center; color: #6e6470; }
+.offres__inclus { width: 100%; box-sizing: border-box; text-align: left; color: #1c1220; background: #fff; border: 1px solid #e6e0d8; border-radius: 22px; overflow: hidden; }
+.offres__inclus-liste { padding: 4px 20px; }
+.offres__inclus-ligne { display: flex; align-items: center; gap: 12px; margin: 0; padding: 15px 0; border-bottom: 1px solid #e6e0d8; font-weight: 600; font-size: 15px; }
+.offres__inclus-ligne:last-child { border-bottom: 0; }
+.offres__inclus-ligne img { flex: none; }
+.offres__inclus-options { background: #f2f2f7; padding: 16px 20px; }
+.offres__inclus-titre { margin: 0 0 6px; font-size: 13px; color: #6e6470; }
+.offres__option-ligne { display: flex; justify-content: space-between; gap: 12px; margin: 0; padding: 5px 0; font-size: 14px; }
+.offres__option-ligne strong { font-weight: 600; white-space: nowrap; }

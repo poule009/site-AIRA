@@ -161,7 +161,7 @@ export default function BureauDevisAideApp() {
                             <div className="bureaudevisaideapp__bloc-18">
                               <p className="bureaudevisaideapp__maquettes-de-site-1">{"Maquettes de site"}</p>
                               <img className="bureaudevisaideapp__pointilles-2" src={svg3d83af37} alt="" aria-hidden="true" />
-                              <p className="bureaudevisaideapp__des-150-000-1">{"Dès 150 000"}</p>
+                              <p className="bureaudevisaideapp__des-150-000-1">{"Dès 63 750"}</p>
                             </div>
                             <div className="bureaudevisaideapp__bloc-19">
                               <p className="bureaudevisaideapp__maquettes-d-application-1">{"Maquettes d’application"}</p>

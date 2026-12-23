@@ -366,13 +366,13 @@ export default function BureauAccueil() {
         </Link>
         <div className="bureauaccueil__carte-des-offres-1">
           <h2 className="bureauaccueil__maquettes-de-site-1">{"Maquettes de site"}</h2>
-          <p className="bureauaccueil__des-150-000-fcfa-1">{"dès 150 000 FCFA"}</p>
+          <p className="bureauaccueil__des-150-000-fcfa-1">{"dès 63 750 FCFA"}</p>
           <img className="bureauaccueil__pointilles-1" src={svg222911d9} alt="" aria-hidden="true" />
-          <p className="bureauaccueil__vous-lancez-ou-refaites-un-s-1">{"Vous lancez ou refaites un site · 3 pages simples, ordinateur et mobile"}</p>
+          <p className="bureauaccueil__vous-lancez-ou-refaites-un-s-1">{"Vous lancez ou refaites un site · 1 à 5 écrans simples"}</p>
           <h2 className="bureauaccueil__maquettes-d-application-1">{"Maquettes d'application"}</h2>
-          <p className="bureauaccueil__des-200-000-fcfa-1">{"dès 200 000 FCFA"}</p>
+          <p className="bureauaccueil__des-200-000-fcfa-1">{"dès 127 500 FCFA"}</p>
           <img className="bureauaccueil__pointilles-2" src={svgff7dd3df} alt="" aria-hidden="true" />
-          <p className="bureauaccueil__vos-developpeurs-attendent-l-1">{"Vos développeurs attendent les écrans · 8 écrans simples sur mobile"}</p>
+          <p className="bureauaccueil__vos-developpeurs-attendent-l-1">{"Vos développeurs attendent les écrans · 1 à 5 écrans intermédiaires"}</p>
           <h2 className="bureauaccueil__audit-ux-express-1">{"Audit UX express"}</h2>
           <p className="bureauaccueil__200-000-fcfa-1">{"200 000 FCFA"}</p>
           <img className="bureauaccueil__pointilles-3" src={svg9925904c} alt="" aria-hidden="true" />
@@ -405,14 +405,14 @@ export default function BureauAccueil() {
           <p className="bureauaccueil__aira-dakar-1">{"AIRA · Dakar"}</p>
           <div className="bureauaccueil__filet-7" />
           <p className="bureauaccueil__maquettes-de-site-2">{"Maquettes de site"}</p>
-          <p className="bureauaccueil__150-000-1">{"150 000"}</p>
-          <p className="bureauaccueil__3-pages-simples-1">{"3 pages simples"}</p>
+          <p className="bureauaccueil__150-000-1">{"75 000"}</p>
+          <p className="bureauaccueil__3-pages-simples-1">{"3 écrans simples"}</p>
           <p className="bureauaccueil__inclus-1">{"inclus"}</p>
           <p className="bureauaccueil__ordinateur-et-mobile-1">{"Ordinateur et mobile"}</p>
           <p className="bureauaccueil__inclus-2">{"inclus"}</p>
           <img className="bureauaccueil__pointilles-4" src={svg0a6a6571} alt="" aria-hidden="true" />
           <p className="bureauaccueil__total-prix-fixe-1">{"Total · prix fixe"}</p>
-          <p className="bureauaccueil__150-000-fcfa-1">{"150 000 FCFA"}</p>
+          <p className="bureauaccueil__150-000-fcfa-1">{"75 000 FCFA"}</p>
         </div>
         <div className="bureauaccueil__objet-3-session-de-test-1">
           <p className="bureauaccueil__session-de-test-5-utilisateu-1">{"Session de test · 5 utilisateurs"}</p>

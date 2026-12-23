@@ -164,7 +164,7 @@ export default function BureauDevisAideSiteVocal() {
                             <div className="bureaudevisaidesitevocal__bloc-18">
                               <p className="bureaudevisaidesitevocal__maquettes-de-site-1">{"Maquettes de site"}</p>
                               <img className="bureaudevisaidesitevocal__pointilles-2" src={svg3d83af37} alt="" aria-hidden="true" />
-                              <p className="bureaudevisaidesitevocal__des-150-000-1">{"Dès 150 000"}</p>
+                              <p className="bureaudevisaidesitevocal__des-150-000-1">{"Dès 63 750"}</p>
                             </div>
                             <div className="bureaudevisaidesitevocal__bloc-19">
                               <p className="bureaudevisaidesitevocal__maquettes-d-application-1">{"Maquettes d’application"}</p>

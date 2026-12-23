@@ -23,12 +23,10 @@ function useEnTeteTeinte(couleur) {
     if (!entete) return undefined
     const teindre = () => { entete.style.background = window.scrollY < 8 ? couleur : '' }
     teindre()
-    entete.style.transition = 'background-color .25s ease'
     window.addEventListener('scroll', teindre, { passive: true })
     return () => {
       window.removeEventListener('scroll', teindre)
       entete.style.background = ''
-      entete.style.transition = ''
     }
   }, [couleur])
 }
@@ -131,15 +129,16 @@ export default function EtudeCas({ cle }) {
       </div>
 
       <nav className="cas__suite" aria-label="Autres projets">
-        <p>Projet suivant</p>
-        <Link className="cas__suivant" to={'/travaux/' + apres.slug}>
-          <strong>{apres.nom}</strong>
-          <span style={{ background: apres.teinte }}><img src={apres.hero[0][0]} alt="" /></span>
-        </Link>
         <div>
-          <Link to={'/travaux/' + avant.slug}>Précédent</Link>
-          <Link to="/travaux">Tous les travaux</Link>
+          {[['Précédent', avant], ['Suivant', apres]].map(([sens, p]) => (
+            <Link key={sens} to={'/travaux/' + p.slug}>
+              <span style={{ background: p.teinte }}><img src={p.hero[0][0]} alt="" /></span>
+              <small>{sens}</small>
+              <strong>{p.nom}</strong>
+            </Link>
+          ))}
         </div>
+        <Link className="cas__tous" to="/travaux">Tous les travaux</Link>
       </nav>
     </main>
   )

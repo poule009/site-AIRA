@@ -1,4 +1,9 @@
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
+import { urlWhatsApp } from '../devis/whatsapp.js'
+import imgEcran from '../assets/img/4ddebf7fe3.webp'
+import svgCoche from '../assets/svg/icone-db7d3fbf.svg'
+import '../pages/Offres.css'
+import '../components/Footer.css'
 import Bouton from '../devis/Bouton.jsx'
 import HeaderAudit from './HeaderAudit.jsx'
 import DetailCentre from '../components/DetailCentre.jsx'
@@ -28,8 +33,13 @@ export default function OffreAudit({ onMenu }) {
         <div className="offreaudit__espace-2" aria-hidden="true" />
         <p className="offreaudit__nous-examinons-une-action-de-1">{"Nous examinons une action de votre produit et vous disons quoi corriger en premier."}</p>
         <div className="offreaudit__espace-3" aria-hidden="true" />
-        <Bouton className="offreaudit__bouton-demander-cet-audit-1" onClick={demander}>Demander cet audit</Bouton>
-        <div className="offreaudit__espace-4" aria-hidden="true" />
+        <div className="offres__illustration-audit-1">
+          <img className="offres__ecran-ker-panier-1" src={imgEcran} alt="Exemple d’écran annoté" />
+          <div className="offres__repere-1-1"><p className="offres__1-1">{"1"}</p></div>
+          <div className="offres__repere-2-1"><p className="offres__2-1">{"2"}</p></div>
+          <div className="offres__note-1-1"><p className="offres__point-1-1">{"Point 1"}</p><p className="offres__a-corriger-d-abord-1">{"À corriger d’abord"}</p></div>
+          <div className="offres__note-2-1"><p className="offres__point-2-1">{"Point 2"}</p><p className="offres__a-corriger-ensuite-1">{"À corriger ensuite"}</p></div>
+        </div>
         <button className="offreaudit__lien-voir-un-exemple-de-rapp-1" type="button" onClick={exemple}>
           <p className="offreaudit__voir-un-exemple-de-rapport-1">{"Voir un exemple de rapport"}</p>
         </button>
@@ -39,20 +49,14 @@ export default function OffreAudit({ onMenu }) {
       </div>
       <div className="offreaudit__section-2">
         <h2 className="offreaudit__combien-ca-coute-1">{"Combien ça coûte ?"}</h2>
-        <div className="offreaudit__espace-5" aria-hidden="true" />
-        <p className="offreaudit__200-000-fcfa-1">{"200 000 FCFA"}</p>
-        <div className="offreaudit__espace-6" aria-hidden="true" />
-        <p className="offreaudit__pour-verifier-une-seule-tach-1">{"pour vérifier une seule tâche sur votre site ou votre application, comme s’inscrire, payer ou commander."}</p>
-        <div className="offreaudit__espace-7" aria-hidden="true" />
-        <div className="offreaudit__conditions-1">
-          <p className="offreaudit__jusqu-a-8-ecrans-pages-verif-1">{"Jusqu’à 8 écrans (pages) vérifiés"}</p>
-          <p className="offreaudit__sur-telephone-ou-sur-ordinat-1">{"Sur téléphone ou sur ordinateur"}</p>
-          <p className="offreaudit__rapport-en-5-jours-ouvres-1">{"Rapport en 5 jours ouvrés*"}</p>
-          <p className="offreaudit__les-5-jours-commencent-quand-1">{"*Les 5 jours commencent quand vous avez accepté le devis, payé la première moitié et donné les accès nécessaires."}</p>
-          <p className="offreaudit__confirmation-24-h-1">{"Nous confirmons sous 24 h ouvrées que votre tâche est faisable, au même prix."}</p>
+        <p className="offreaudit__prix">{"200 000"}<span>{" FCFA"}</span></p>
+        <p className="offreaudit__prix-phrase">{"Une tâche de votre produit, vérifiée."}</p>
+        <div className="offreaudit__chiffres">
+          <p><strong>{"8"}</strong>{"écrans maximum"}</p>
+          <p><strong>{"5"}</strong>{"jours ouvrés*"}</p>
+          <p><strong>{"2"}</strong>{"paiements égaux"}</p>
         </div>
-        <div className="offreaudit__espace-8" aria-hidden="true" />
-        <p className="offreaudit__pour-les-agences-tech-sans-d-1">{"Pour les agences tech sans designer à temps plein."}</p>
+        <DetailCentre className="offreaudit__conditions" titre="Les conditions" contenu="Une tâche, comme s’inscrire, payer ou commander, sur téléphone ou sur ordinateur. Les deux appareils comptent pour 2 audits : 400 000 FCFA, 8 jours ouvrés. *Les 5 jours commencent après votre accord, le premier paiement de 100 000 FCFA et les accès. Faisabilité confirmée sous 24 h ouvrées. Pensé pour les agences tech sans designer à temps plein." />
       </div>
       <div className="offreaudit__vague-de-section-2">
         <img className="offreaudit__vector-2" src={svg0019d0b8} alt="" aria-hidden="true" />
@@ -60,54 +64,11 @@ export default function OffreAudit({ onMenu }) {
       <div className="offreaudit__section-3">
         <h2 className="offreaudit__vous-recevez-1">{"Vous recevez."}</h2>
         <div className="offreaudit__espace-9" aria-hidden="true" />
-        <div className="offreaudit__liste-1">
-          <div className="offreaudit__element-les-points-forts-1">
-            <div className="offreaudit__ligne-1">
-              <p className="offreaudit__x-1">{"✓"}</p>
-              <div className="offreaudit__texte-1">
-                <p className="offreaudit__les-points-forts-1">{"Les points forts"}</p>
-              </div>
-            </div>
-            <div className="offreaudit__filet-1" />
-          </div>
-          <div className="offreaudit__element-les-problemes-par-pr-1">
-            <div className="offreaudit__ligne-2">
-              <p className="offreaudit__x-2">{"✓"}</p>
-              <div className="offreaudit__texte-2">
-                <p className="offreaudit__les-problemes-par-priorite-1">{"Les problèmes par priorité"}</p>
-              </div>
-            </div>
-            <div className="offreaudit__filet-2" />
-          </div>
-          <div className="offreaudit__element-des-captures-annotee-1">
-            <div className="offreaudit__ligne-3">
-              <p className="offreaudit__x-3">{"✓"}</p>
-              <div className="offreaudit__texte-3">
-                <p className="offreaudit__des-captures-annotees-1">{"Des captures annotées"}</p>
-                <p className="offreaudit__avec-la-gene-et-la-correctio-1">{"Avec la gêne et la correction conseillée"}</p>
-              </div>
-            </div>
-            <div className="offreaudit__filet-3" />
-          </div>
-          <div className="offreaudit__element-une-proposition-apre-1">
-            <div className="offreaudit__ligne-4">
-              <p className="offreaudit__x-4">{"✓"}</p>
-              <div className="offreaudit__texte-4">
-                <p className="offreaudit__une-proposition-apres-1">{"Une proposition « après »"}</p>
-                <p className="offreaudit__pour-le-probleme-principal-1">{"Pour le problème principal"}</p>
-              </div>
-            </div>
-            <div className="offreaudit__filet-4" />
-          </div>
-          <div className="offreaudit__element-un-suivi-1">
-            <div className="offreaudit__ligne-5">
-              <p className="offreaudit__x-5">{"✓"}</p>
-              <div className="offreaudit__texte-5">
-                <p className="offreaudit__un-suivi-1">{"Un suivi"}</p>
-                <p className="offreaudit__1-vocal-et-1-serie-de-questi-1">{"1 vocal et 1 série de questions sous 7 jours"}</p>
-              </div>
-            </div>
-            <div className="offreaudit__filet-5" />
+        <div className="offres__inclus">
+          <div className="offres__inclus-liste">
+            {[["Les points forts"], ["Les problèmes par priorité"], ["Des captures annotées", "Avec la gêne et la correction conseillée"], ["Une proposition « après »", "Pour le problème principal"], ["Un suivi", "1 vocal et 1 série de questions sous 7 jours"]].map(([t, d]) => (
+              <p className="offres__inclus-ligne" key={t}><img src={svgCoche} alt="" aria-hidden="true" width="14" height="14" /><span>{t}{d && <small className="offreaudit__precision">{d}</small>}</span></p>
+            ))}
           </div>
         </div>
         <div className="offreaudit__espace-10" aria-hidden="true" />
@@ -137,16 +98,20 @@ export default function OffreAudit({ onMenu }) {
         <img className="offreaudit__trait-en-vague-2" src={svg16ab9062} alt="" aria-hidden="true" />
         <div className="offreaudit__espace-12" aria-hidden="true" />
         <Bouton className="offreaudit__bouton-demander-cet-audit-2" blanc onClick={demander}>Demander cet audit</Bouton>
-        <div className="offreaudit__espace-13" aria-hidden="true" />
+        <a className="footer__bouton-2 offreaudit__whatsapp" href={urlWhatsApp("Bonjour, je voudrais en savoir plus sur l’audit UX.")} target="_blank" rel="noopener noreferrer">
+          <span className="footer__bouton-3">{"Écrire sur WhatsApp"}</span>
+        </a>
         <span className="offreaudit__aira-1">{"AIRA"}</span>
-        <div className="offreaudit__espace-14" aria-hidden="true" />
         <p className="offreaudit__design-ui-et-ux-a-dakar-1">{"Design UI et UX à Dakar"}</p>
+        <div className="offreaudit__liens">
+          <Link to="/offres">{"Offres"}</Link><Link to="/travaux">{"Travaux"}</Link><Link to="/a-propos">{"À propos"}</Link>
+        </div>
       </div>
       <div className="offreaudit__barre-fixe-1">
         <p className="offreaudit__rappel-de-prix-1">{"200 000 FCFA · rapport en 5 jours ouvrés"}</p>
-        <div className="offreaudit__bouton-continuer-1">
-          <p className="offreaudit__bouton-1">{"Demander cet audit"}</p>
-        </div>
+        <button className="offreaudit__bouton-continuer-1" type="button" onClick={demander}>
+          <span className="offreaudit__bouton-1">{"Demander cet audit"}</span>
+        </button>
       </div>
     </main>
   )

@@ -1,0 +1,1 @@
+import{e as r,l as a}from"./index-DZha6SHe.js";async function s(e,n){return r("demandes",[...a("demandes",[]),{type:e,recue:new Date().toISOString(),...n}]),{ok:!1,raison:"non-configure"}}export{s as e};

@@ -1,130 +1,68 @@
-.auditenvoyee__racine {
-  width:100%;
-  min-height:100vh;
-  min-height:100dvh;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  background:var(--neutres-surface);
-}
+.auditenvoyee__racine{width:100%;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--neutres-surface)}
+.auditenvoyee__contenu{flex:1;display:flex;flex-direction:column}
+.auditenvoyee__fete{flex:1 0 auto;min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 24px;overflow-x:clip;color:var(--neutres-encre);text-align:center}
+.auditenvoyee__centre{position:relative;width:112px;height:112px;margin-bottom:28px}
+.auditenvoyee__coche{position:relative;width:112px;height:112px;border-radius:50%;background:var(--neutres-encre);fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;padding:26px;box-sizing:border-box;display:block}
+.auditenvoyee__coche path{stroke-dasharray:1;stroke-dashoffset:0}
+.auditenvoyee__confettis{position:absolute;left:50%;top:50%}
+.auditenvoyee__confettis i{position:absolute;left:-4px;top:-6px;width:8px;height:13px;border-radius:2px;background:var(--c);transform:translate(var(--dx),var(--dy)) rotate(var(--r))}
+.auditenvoyee__confettis i:nth-child(3n){width:9px;height:9px;border-radius:50%}
+.auditenvoyee__titre{font-family:var(--font-serif);font-weight:400;font-size:38px;line-height:46px;margin:0;overflow-wrap:anywhere}
+.auditenvoyee__vague{width:180px;height:15px;margin-top:10px;fill:none;stroke:var(--marque-rose);stroke-width:3;stroke-linecap:round}
+.auditenvoyee__vague path{stroke-dasharray:1;stroke-dashoffset:0}
+.auditenvoyee__suite{width:100%;max-width:390px;margin:0 auto;box-sizing:border-box;display:flex;flex-direction:column;padding:28px 24px calc(20px + env(safe-area-inset-bottom))}
+.auditenvoyee__etapes{list-style:none;margin:0 0 24px;padding:0;font-family:var(--font-sans)}
+.auditenvoyee__etapes li{position:relative;padding:0 0 18px 40px;display:flex;flex-direction:column}
+.auditenvoyee__etapes li:last-child{padding-bottom:0}
+.auditenvoyee__etapes li::before{content:'';position:absolute;left:0;top:1px;width:22px;height:22px;box-sizing:border-box;border-radius:50%;border:2px solid var(--neutres-bordure);background:#fff}
+.auditenvoyee__etapes li:not(:last-child)::after{content:'';position:absolute;left:10px;top:27px;bottom:3px;width:2px;background:var(--neutres-bordure)}
+.auditenvoyee__etapes li.est-faite::before{border-color:var(--marque-rose);background:var(--marque-rose) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
+.auditenvoyee__etapes li.est-faite::after{background:var(--marque-rose)}
+.auditenvoyee__etapes li.est-en-cours::before{border:7px solid var(--marque-rose)}
+.auditenvoyee__etapes b{font-size:16px;line-height:24px;font-weight:600;color:var(--neutres-encre)}
+.auditenvoyee__etapes span{font-size:14px;line-height:20px;color:var(--neutres-texte-secondaire)}
+.auditenvoyee__bouton{width:100%;height:56px}
+.auditenvoyee__simulation{align-self:center;margin-top:6px;height:44px;background:none;border:0;font:600 14px var(--font-sans);color:var(--neutres-texte-secondaire);text-decoration:underline}
 
-.auditenvoyee__section-1 {
-  width:100%;
-  display:flex;
-  flex-direction:column;
-  padding:48px 24px 40px 24px;
-  align-items:center;
-  background:var(--neutres-surface);
+@media (prefers-reduced-motion:no-preference){
+  .auditenvoyee__coche{animation:ae-pop .6s cubic-bezier(.34,1.56,.64,1) .2s both}
+  .auditenvoyee__coche path{animation:ae-trace .45s ease-out .6s both}
+  .auditenvoyee__vague path{animation:ae-trace .8s ease-out .85s both}
+  .auditenvoyee__confettis i{animation:ae-salve 1.5s cubic-bezier(.15,.75,.3,1) .5s both}
+  .auditenvoyee__titre{animation:ae-monte .5s ease-out .55s both}
+  .auditenvoyee__etapes li{animation:ae-monte .45s ease-out both}
+  .auditenvoyee__etapes li:nth-child(1){animation-delay:.9s}
+  .auditenvoyee__etapes li:nth-child(2){animation-delay:1.05s}
+  .auditenvoyee__etapes li:nth-child(3){animation-delay:1.2s}
+  .auditenvoyee__bouton{animation:ae-monte .45s ease-out 1.3s backwards}
 }
+@keyframes ae-pop{from{transform:scale(0)}}
+@keyframes ae-trace{from{stroke-dashoffset:1;opacity:0}1%{opacity:1}to{stroke-dashoffset:0}}
+@keyframes ae-salve{0%{opacity:0;transform:translate(0,0) scale(.3)}8%{opacity:1}100%{opacity:1;transform:translate(var(--dx),var(--dy)) rotate(var(--r))}}
+@keyframes ae-monte{from{opacity:0;transform:translateY(14px)}}
 
-.auditenvoyee__coche-1 {
-  width:96px;
-  max-width:100%;
-  height:96px;
-  display:flex;
-  flex-direction:row;
-  justify-content:center;
-  align-items:center;
-  background:var(--neutres-encre);
-  border-radius:999px;
-}
+/* Ordinateur : sous le menu blanc fixe, la fête à gauche et les étapes à droite */
+.auditenvoyee__racine--bureau{box-sizing:border-box;padding-top:min(86px,5.97vw)}
+.auditenvoyee__racine--bureau .auditenvoyee__contenu{width:100%;max-width:1080px;margin:0 auto;flex-direction:row;align-items:center;justify-content:center;gap:64px;padding:32px 40px;box-sizing:border-box}
+.auditenvoyee__racine--bureau .auditenvoyee__fete{flex:1;min-height:520px}
+.auditenvoyee__racine--bureau .auditenvoyee__confettis{transform:scale(1.25)}
+.auditenvoyee__racine--bureau .auditenvoyee__titre{font-size:46px;line-height:56px}
+.auditenvoyee__racine--bureau .auditenvoyee__suite{flex:0 0 420px;max-width:420px;margin:0;padding:0}
 
-.auditenvoyee__icone-1 {
-  overflow:hidden;
-  width:48px;
-  height:48px;
-  flex-shrink:0;
-  display:block;
-}
+/* Mode sombre */
+html[data-theme="dark"] .auditenvoyee__fete,html[data-theme="dark"] .auditenvoyee__etapes b{color:#fff}
+html[data-theme="dark"] .auditenvoyee__etapes span,html[data-theme="dark"] .auditenvoyee__simulation{color:#bfb5c2}
+html[data-theme="dark"] .auditenvoyee__coche{background:#fff;stroke:#1c1220}
+html[data-theme="dark"] .auditenvoyee__etapes li:not(.est-faite):not(.est-en-cours)::before{background:#1c1220}
 
-.auditenvoyee__espace-1 {
-  height:28px;
-  flex-shrink:0;
-}
+.auditenvoyee__liens{display:flex;flex-wrap:wrap;justify-content:center;column-gap:20px}
+.auditenvoyee__etapes span{overflow-wrap:anywhere}
 
-.auditenvoyee__demande-envoyee-1 {
-  align-self:stretch;
-  font-family:var(--font-serif);
-  font-size:36px;
-  font-weight:400;
-  line-height:43px;
-  text-align:center;
-  color:var(--neutres-encre);
-}
-
-.auditenvoyee__trait-en-vague-1 {
-  overflow:hidden;
-  width:180px;
-  height:15px;
-  flex-shrink:0;
-  display:block;
-}
-
-.auditenvoyee__espace-2 {
-  height:24px;
-  flex-shrink:0;
-}
-
-.auditenvoyee__votre-devis-arrive-sous-24-h-1 {
-  align-self:stretch;
-  font-family:var(--font-sans);
-  font-size:17px;
-  font-weight:400;
-  line-height:26px;
-  text-align:center;
-  color:var(--neutres-encre);
-}
-
-.auditenvoyee__espace-3 {
-  height:12px;
-  flex-shrink:0;
-}
-
-.auditenvoyee__vous-n-avez-rien-a-payer-ava-1 {
-  align-self:stretch;
-  font-family:var(--font-sans);
-  font-size:17px;
-  font-weight:400;
-  line-height:26px;
-  text-align:center;
-  color:var(--neutres-texte-secondaire);
-}
-
-.auditenvoyee__espace-4 {
-  height:40px;
-  flex-shrink:0;
-}
-
-.auditenvoyee__bouton-retour-a-l-offre-1 {
-  width:342px;
-  max-width:100%;
-  height:56px;
-}
-
-.auditenvoyee__espace-5 {
-  height:12px;
-  flex-shrink:0;
-}
-
-.auditenvoyee__simulation-1 {
-  width:342px;
-  max-width:100%;
-  height:48px;
-  display:flex;
-  flex-direction:row;
-  justify-content:center;
-  align-items:center;
-  background:var(--neutres-surface);
-  border-radius:999px;
-  box-shadow:inset 0 0 0 1px var(--neutres-texte-secondaire);
-}
-
-.auditenvoyee__test-voir-le-devis-1 {
-  font-family:var(--font-sans);
-  font-size:14px;
-  font-weight:600;
-  line-height:20px;
-  text-align:center;
-  color:var(--neutres-encre);
-  white-space:nowrap;
-}
+/* Devis : la confirmation prend tout l'écran à la place de la fenêtre des coordonnées */
+.confirmation-plein{position:fixed;inset:0;z-index:2000;overflow-y:auto;background:var(--neutres-surface)}
+.confirmation-plein .auditenvoyee__racine{padding-top:0}
+.confirmation-plein__haut{display:flex;justify-content:space-between;align-items:center;padding:12px 24px}
+.confirmation-plein__haut a{display:flex}
+.confirmation-plein__fermer{width:48px;height:48px;border:0;border-radius:50%;background:var(--neutres-encre);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+html[data-theme="dark"] .confirmation-plein{background:#1c1220}
+html[data-theme="dark"] .confirmation-plein__fermer{background:#fff;color:#1c1220}

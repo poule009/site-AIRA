@@ -102,7 +102,7 @@ export default function BureauAuditAuditProduitErreur() {
                         <p className="bureauauditauditproduiterreur__ajouter-des-captures-d-ecran-1">{"Ajouter des captures d’écran"}</p>
                         <Link className="bureauauditauditproduiterreur__cliquez-ici-pour-choisir-des-1" to="/audit/produit/choisi">{"Cliquez ici pour choisir des images"}</Link>
                       </div>
-                      <p className="bureauauditauditproduiterreur__appareils-a-tester-1">{"Appareils à tester"}</p>
+                      <p className="bureauauditauditproduiterreur__appareils-a-tester-1">{"Appareils à tester · les deux = 2 audits"}</p>
                       <div className="bureauauditauditproduiterreur__bloc-9">
                         <div className="bureauauditauditproduiterreur__carte-choix-1">
                           <p className="bureauauditauditproduiterreur__telephone-1">{"Téléphone"}</p>
@@ -133,8 +133,8 @@ export default function BureauAuditAuditProduitErreur() {
                           <p className="bureauauditauditproduiterreur__etape-1-sur-2-2">{"Étape 1 sur 2"}</p>
                         </div>
                         <div className="bureauauditauditproduiterreur__bloc-15">
-                          <p className="bureauauditauditproduiterreur__quelle-tache-voulez-vous-qu--1">{"Quelles tâches voulez-vous vérifier ?"}</p>
-                          <p className="bureauauditauditproduiterreur__plusieurs-choix-possibles-1">{"Plusieurs choix possibles."}</p>
+                          <p className="bureauauditauditproduiterreur__quelle-tache-voulez-vous-qu--1">{"Quelle tâche voulez-vous vérifier ?"}</p>
+                          <p className="bureauauditauditproduiterreur__plusieurs-choix-possibles-1">{"Une tâche par audit. Une autre ? Notez-la en détail."}</p>
                           <div className="bureauauditauditproduiterreur__bloc-16">
                             <div className="bureauauditauditproduiterreur__carte-choix-3">
                               <div className="bureauauditauditproduiterreur__bloc-17">

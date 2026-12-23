@@ -1,0 +1,1 @@
+import{j as t}from"./index-C8qaYdj_.js";import{E as a}from"./EtudeCas-ysWgKZBb.js";import"./7e0f02ab02-DmKxPuvf.js";function s(){return t.jsx(a,{cle:"ndawal"})}export{s as default};
