@@ -74,7 +74,7 @@ export default function Accueil() {
         <div className="accueil__espace-7" aria-hidden="true" />
         <p className="accueil__des-150-000-fcfa-1">{"Dès 63 750 FCFA"}</p>
         <p className="accueil__3-pages-simples-ordinateur-e-1">{"3 pages simples, ordinateur et mobile"}</p>
-        <p className="accueil__des-6-jours-ouvres-1">{"Dès 6 jours ouvrés*"}</p>
+        <p className="accueil__des-6-jours-ouvres-1">{"Dès 6 jours ouvrés"}</p>
         <div className="accueil__espace-8" aria-hidden="true" />
         <Link className="accueil__bouton-3" to="/devis">
           <span className="accueil__bouton-4">{"Demander ce devis"}</span>
@@ -108,7 +108,7 @@ export default function Accueil() {
         <div className="accueil__espace-12" aria-hidden="true" />
         <p className="accueil__des-200-000-fcfa-1">{"Dès 200 000 FCFA"}</p>
         <p className="accueil__8-ecrans-simples-sur-mobile-1">{"8 écrans simples sur mobile"}</p>
-        <p className="accueil__des-7-jours-ouvres-1">{"Dès 7 jours ouvrés*"}</p>
+        <p className="accueil__des-7-jours-ouvres-1">{"Dès 7 jours ouvrés"}</p>
         <div className="accueil__espace-13" aria-hidden="true" />
         <Link className="accueil__bouton-6" to="/devis">
           <span className="accueil__bouton-7">{"Demander ce devis"}</span>
@@ -128,13 +128,13 @@ export default function Accueil() {
         <div className="accueil__espace-17" aria-hidden="true" />
         <p className="accueil__200-000-fcfa-1">{"200 000 FCFA"}</p>
         <p className="accueil__les-problemes-classes-par-pr-1">{"Les problèmes classés par priorité"}</p>
-        <p className="accueil__rapport-en-5-jours-ouvres-1">{"Rapport en 5 jours ouvrés*"}</p>
+        <p className="accueil__rapport-en-5-jours-ouvres-1">{"Rapport en 5 jours ouvrés"}</p>
         <div className="accueil__espace-18" aria-hidden="true" />
         <Link className="accueil__bouton-8" to="/audit">
           <span className="accueil__bouton-9">{"Voir l’audit express"}</span>
         </Link>
         <div className="accueil__espace-19" aria-hidden="true" />
-        <p className="accueil__a-partir-de-votre-accord-de--1">{"*À partir de votre accord, de la première moitié payée et des accès donnés."}</p>
+        <p className="accueil__a-partir-de-votre-accord-de--1">{"Délais comptés à partir de votre accord, de la première moitié payée et des accès donnés."}</p>
         <div className="accueil__espace-20" aria-hidden="true" />
         <div className="accueil__illustration-audit-1">
           <img className="accueil__ecran-ker-panier-1" src={img4ddebf} alt="Écran ker panier" />
@@ -155,7 +155,7 @@ export default function Accueil() {
         </div>
       </div>
       <div className="accueil__note-des-delais-1">
-        <p className="accueil__delais-indicatifs-hors-reche-1">{"* Délais indicatifs, hors recherche et tests."}</p>
+        <p className="accueil__delais-indicatifs-hors-reche-1">{"Délais indicatifs, hors recherche et tests."}</p>
       </div>
       <div className="accueil__section-5">
         <h2 className="accueil__compris-avec-vos-maquettes-1">{"Compris avec vos maquettes."}</h2>

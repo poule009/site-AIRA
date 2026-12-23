@@ -27,8 +27,8 @@ export const useTunnel = () => useContext(Ctx)
 // Les 4 étapes ; le mobile découpe l'étape 1 en deux écrans et l'étape 3 en deux écrans.
 export const ETAPES = [
   { n: 1, chemin: '/devis', titre: 'Nature du projet' },
-  { n: 2, chemin: '/devis/existant', titre: 'Créations en option' },
-  { n: 3, chemin: '/devis/budget', titre: 'Budget, délais et contexte' },
+  { n: 2, chemin: '/devis/delai', titre: 'Délai et options' },
+  { n: 3, chemin: '/devis/besoin', titre: 'Votre besoin' },
   { n: 4, chemin: '/devis/estimation', titre: 'Récapitulatif' },
 ]
 

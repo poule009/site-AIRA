@@ -282,7 +282,7 @@
   overflow:hidden;
   background:var(--neutres-surface);
   border-radius:20px;
-  box-shadow:0 2px 6px 0 rgb(26 13 26 / 0.14);
+  box-shadow:0 2px 10px 0 rgb(26 13 26 / .07);
 }
 
 .offres__maquettes-de-site-2 {
@@ -581,7 +581,7 @@
   overflow:hidden;
   background:var(--neutres-surface);
   border-radius:20px;
-  box-shadow:0 2px 6px 0 rgb(26 13 26 / 0.14);
+  box-shadow:0 2px 10px 0 rgb(26 13 26 / .07);
 }
 
 .offres__maquettes-d-application-2 {
@@ -733,7 +733,7 @@
   overflow:hidden;
   background:var(--neutres-surface);
   border-radius:20px;
-  box-shadow:0 2px 6px 0 rgb(26 13 26 / 0.14);
+  box-shadow:0 2px 10px 0 rgb(26 13 26 / .07);
 }
 
 .offres__audit-ux-express-2 {

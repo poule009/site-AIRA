@@ -28,7 +28,6 @@ export function FeuilleEnvoi({ onFermer }) {
       prestation: r.prestation.nom,
       volume: r.volume.libelle,
       complexite: r.complexite.nom,
-      budget: r.budget.libelle,
       delai: r.delai.libelle,
       besoin: etat.besoin,
       lien: etat.lien,
@@ -137,7 +136,7 @@ export function FeuilleCalcul({ onFermer }) {
           <li><strong>Une base de travail.</strong> Le nombre d’écrans multiplié par le prix d’un écran selon la complexité ({COMPLEXITES.map((c) => `${c.nom.toLowerCase()} : ${new Intl.NumberFormat('fr-FR').format(c.prix).replace(/\s/g, '\u00A0')}`).join(', ')}).</li>
           <li><strong>Une marge de ± 15 %</strong> sur cette base, parce que le nombre d’écrans exact se précise à l’étude.</li>
           <li><strong>Ce que vous nous demandez de créer</strong> (logo, charte graphique, design system) s’ajoute. Sinon, aucun supplément.</li>
-          <li><strong>Un délai urgent</strong> peut entraîner un supplément.</li>
+          <li><strong>Un délai urgent</strong> ajoute 20 %.</li>
         </ol>
         <p className="tn-feuille__sous">Dans votre cas : base de travail {new Intl.NumberFormat('fr-FR').format(r.base).replace(/\s/g, '\u00A0')} FCFA, soit une fourchette de {r.texte} FCFA. Un devis définitif vous sera transmis après étude de votre demande.</p>
         <button type="button" className="tn-bouton" onClick={onFermer}>Compris</button>

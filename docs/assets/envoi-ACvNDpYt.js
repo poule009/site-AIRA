@@ -1,0 +1,1 @@
+import{e as n,l as r}from"./index-B3uIiY-7.js";async function i(e,a){return n("demandes",[...r("demandes",[]),{type:e,recue:new Date().toISOString(),...a}]),(e==="devis"||e==="audit")&&n("espace.etat","envoyee"),{ok:!1,raison:"non-configure"}}export{i as e};

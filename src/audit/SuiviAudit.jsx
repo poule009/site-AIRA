@@ -65,9 +65,9 @@ export default function SuiviAudit({ onMenu }) {
             </div>
           </div>
           <div className="suiviaudit__espace-4" aria-hidden="true" />
-          <p className="suiviaudit__rapport-en-5-jours-ouvres-1">{"Rapport en 5 jours ouvrés*"}</p>
+          <p className="suiviaudit__rapport-en-5-jours-ouvres-1">{"Rapport en 5 jours ouvrés"}</p>
           <div className="suiviaudit__espace-5" aria-hidden="true" />
-          <p className="suiviaudit__a-partir-de-votre-accord-de--1">{"*À partir de votre accord, de la première moitié payée et des accès donnés."}</p>
+          <p className="suiviaudit__a-partir-de-votre-accord-de--1">{"Délais comptés à partir de votre accord, de la première moitié payée et des accès donnés."}</p>
           <div className="suiviaudit__espace-6" aria-hidden="true" />
           <button className="suiviaudit__simulation-1" type="button" onClick={() => navigate("/audit/solde")}>
             <p className="suiviaudit__test-etape-suivante-1">{"Simulation : étape suivante"}</p>

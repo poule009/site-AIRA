@@ -106,7 +106,7 @@ export default function Besoin({ prix, onContinuer }) {
       <p className="tnm__sous besoin__aide" aria-live="polite">{aide}</p>
       <div className="besoin__zone">
         {v.ecoute && <p className="besoin__question">{QUESTIONS[Math.floor(v.secondes / 4) % QUESTIONS.length]}</p>}
-        <textarea ref={zone} data-sans-elargir className="besoin__texte" aria-label="Décrivez votre besoin" placeholder="Que faites-vous, et qu’est-ce qui vous bloque aujourd’hui ?" value={affiche} readOnly={v.ecoute} onChange={(e) => maj({ besoin: e.target.value })} />
+        <textarea ref={zone} data-sans-elargir className="besoin__texte" aria-label="Décrivez votre besoin" placeholder={etat.prestation === 'refonte' ? 'Par exemple : les clients ne trouvent pas le bouton pour commander.' : 'Que faites-vous, et qu’est-ce qui vous bloque aujourd’hui ?'} value={affiche} readOnly={v.ecoute} onChange={(e) => maj({ besoin: e.target.value })} />
         <div className="besoin__puces">
           {!v.ecoute && <Vocaux retirable />}
           {etat.lien && <Puce texte={etat.lien} onRetirer={() => maj({ lien: '' })} />}

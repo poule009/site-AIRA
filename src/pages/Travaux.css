@@ -147,7 +147,7 @@
   overflow:hidden;
   background:var(--neutres-surface);
   border-radius:20px;
-  box-shadow:0 2px 6px 0 rgb(26 13 26 / 0.14);
+  box-shadow:0 2px 10px 0 rgb(26 13 26 / .07);
   color:inherit;
   text-decoration:none;
 }
@@ -299,7 +299,7 @@
   overflow:hidden;
   background:var(--neutres-surface);
   border-radius:20px;
-  box-shadow:0 2px 6px 0 rgb(26 13 26 / 0.14);
+  box-shadow:0 2px 10px 0 rgb(26 13 26 / .07);
   color:inherit;
   text-decoration:none;
 }
@@ -440,7 +440,7 @@
   overflow:hidden;
   background:var(--neutres-surface);
   border-radius:20px;
-  box-shadow:0 2px 6px 0 rgb(26 13 26 / 0.14);
+  box-shadow:0 2px 10px 0 rgb(26 13 26 / .07);
   color:inherit;
   text-decoration:none;
 }
@@ -570,7 +570,7 @@
   overflow:hidden;
   background:var(--neutres-surface);
   border-radius:20px;
-  box-shadow:0 2px 6px 0 rgb(26 13 26 / 0.14);
+  box-shadow:0 2px 10px 0 rgb(26 13 26 / .07);
   color:inherit;
   text-decoration:none;
 }
@@ -711,7 +711,7 @@
   overflow:hidden;
   background:var(--neutres-surface);
   border-radius:20px;
-  box-shadow:0 2px 6px 0 rgb(26 13 26 / 0.14);
+  box-shadow:0 2px 10px 0 rgb(26 13 26 / .07);
   color:inherit;
   text-decoration:none;
 }
@@ -841,7 +841,7 @@
   overflow:hidden;
   background:var(--neutres-surface);
   border-radius:20px;
-  box-shadow:0 2px 6px 0 rgb(26 13 26 / 0.14);
+  box-shadow:0 2px 10px 0 rgb(26 13 26 / .07);
   color:inherit;
   text-decoration:none;
 }

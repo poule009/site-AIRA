@@ -131,8 +131,8 @@ export default function BureauAuditAuditSuivi() {
                           <p className="bureauauditauditsuivi__suivi-1">{"Suivi"}</p>
                         </div>
                         <div className="bureauauditauditsuivi__bloc-20">
-                          <p className="bureauauditauditsuivi__rapport-en-5-jours-ouvres-1">{"Rapport en 5 jours ouvrés*"}</p>
-                          <p className="bureauauditauditsuivi__a-partir-de-votre-accord-de-1">{"*À partir de votre accord, de la première moitié payée et des accès donnés."}</p>
+                          <p className="bureauauditauditsuivi__rapport-en-5-jours-ouvres-1">{"Rapport en 5 jours ouvrés"}</p>
+                          <p className="bureauauditauditsuivi__a-partir-de-votre-accord-de-1">{"Délais comptés à partir de votre accord, de la première moitié payée et des accès donnés."}</p>
                           <Link className="bureauauditauditsuivi__bloc-21" to="/audit/solde">
                             <Link className="bureauauditauditsuivi__bouton-rose-1" to="/audit/solde">
                               <span className="bureauauditauditsuivi__bouton-1">{"Simulation : étape suivante"}</span>

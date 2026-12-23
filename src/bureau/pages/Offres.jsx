@@ -126,19 +126,19 @@ export default function BureauOffres() {
             <p className="bureauoffres__des-150-000-1">{"dès 63 750"}</p>
             <img className="bureauoffres__pointilles-1" src={svgf0377788} alt="" aria-hidden="true" />
             <p className="bureauoffres__vous-lancez-ou-refaites-un-s-1">{"Vous lancez ou refaites un site."}</p>
-            <p className="bureauoffres__3-pages-simples-ordinateur-e-1">{"1 à 5 écrans simples · dès 6 jours ouvrés*"}</p>
+            <p className="bureauoffres__3-pages-simples-ordinateur-e-1">{"1 à 5 écrans simples · dès 6 jours ouvrés"}</p>
             <Link className="bureauoffres__demander-ce-devis-1" to="/devis">{"Demander ce devis"}</Link>
             <h2 className="bureauoffres__maquettes-d-application-1">{"Maquettes d'application"}</h2>
             <p className="bureauoffres__des-200-000-1">{"dès 127 500"}</p>
             <img className="bureauoffres__pointilles-2" src={svg0745f977} alt="" aria-hidden="true" />
             <p className="bureauoffres__vos-developpeurs-attendent-l-1">{"Vos développeurs attendent les écrans."}</p>
-            <p className="bureauoffres__8-ecrans-simples-sur-mobile--1">{"1 à 5 écrans intermédiaires · dès 7 jours ouvrés*"}</p>
+            <p className="bureauoffres__8-ecrans-simples-sur-mobile--1">{"1 à 5 écrans intermédiaires · dès 7 jours ouvrés"}</p>
             <Link className="bureauoffres__demander-ce-devis-2" to="/devis">{"Demander ce devis"}</Link>
             <h2 className="bureauoffres__audit-ux-express-1">{"Audit UX express"}</h2>
             <p className="bureauoffres__200-000-1">{"200 000"}</p>
             <img className="bureauoffres__pointilles-3" src={svgcdcca969} alt="" aria-hidden="true" />
             <p className="bureauoffres__votre-produit-existe-mais-se-1">{"Votre produit existe, mais ses utilisateurs s'y perdent."}</p>
-            <p className="bureauoffres__les-problemes-classes-par-pr-1">{"Les problèmes classés par priorité · rapport en 5 jours ouvrés*"}</p>
+            <p className="bureauoffres__les-problemes-classes-par-pr-1">{"Les problèmes classés par priorité · rapport en 5 jours ouvrés"}</p>
             <Link className="bureauoffres__voir-l-audit-express-1" to="/audit">{"Voir l'audit express"}</Link>
             <p className="bureauoffres__servi-avec-chaque-formule-de-1">{"— Servi avec chaque formule de maquettes —"}</p>
             <p className="bureauoffres__un-prototype-cliquable-1">{"Un prototype cliquable"}</p>
@@ -150,7 +150,7 @@ export default function BureauOffres() {
             <p className="bureauoffres__une-charte-de-base-1">{"Votre charte et votre logo"}</p>
             <p className="bureauoffres__couleurs-et-polices-si-vous--1">{"Sur demande : charte 150 000, logo 100 000, design system 200 000 FCFA."}</p>
             <div className="bureauoffres__filet-1" />
-            <p className="bureauoffres__prix-en-fcfa-a-partir-de-vot-1">{"Prix en FCFA. * À partir de votre accord, de la première moitié payée et des accès donnés."}</p>
+            <p className="bureauoffres__prix-en-fcfa-a-partir-de-vot-1">{"Prix en FCFA. Délais comptés à partir de votre accord, de la première moitié payée et des accès donnés."}</p>
           </div>
           <div className="bureauoffres__ruban-1" />
           <div className="bureauoffres__ticket-votre-estimation-1">

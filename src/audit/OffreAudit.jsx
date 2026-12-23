@@ -53,10 +53,10 @@ export default function OffreAudit({ onMenu }) {
         <p className="offreaudit__prix-phrase">{"Une tâche de votre produit, vérifiée."}</p>
         <div className="offreaudit__chiffres">
           <p><strong>{"8"}</strong>{"écrans maximum"}</p>
-          <p><strong>{"5"}</strong>{"jours ouvrés*"}</p>
+          <p><strong>{"5"}</strong>{"jours ouvrés"}</p>
           <p><strong>{"2"}</strong>{"paiements égaux"}</p>
         </div>
-        <DetailCentre className="offreaudit__conditions" titre="Les conditions" contenu="Une tâche, comme s’inscrire, payer ou commander, sur téléphone ou sur ordinateur. Les deux appareils comptent pour 2 audits : 400 000 FCFA, 8 jours ouvrés. *Les 5 jours commencent après votre accord, le premier paiement de 100 000 FCFA et les accès. Faisabilité confirmée sous 24 h ouvrées. Pensé pour les agences tech sans designer à temps plein." />
+        <DetailCentre className="offreaudit__conditions" titre="Les conditions" contenu="Une tâche, comme s’inscrire, payer ou commander, sur téléphone ou sur ordinateur. Les deux appareils comptent pour 2 audits : 400 000 FCFA, 8 jours ouvrés. Les 5 jours commencent après votre accord, le premier paiement de 100 000 FCFA et les accès. Faisabilité confirmée sous 24 h ouvrées. Pensé pour les agences tech sans designer à temps plein." />
       </div>
       <div className="offreaudit__vague-de-section-2">
         <img className="offreaudit__vector-2" src={svg0019d0b8} alt="" aria-hidden="true" />

@@ -50,7 +50,7 @@ export default function DevisAudit({ onMenu }) {
           <div className="devisaudit__fiche-delai-1">
             <div className="devisaudit__ligne-4">
               <p className="devisaudit__delai-1">{"Délai"}</p>
-              <p className="devisaudit__5-jours-ouvres-1">{"5 jours ouvrés*"}</p>
+              <p className="devisaudit__5-jours-ouvres-1">{"5 jours ouvrés"}</p>
             </div>
             <div className="devisaudit__rectangle-4" />
           </div>
@@ -63,7 +63,7 @@ export default function DevisAudit({ onMenu }) {
           </div>
         </div>
         <div className="devisaudit__espace-6" aria-hidden="true" />
-        <p className="devisaudit__exemple-la-tache-et-l-appare-1">{"*Les 5 jours commencent quand vous avez accepté le devis, payé la première moitié et donné les accès nécessaires."}</p>
+        <p className="devisaudit__exemple-la-tache-et-l-appare-1">{"Les 5 jours commencent quand vous avez accepté le devis, payé la première moitié et donné les accès nécessaires."}</p>
       </div>
       <div className="devisaudit__vague-de-section-1">
         <img className="devisaudit__vector-1" src={svg3d1e9c81} alt="" aria-hidden="true" />

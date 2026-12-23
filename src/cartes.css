@@ -11,7 +11,7 @@ html[data-theme="dark"] .voisins__titre { color:#b7adbb; }
   .apropos__la-clarte-d-abord-1, .apropos__le-test-quand-il-compte-1, .apropos__aucune-surprise-sur-le-prix-1,
   .offreaudit__conditions-1,
   [class^="etude"][class*="__encart-"], [class^="etude"][class*="__projet-similaire-1"] {
-    background:var(--neutres-surface); border:0; border-radius:20px; box-shadow:0 2px 6px 0 rgb(26 13 26 / .14);
+    background:var(--neutres-surface); border:0; border-radius:20px; box-shadow:0 2px 10px 0 rgb(26 13 26 / .07);
   }
 }
 

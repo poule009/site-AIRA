@@ -24,21 +24,21 @@ export default function Offres() {
         <a className="offres__ligne-maquettes-de-site-1" href="#offre-maquettes-de-site" onClick={(e) => { e.preventDefault(); document.getElementById("offre-maquettes-de-site")?.scrollIntoView({ behavior: 'smooth' }) }}>
           <div className="offres__nom-et-delai-1">
             <span className="offres__maquettes-de-site-1">{"Maquettes de site"}</span>
-            <span className="offres__des-6-jours-ouvres-1">{"Dès 6 jours ouvrés*"}</span>
+            <span className="offres__des-6-jours-ouvres-1">{"Dès 6 jours ouvrés"}</span>
           </div>
           <span className="offres__des-150-000-fcfa-1">{"Dès 63 750 FCFA"}</span>
         </a>
         <a className="offres__ligne-maquettes-d-applicatio-1" href="#offre-maquettes-d-application" onClick={(e) => { e.preventDefault(); document.getElementById("offre-maquettes-d-application")?.scrollIntoView({ behavior: 'smooth' }) }}>
           <div className="offres__nom-et-delai-2">
             <span className="offres__maquettes-d-application-1">{"Maquettes"}<br />{"d’application"}</span>
-            <span className="offres__des-7-jours-ouvres-1">{"Dès 7 jours ouvrés*"}</span>
+            <span className="offres__des-7-jours-ouvres-1">{"Dès 7 jours ouvrés"}</span>
           </div>
           <span className="offres__des-200-000-fcfa-1">{"Dès 127 500 FCFA"}</span>
         </a>
         <a className="offres__ligne-audit-ux-express-1" href="#offre-audit-ux-express" onClick={(e) => { e.preventDefault(); document.getElementById("offre-audit-ux-express")?.scrollIntoView({ behavior: 'smooth' }) }}>
           <div className="offres__nom-et-delai-3">
             <span className="offres__audit-ux-express-1">{"Audit UX express"}</span>
-            <span className="offres__rapport-en-5-jours-ouvres-1">{"Rapport en 5 jours ouvrés*"}</span>
+            <span className="offres__rapport-en-5-jours-ouvres-1">{"Rapport en 5 jours ouvrés"}</span>
           </div>
           <span className="offres__200-000-fcfa-1">{"200 000 FCFA"}</span>
         </a>
@@ -60,7 +60,7 @@ export default function Offres() {
           <div className="offres__espace-3" aria-hidden="true" />
           <p className="offres__des-150-000-fcfa-2">{"Dès 63 750 FCFA"}</p>
           <p className="offres__3-pages-simples-ordinateur-e-1">{"Pour 1 à 5 écrans simples"}</p>
-          <p className="offres__des-6-jours-ouvres-2">{"Dès 6 jours ouvrés*"}</p>
+          <p className="offres__des-6-jours-ouvres-2">{"Dès 6 jours ouvrés"}</p>
           <div className="offres__espace-4" aria-hidden="true" />
           <Link className="offres__bouton-3" to="/devis">
             <span className="offres__bouton-4">{"Demander ce devis"}</span>
@@ -94,7 +94,7 @@ export default function Offres() {
           <div className="offres__espace-8" aria-hidden="true" />
           <p className="offres__des-200-000-fcfa-2">{"Dès 127 500 FCFA"}</p>
           <p className="offres__8-ecrans-simples-sur-mobile-1">{"Pour 1 à 5 écrans intermédiaires"}</p>
-          <p className="offres__des-7-jours-ouvres-2">{"Dès 7 jours ouvrés*"}</p>
+          <p className="offres__des-7-jours-ouvres-2">{"Dès 7 jours ouvrés"}</p>
           <div className="offres__espace-9" aria-hidden="true" />
           <Link className="offres__bouton-6" to="/devis">
             <span className="offres__bouton-7">{"Demander ce devis"}</span>
@@ -114,13 +114,13 @@ export default function Offres() {
           <div className="offres__espace-13" aria-hidden="true" />
           <p className="offres__200-000-fcfa-2">{"200 000 FCFA"}</p>
           <p className="offres__les-problemes-classes-par-pr-1">{"Les problèmes classés par priorité"}</p>
-          <p className="offres__rapport-en-5-jours-ouvres-2">{"Rapport en 5 jours ouvrés*"}</p>
+          <p className="offres__rapport-en-5-jours-ouvres-2">{"Rapport en 5 jours ouvrés"}</p>
           <div className="offres__espace-14" aria-hidden="true" />
           <Link className="offres__bouton-8" to="/audit">
             <span className="offres__bouton-9">{"Voir l’audit express"}</span>
           </Link>
           <div className="offres__espace-15" aria-hidden="true" />
-          <p className="offres__a-partir-de-votre-accord-de--1">{"*À partir de votre accord, de la première moitié payée et des accès donnés."}</p>
+          <p className="offres__a-partir-de-votre-accord-de--1">{"Délais comptés à partir de votre accord, de la première moitié payée et des accès donnés."}</p>
           <div className="offres__espace-16" aria-hidden="true" />
           <div className="offres__illustration-audit-1">
             <img className="offres__ecran-ker-panier-1" src={img4ddebf} alt="Écran ker panier" />
@@ -183,7 +183,7 @@ export default function Offres() {
           <Accordeon className="offres__question-et-apres-le-tour-de-1" question="Et après le tour de retours ?" reponse="Le travail en plus coûte 40 000 FCFA par jour. La correction de nos erreurs reste gratuite." />
         </div>
         <div className="offres__espace-20" aria-hidden="true" />
-        <p className="offres__delais-indicatifs-hors-reche-1">{"* Délais indicatifs, hors recherche et tests."}</p>
+        <p className="offres__delais-indicatifs-hors-reche-1">{"Délais indicatifs, hors recherche et tests."}</p>
       </div>
     </main>
   )

@@ -129,7 +129,7 @@ export default function BureauAuditAuditDevis() {
                         <div className="bureauauditauditdevis__bloc-12">
                           <p className="bureauauditauditdevis__delai-1">{"Délai"}</p>
                           <img className="bureauauditauditdevis__pointilles-4" src={svg15c9ad14} alt="" aria-hidden="true" />
-                          <p className="bureauauditauditdevis__5-jours-ouvres-1">{"5 jours ouvrés*"}</p>
+                          <p className="bureauauditauditdevis__5-jours-ouvres-1">{"5 jours ouvrés"}</p>
                         </div>
                         <div className="bureauauditauditdevis__bloc-13">
                           <p className="bureauauditauditdevis__devis-valable-1">{"Devis valable"}</p>
@@ -137,7 +137,7 @@ export default function BureauAuditAuditDevis() {
                           <p className="bureauauditauditdevis__30-jours-1">{"30 jours"}</p>
                         </div>
                       </div>
-                      <p className="bureauauditauditdevis__les-5-jours-commencent-quand-1">{"*Les 5 jours commencent quand vous avez accepté le devis, payé la première moitié et donné les accès nécessaires."}</p>
+                      <p className="bureauauditauditdevis__les-5-jours-commencent-quand-1">{"Les 5 jours commencent quand vous avez accepté le devis, payé la première moitié et donné les accès nécessaires."}</p>
                       <img className="bureauauditauditdevis__dash-1" src={svgbc9e1f0d} alt="" aria-hidden="true" />
                       <h2 className="bureauauditauditdevis__vous-recevez-1">{"Vous recevez."}</h2>
                       <div className="bureauauditauditdevis__bloc-14">

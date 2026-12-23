@@ -180,7 +180,7 @@ export default function BureauAuditAuditOffre() {
                     <div className="bureauauditauditoffre__ruban-2" />
                   </div>
                   <div className="bureauauditauditoffre__note-1">
-                    <p className="bureauauditauditoffre__note-a-la-main-1">{"*Les 5 jours commencent quand vous avez accepté le devis,"}<br />{"payé la première moitié et donné les accès nécessaires."}</p>
+                    <p className="bureauauditauditoffre__note-a-la-main-1">{"Les 5 jours commencent quand vous avez accepté le devis,"}<br />{"payé la première moitié et donné les accès nécessaires."}</p>
                   </div>
                 </div>
                 <div className="bureauauditauditoffre__bloc-22">
@@ -200,7 +200,7 @@ export default function BureauAuditAuditOffre() {
                           </div>
                           <p className="bureauauditauditoffre__pour-verifier-une-seule-tach-1">{"Pour vérifier une seule tâche sur votre site ou votre application, comme s’inscrire, payer ou commander."}</p>
                           <img className="bureauauditauditoffre__dash-1" src={svg2660fe33} alt="" aria-hidden="true" />
-                          <p className="bureauauditauditoffre__jusqu-a-8-ecrans-pages-verif-1">{"Jusqu’à 8 écrans (pages) vérifiés"}<br />{"Sur téléphone ou sur ordinateur"}<br />{"Rapport en 5 jours ouvrés*"}</p>
+                          <p className="bureauauditauditoffre__jusqu-a-8-ecrans-pages-verif-1">{"Jusqu’à 8 écrans (pages) vérifiés"}<br />{"Sur téléphone ou sur ordinateur"}<br />{"Rapport en 5 jours ouvrés"}</p>
                           <div className="bureauauditauditoffre__bloc-28">
                             <div className="bureauauditauditoffre__filet-7" />
                             <p className="bureauauditauditoffre__prix-1">{"Prix"}</p>

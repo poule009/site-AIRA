@@ -61,8 +61,8 @@ export default function BureauEspDetAuditRecu() {
               <p className="bureauespdetauditrecu__acompte-recu-2">{"ACOMPTE REÇU"}</p>
               <p className="bureauespdetauditrecu__analyse-1">{"ANALYSE"}</p>
               <p className="bureauespdetauditrecu__rapport-pret-1">{"RAPPORT PRÊT"}</p>
-              <p className="bureauespdetauditrecu__rapport-en-5-jours-ouvres-1">{"Rapport en 5 jours ouvrés*"}</p>
-              <p className="bureauespdetauditrecu__a-partir-de-votre-accord-de--1">{"*À partir de votre accord, de la première moitié payée et des accès donnés."}</p>
+              <p className="bureauespdetauditrecu__rapport-en-5-jours-ouvres-1">{"Rapport en 5 jours ouvrés"}</p>
+              <p className="bureauespdetauditrecu__a-partir-de-votre-accord-de--1">{"Délais comptés à partir de votre accord, de la première moitié payée et des accès donnés."}</p>
               <Link className="bureauespdetauditrecu__cadre-10" to="/mon-espace/demande/audit-solde">
                 <span className="bureauespdetauditrecu__simulation-etape-suivante-1">{"Simulation : étape suivante"}</span>
               </Link>
