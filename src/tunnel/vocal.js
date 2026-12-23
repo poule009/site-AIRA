@@ -80,7 +80,8 @@ export function useVocal({ onPhrase, onFin, ondes }) {
         liberer()
         if (x.parti) return
         const duree = Math.max(1, Math.round((Date.now() - debut) / 1000))
-        retours.current.onFin({ url: URL.createObjectURL(new Blob(morceaux, { type: magneto.mimeType })), duree })
+        const blob = new Blob(morceaux, { type: magneto.mimeType })
+        retours.current.onFin({ url: URL.createObjectURL(blob), duree, blob })
         setProvisoire('')
         setEtat('repos')
       }

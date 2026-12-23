@@ -6,6 +6,7 @@ import { mesure } from '../bureau/mesure.js'
 import { useTunnel, aCreer } from './TunnelContext.jsx'
 import { FeuilleCalcul, FeuilleEnvoi } from './Feuilles.jsx'
 import Compteur from './Compteur.jsx'
+import { TAILLE_MAX, TROP_LOURD, garder } from '../devis/pieces.js'
 import { AJOUTS, COMPLEXITES, DELAIS, NBSP, PRESTATIONS, VOLUMES, estimer, fcfa, DETAILS_DS } from './estimation.js'
 
 const ETAPES = {
@@ -173,7 +174,7 @@ export default function TunnelBureau({ page }) {
                   <input className="tnb-saisie" aria-label="Lien de référence" placeholder="Coller un lien (Figma, Drive, site existant)" value={etat.lien} onChange={(ev) => maj({ lien: ev.target.value })} />
                   <label className="tnb-fichier">
                     {etat.fichier ? etat.fichier : 'Joindre un fichier'}
-                    <input type="file" hidden onChange={(ev) => maj({ fichier: ev.target.files && ev.target.files[0] ? ev.target.files[0].name : '' })} />
+                    <input type="file" hidden onChange={(ev) => { const f = ev.target.files?.[0]; if (f && f.size > TAILLE_MAX) { window.alert(TROP_LOURD); ev.target.value = ''; return } if (f) garder('tunnel', f); maj({ fichier: f ? f.name : '' }) }} />
                   </label>
                 </div>
               </>

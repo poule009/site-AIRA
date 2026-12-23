@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { useTunnel } from './TunnelContext.jsx'
 import { joindre, useVocal } from './vocal.js'
+import { TAILLE_MAX, TROP_LOURD, garder } from '../devis/pieces.js'
 import './besoin.css'
 
 const QUESTIONS = ['Que faites-vous ?', 'Qu’est-ce qui vous bloque ?', 'Que doit pouvoir faire votre client ?']
@@ -53,6 +54,7 @@ function Joindre({ onFermer }) {
   const [saisie, setSaisie] = useState(false)
   const [lien, setLien] = useState(etat.lien)
   const fichier = useRef(null)
+  const [lourd, setLourd] = useState(false)
   const site = etat.prestation !== 'creation'
   useEffect(() => {
     const touche = (e) => { if (e.key === 'Escape') onFermer() }
@@ -75,7 +77,8 @@ function Joindre({ onFermer }) {
           <button type="button" className="besoin__choix" onClick={() => setSaisie(true)}><Icone d={LIEN} />Un lien</button>
         )}
         <button type="button" className="besoin__choix" onClick={() => fichier.current.click()}><Icone d={PHOTO} />Une photo ou un fichier</button>
-        <input ref={fichier} type="file" hidden onChange={(e) => { const f = e.target.files?.[0]; if (f) { maj({ fichier: f.name }); onFermer() } }} />
+        <input ref={fichier} type="file" hidden onChange={(e) => { const f = e.target.files?.[0]; if (!f) return; if (f.size > TAILLE_MAX) { setLourd(true); e.target.value = ''; return } garder('tunnel', f); maj({ fichier: f.name }); onFermer() }} />
+        {lourd && <p className="tn-feuille__sous" role="alert">{TROP_LOURD}</p>}
       </div>
     </div>
   )

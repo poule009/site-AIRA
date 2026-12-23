@@ -4,12 +4,13 @@ import { Confirmation } from '../audit/AuditEnvoyee.jsx'
 import Icone from '../components/Icone.jsx'
 import { useBureau } from '../bureau/useBureau.jsx'
 import { envoyerDemande } from '../devis/envoi.js'
+import { retrouver } from '../devis/pieces.js'
 import { contactValide, resumeTexte, useTunnel, aCreer } from './TunnelContext.jsx'
 import { COMPLEXITES, estimer } from './estimation.js'
 
 // Fenêtre « Vos coordonnées » puis « Demande envoyée » : feuille du bas sur mobile, fenêtre centrée sur ordinateur.
 export function FeuilleEnvoi({ onFermer }) {
-  const { etat, majContact, remettre } = useTunnel()
+  const { etat, majContact, remettre, vocaux } = useTunnel()
   const navigate = useNavigate()
   const [envoyee, setEnvoyee] = useState(false)
   const bureau = useBureau()
@@ -34,7 +35,10 @@ export function FeuilleEnvoi({ onFermer }) {
       fichier: etat.fichier,
       existant: aCreer(etat),
       contact: c,
-    })
+    }, [
+      ...vocaux.map((v) => ({ genre: 'vocal', blob: v.blob })),
+      { genre: 'fichier', blob: retrouver('tunnel', etat.fichier) },
+    ])
     setEnvoyee(true)
   }
   const suivre = () => {

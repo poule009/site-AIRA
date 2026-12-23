@@ -1,4 +1,5 @@
 import { avecInteractions } from './interactions.jsx'
+import { TAILLE_MAX, TROP_LOURD, garder, retrouver } from '../devis/pieces.js'
 import { lire, ecrire } from '../stockage.js'
 
 // « Votre produit » (audit) : appareils et tâches se cochent / décochent, la capture se choisit vraiment,
@@ -88,12 +89,15 @@ function installer(racine, nav, { erreur }) {
     on(fichier, 'change', () => {
       const f = fichier.files && fichier.files[0]
       if (!f) return
+      if (f.size > TAILLE_MAX) { fichier.value = ''; detail.textContent = TROP_LOURD; return }
+      garder('audit', f)
       capture = f.name
       ecrire('audit.capture', capture)
       dessinerCapture()
       verifier()
     })
     fin.push(() => fichier.remove())
+    if (capture && !retrouver('audit', capture)) { capture = ''; ecrire('audit.capture', '') }
     dessinerCapture()
   }
 

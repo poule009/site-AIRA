@@ -2,6 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 import { useLocation } from 'react-router-dom'
 import { ecrire, lire } from '../stockage.js'
 import { ETAT_INITIAL, estimer } from './estimation.js'
+import { retrouver } from '../devis/pieces.js'
 
 const Ctx = createContext(null)
 const CLE = 'tunnel'
@@ -11,6 +12,8 @@ let VOCAUX = []
 export function TunnelProvider({ children }) {
   const [etat, setEtat] = useState(() => ({ ...ETAT_INITIAL, ...(lire(CLE, {}) || {}), contact: { ...ETAT_INITIAL.contact, ...((lire(CLE, {}) || {}).contact || {}) } }))
   useEffect(() => { ecrire(CLE, etat) }, [etat])
+  // Après un rechargement le fichier n'est plus là : on ne l'affiche pas comme joint.
+  useEffect(() => { setEtat((e) => (e.fichier && !retrouver('tunnel', e.fichier) ? { ...e, fichier: '' } : e)) }, [])
   // Une offre choisie sur la page Offres arrive déjà cochée.
   const voulue = useLocation().state?.prestation
   useEffect(() => { if (voulue) setEtat((e) => ({ ...e, prestation: voulue })) }, [voulue])
