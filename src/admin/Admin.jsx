@@ -178,21 +178,14 @@ function Frise({ d }) {
 }
 
 /* ---------- le dossier ---------- */
-function Dossier({ d, demande, echanges, tarifs, outils, aller, prevenir, garderPoints }) {
+function Dossier({ d, demande, echanges, tarifs, outils, aller, prevenir }) {
   const s = R.S[d.statut], audit = s[0] === 'audits', deux = demande?.donnees?.appareil === 'deux'
   const f = R.actionsDe({ ...d, deux }, tarifs, outils)
-  const [points, setPoints] = useState(d.points)
-  useEffect(() => { setPoints(d.points) }, [d.id, d.points])
-  const vue = d.statut === 'a_cours' ? R.actionsDe({ ...d, points }, tarifs, outils) : f
   const j = demande?.donnees || {}
   const paires = demande ? demandeEnClair(d, j) : []
   const pieces = j.pieces || []
   const q = V.qui(d)
-  const [principale, ...autres] = vue.actions
-  const repondre = (c, k) => outils.modale({
-    kicker: `${R.nomDe(d)} · ${c.screen}`, titre: 'Répondre au commentaire', texte: c.text, ok: 'Envoyer et marquer traité', champs: [['Votre réponse', '', 3]],
-    fait: (v) => outils.faire({ commentaires: d.commentaires.map((x, n) => (n === k ? { ...x, done: true } : x)) }, `Sur « ${c.screen} » : ${v[0]}`, 'message', 'Commentaire traité.'),
-  })
+  const [principale, ...autres] = f.actions
   return (
     <>
       {!V.FINIS.includes(d.statut) || V.estLivre(d) ? <section className="ad-tuile ad-etapes"><p className="ad-tt">Où en est le projet</p><Frise d={d} /></section> : null}
@@ -204,18 +197,7 @@ function Dossier({ d, demande, echanges, tarifs, outils, aller, prevenir, garder
               {d.commentaires.map((c, k) => (
                 <div className="ad-paire" key={k}>
                   <div><strong>{c.screen}</strong><br /><span className="ad-gris">{c.text}</span></div>
-                  {c.done ? <span className="ad-puce ad-p-livre">traité</span> : <button type="button" className="ad-b ad-petitb" onClick={() => repondre(c, k)}>Répondre</button>}
                 </div>
-              ))}
-            </section>
-          )}
-          {d.statut === 'a_cours' && (
-            <section className="ad-tuile">
-              <p className="ad-tt">Ce que vous avez trouvé</p>
-              {points.map((x, k) => (
-                <label key={k}>Point {k + 1}
-                  <input value={x} placeholder="Écrivez le problème vu" onChange={(e) => setPoints(points.map((p, n) => (n === k ? e.target.value : p)))} onBlur={() => garderPoints(d, points)} />
-                </label>
               ))}
             </section>
           )}
@@ -244,9 +226,8 @@ function Dossier({ d, demande, echanges, tarifs, outils, aller, prevenir, garder
             <p className="ad-tt">{q === 'moi' ? 'À vous' : q === 'client' ? `Chez ${R.nomDe(d)}` : 'Terminé'}</p>
             {q !== 'moi' && <p className="ad-fort">{s[1]}.</p>}
             {q === 'moi' && <h2>{principale ? `${principale.label}.` : s[1]}</h2>}
-            <p className={q === 'moi' ? '' : 'ad-gris'}>{vue.texte}</p>
-            {vue.gros && <p className="ad-gros">{vue.gros}{vue.note && <small>{vue.note}</small>}</p>}
-            {d.statut === 'maquettes' && d.question && <p>« {d.question[0]} »</p>}
+            <p className={q === 'moi' ? '' : 'ad-gris'}>{f.texte}</p>
+            {f.gros && <p className="ad-gros">{f.gros}{f.note && <small>{f.note}</small>}</p>}
             <div className="ad-rang">
               {principale && <button type="button" className={`ad-b ${q === 'moi' ? 'ad-blanc' : 'ad-plein'}`} disabled={principale.off} onClick={principale.run}>{principale.label}</button>}
             </div>
@@ -523,18 +504,10 @@ export default function Admin() {
       if (ok && texte && genre === 'message') setFenetre({ genre: 'prevenir', d, texte, fait: confirmation })
     },
     etude,
+    ecrire: (texte) => setFenetre({ genre: 'prevenir', d, texte }),
+    relancer: () => setFenetre({ genre: 'prevenir', d, texte: R.relanceDe(d) }),
   }
-  const RELANCES = {
-    envoye: (x) => `avez-vous pu regarder votre devis de ${F(x.total)} ? Je reste disponible si vous avez une question.`,
-    a_devis: (x) => `avez-vous pu regarder le devis de votre audit (${F(x.total)}) ?`,
-    acompte: (x) => `votre projet démarre dès l’acompte de ${F(x.total / 2)}.`,
-    a_acompte: () => 'votre audit commence dès l’acompte.',
-    question: () => 'avez-vous vu ma question ? Votre réponse me permet de préparer le devis.',
-    chez: () => 'avez-vous pu regarder vos maquettes ? Vos commentaires me permettront d’avancer.',
-    solde: (x) => `il reste le solde de ${F(x.total - Math.round(x.total / 2))} pour recevoir vos fichiers.`,
-    a_solde: (x) => `votre rapport est prêt, il reste le solde de ${F(x.total - Math.round(x.total / 2))}.`,
-  }
-  const relancer = (x) => setFenetre({ genre: 'prevenir', d: x, texte: `${R.prenomDe(x) ? `Bonjour ${R.prenomDe(x)}` : 'Bonjour'}, ${(RELANCES[x.statut] || (() => 'je reviens vers vous pour votre projet.'))(x)}` })
+  const relancer = (x) => setFenetre({ genre: 'prevenir', d: x, texte: R.relanceDe(x) })
 
   const enTete = (titre, sous2, droite) => <div className="ad-entete"><div><h1>{titre}</h1>{sous2 && <p>{sous2}</p>}</div>{droite}</div>
   const ligneDossier = (x, client = true) => (
@@ -761,8 +734,7 @@ export default function Admin() {
       corps = (
         <>
           {enTete(`${d.quoi || d.prestation} · ${R.nomDe(d)}`, [d.total ? F(d.total) : 'Pas encore de prix', R.delaiRestant(d)].filter(Boolean).join(' · '), <Puce d={d} />)}
-          <Dossier key={d.id} d={d} demande={demande} echanges={echanges.filter((e) => e.dossier_id === d.id)} tarifs={tarifs} outils={outils} aller={aller} prevenir={prevenir}
-            garderPoints={(x, points) => { if (JSON.stringify(points) !== JSON.stringify(x.points)) agir(() => api.changer(x, { points })) }} />
+          <Dossier key={d.id} d={d} demande={demande} echanges={echanges.filter((e) => e.dossier_id === d.id)} tarifs={tarifs} outils={outils} aller={aller} prevenir={prevenir} />
         </>
       )
     }

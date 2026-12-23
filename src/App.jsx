@@ -11,17 +11,14 @@ import Animations from './animations/Animations.jsx'
 import { allerEnHaut } from './animations/defilement.js'
 import CurseurEau from './curseur/CurseurEau.jsx'
 import { useGlisse } from './glisse.js'
-import AcompteDevis from './audit/AcompteDevis.jsx'
-import ProjetRoutes from './projet/ProjetRoutes.jsx'
 
 // Ces parties ne sont téléchargées que lorsqu'on les ouvre.
 const APrevoir = lazy(() => import('./pages/APrevoir.jsx'))
-const Tunnel = lazy(() => import('./tunnel/Tunnel.jsx')) // nouveau tunnel de devis (l'ancien reste dans src/devis et src/bureau/devis)
-const MonEspace = lazy(() => import('./monespace/MonEspace.jsx')) // nouveau Mon espace (l'ancien reste dans src/espace et src/bureau)
+const Tunnel = lazy(() => import('./tunnel/Tunnel.jsx'))
+const MonEspace = lazy(() => import('./monespace/MonEspace.jsx'))
 const AuditRoutes = lazy(() => import('./audit/AuditRoutes.jsx'))
 const Connexion = lazy(() => import('./devis/Connexion.jsx'))
 const CodeAcces = lazy(() => import('./devis/CodeAcces.jsx'))
-const MonEspaceBureau = lazy(() => import('./bureau/EspaceBureau.jsx'))
 const ConnexionBureau = lazy(() => import('./bureau/ConnexionBureau.jsx'))
 const AideWhatsApp = lazy(() => import('./devis/AideWhatsApp.jsx'))
 const Admin = lazy(() => import('./admin/Admin.jsx'))

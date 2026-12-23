@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { ecrire, lire, valide } from '../../stockage.js'
+import { ecrire, lire } from '../../stockage.js'
 import Bureau from '../Bureau.jsx'
 import svg156d37df from '../../assets/svg/vector-156d37df.svg'
 import svg3b7f03b0 from '../../assets/svg/vector-3b7f03b0.svg'

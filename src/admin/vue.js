@@ -1,9 +1,10 @@
 // Ce que l'administration affiche, calculé à partir des vrais dossiers : qui doit agir, les paiements, les statistiques.
 import * as R from './regles.js'
 import { acompteRegle, soldeRegle } from '../monespace/etapes.js'
+export { ETAPES_PROJET, ETAPES_AUDIT, etapeDe, etapesDe } from '../monespace/etapes.js'
 
-export const FINIS = ['livre', 'a_envoye', 'declinee', 'classe', 'a_refuse']
-const LIVRES = ['livre', 'a_envoye', 'a_question']
+export const FINIS = ['livre', 'a_rapport', 'a_envoye', 'a_question', 'declinee', 'classe', 'refuse', 'expire', 'a_refuse']
+const LIVRES = ['livre', 'a_rapport', 'a_envoye', 'a_question']
 export const qui = (d) => (FINIS.includes(d.statut) ? 'fini' : R.S[d.statut][3] ? 'moi' : 'client')
 export const estLivre = (d) => LIVRES.includes(d.statut)
 export const estAudit = (d) => d.statut.startsWith('a_')
@@ -13,15 +14,6 @@ export function puce(d) {
   if (q === 'moi') return ['moi', 'À vous']
   if (q === 'client') return ['client', 'Chez le client']
   return estLivre(d) ? ['livre', 'Livré'] : ['off', 'Sans suite']
-}
-
-// Les cinq étapes que voient l'administrateur et le client.
-export const ETAPES_PROJET = ['Demande', 'Devis', 'Maquettes', 'Solde', 'Fichiers']
-export const ETAPES_AUDIT = ['Demande', 'Acompte', 'Audit', 'Solde', 'Rapport']
-export function etapeDe(d) {
-  const p = R.S[d.statut][4]
-  if (estAudit(d)) return [0, 1, 1, 2, 3, 4, 5][p] ?? 0
-  return [0, 1, 1, 2, 2, 3, 4, 5][p] ?? 0
 }
 
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre']

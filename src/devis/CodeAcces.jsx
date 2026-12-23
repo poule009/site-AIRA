@@ -1,4 +1,3 @@
-import { ecrire } from '../stockage.js'
 import { useEffect, useRef, useState } from 'react'
 import { Navigate, useLocation, useNavigate } from 'react-router-dom'
 import Bouton from './Bouton.jsx'

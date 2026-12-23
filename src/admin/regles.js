@@ -4,7 +4,7 @@ export const fmt = (n) => String(Math.round(n || 0)).replace(/\B(?=(\d{3})+(?!\d
 /* étape : [section, nom affiché, couleur, à qui de jouer, position dans la frise] */
 export const S = {
   nouveau: ['demandes', 'À répondre', 'pink', 1, 0],
-  question: ['demandes', 'En attente du client', 'beige', 0, 0],
+  question: ['demandes', 'À répondre', 'pink', 1, 0],
   declinee: ['demandes', 'Déclinée', 'beige', 0, 0],
   envoye: ['devis', 'En attente', 'beige', 0, 1],
   modif: ['devis', 'À modifier', 'pink', 1, 1],
@@ -12,11 +12,11 @@ export const S = {
   expire: ['devis', 'Expiré', 'beige', 1, 1],
   classe: ['devis', 'Classé', 'beige', 0, 1],
   acompte: ['devis', 'Acompte attendu', 'green', 0, 2],
-  demarrage: ['projets', 'À démarrer', 'pink', 1, 3],
-  maquettes: ['projets', 'Maquettes en cours', 'pink', 1, 3],
+  demarrage: ['projets', 'Maquettes à faire', 'pink', 1, 3],
+  maquettes: ['projets', 'Maquettes à faire', 'pink', 1, 3],
   chez: ['projets', 'Chez le client', 'beige', 0, 4],
   retours: ['projets', 'Retours à traiter', 'pink', 1, 4],
-  valide: ['projets', 'Validé, solde à demander', 'green', 1, 5],
+  valide: ['projets', 'Solde attendu', 'beige', 0, 5],
   solde: ['projets', 'Solde attendu', 'beige', 0, 5],
   livraison: ['projets', 'À livrer', 'pink', 1, 6],
   livre: ['projets', 'Livré', 'green', 0, 7],
@@ -26,22 +26,12 @@ export const S = {
   a_acompte: ['audits', 'Acompte attendu', 'beige', 0, 2],
   a_cours: ['audits', 'Audit à faire', 'pink', 1, 3],
   a_solde: ['audits', 'Solde attendu', 'beige', 0, 4],
-  a_rapport: ['audits', 'Rapport à envoyer', 'pink', 1, 5],
+  a_rapport: ['audits', 'Rapport remis', 'green', 0, 6],
   a_envoye: ['audits', 'Rapport remis', 'green', 0, 6],
-  a_question: ['audits', 'Question reçue', 'pink', 1, 5],
-}
-export const FRISE_PROJET = ['Demande', 'Devis', 'Acompte', 'Maquettes', 'Retours', 'Solde', 'Livraison']
-export const FRISE_AUDIT = ['Demande', 'Devis', 'Acompte', 'Audit', 'Solde', 'Rapport']
-export const SECTIONS = {
-  demandes: ['Demandes.', 'Ce qui arrive du tunnel de devis.'],
-  devis: ['Devis.', 'Envoyés par AIRA, avec la réponse du client.'],
-  projets: ['Projets.', 'De l’acompte à la livraison.'],
-  audits: ['Audits UX express.', 'Une offre à part, avec son propre suivi.'],
-  clients: ['Clients.', 'Tous ceux qui ont envoyé une demande.'],
-  contenu: ['Contenu du site.', 'Vos études de cas. Elles ne s’affichent pas encore dans « Travaux ».'],
+  a_question: ['audits', 'Rapport remis', 'green', 0, 6],
 }
 export const TARIFS = [['simple', 'Écran simple'], ['standard', 'Écran standard'], ['complexe', 'Écran complexe'], ['terrain', 'Recherche terrain, par jour'], ['audit', 'Audit UX express'], ['tests', 'Test avec 5 utilisateurs'], ['site', 'Maquettes de site, à partir de']]
-export const NIVEAUX = ['simple', 'standard', 'complexe']
+const NIVEAUX = ['simple', 'standard', 'complexe']
 export const NOMS_NIVEAUX = ['Simple', 'Standard', 'Complexe']
 export const A_CREER = [['logo', 'Logo à créer', 100000], ['charte', 'Charte graphique à créer', 150000], ['design system', 'Design system à créer', 200000]]
 
@@ -82,133 +72,99 @@ export const prixLigne = (l, tarifs) => l.prix ?? tarifs[NIVEAUX[l.lv]]
 export const totalDevis = (br, t) => br.lignes.reduce((s, l) => s + prixLigne(l, t), 0) + (br.terrain ? t.terrain : 0) + (br.tests ? t.tests : 0)
 export const bornes = (texte) => (texte || '').split('–').map((x) => Number(x.replace(/\D/g, ''))).filter(Boolean)
 
-const dans = (jours) => new Date(Date.now() + jours * 86400000).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })
 export const enLien = (u) => (/^https?:\/\//i.test(u) ? u.trim() : `https://${u.trim()}`)
 
-/* outils : { modale(cfg), faire(patch, texte, genre, message), editer(), etude() } */
+// Le message de relance, envoyé par WhatsApp (ou e-mail), jamais dans l'espace.
+export function relanceDe(d) {
+  const salut = prenomDe(d) ? `Bonjour ${prenomDe(d)}` : 'Bonjour', reste = fmt(d.total - Math.round(d.total / 2))
+  const t = {
+    envoye: `avez-vous pu regarder votre devis de ${fmt(d.total)} FCFA ? Je reste disponible si vous avez une question.`,
+    a_devis: `avez-vous pu regarder le devis de votre audit (${fmt(d.total)} FCFA) ?`,
+    acompte: `votre projet démarre dès l’acompte de ${fmt(d.total / 2)} FCFA.`,
+    a_acompte: 'votre audit commence dès l’acompte.',
+    chez: 'avez-vous pu regarder vos maquettes ? Vos commentaires me permettront d’avancer.',
+    valide: `vos maquettes sont validées. Il reste le solde de ${reste} FCFA pour recevoir vos fichiers.`,
+    solde: `vos maquettes sont validées. Il reste le solde de ${reste} FCFA pour recevoir vos fichiers.`,
+    a_solde: `votre rapport est prêt. Il reste le solde de ${reste} FCFA pour l’ouvrir.`,
+  }[d.statut] || 'je reviens vers vous pour votre projet.'
+  return `${salut}, ${t}`
+}
+
+/* outils : { modale(cfg), faire(patch, texte, genre, message), editer(), etude(), ecrire(texte), relancer() }
+   Les mêmes actions que la page de test validée. */
 export function actionsDe(d, tarifs, o) {
   // téléphone et ordinateur demandés ensemble : deux audits
   const prixAudit = d.deux ? tarifs.audit * 2 : tarifs.audit
-  const moitie = fmt(d.total / 2), moitieAudit = fmt(prixAudit / 2), pr = prenomDe(d)
+  const moitie = fmt(d.total / 2), reste = fmt(d.total - Math.round(d.total / 2)), pr = prenomDe(d)
   const salut = pr ? `Bonjour ${pr}` : 'Bonjour'
   const A = (label, run, genre, off) => ({ label, run, off: !!off, genre: genre || 'plein' })
   const M = (titre, texte, ok, champs, fait) => () => o.modale({ kicker: nomDe(d), titre, texte, ok, champs, fait })
-  const rappel = (msg) => M('Rappeler le client', 'Le message apparaît dans son espace. Rien n’est envoyé sur WhatsApp.', 'Envoyer le rappel', [['Message', msg, 3]], (v) => o.faire({}, v[0], 'message', 'Rappel envoyé.'))
-  const question = (suite) => M('Poser une question', 'La question apparaît dans son espace.', 'Envoyer', [['Votre question', '', 3]], (v) => o.faire(suite ? { statut: suite } : {}, v[0], 'message', 'Question envoyée.'))
-  const recu = (titre, montant, suite, confirmation) => M(titre, 'Un paiement en ligne fait avancer le dossier tout seul. Ici, vérifiez la réception avant de confirmer.', 'Confirmer la réception', [['Montant reçu (FCFA)', montant, 1], ['Moyen de paiement', 'Wave', 1]], (v) => o.faire({ statut: suite }, `Reçu : ${v[0]} FCFA par ${v[1]}.`, 'etape', confirmation))
-  const classer = M('Classer ce dossier ?', 'Il reste dans la fiche du client.', 'Classer', [], () => o.faire({ statut: 'classe' }, 'Classé sans suite.', 'etape', 'Dossier classé.'))
-  const f = { titre: 'À VOUS DE JOUER', texte: '', gros: '', note: '', actions: [] }
-  const attente = 'EN ATTENTE DU CLIENT'
+  const relancer = A(`Relancer ${pr || 'le client'}`, o.relancer)
+  const question = A('Poser une question avant', () => o.ecrire(`${salut}, merci pour votre demande. Avant de préparer votre devis : `), 'lien')
+  const refuser = (suite) => A('Refuser la demande', M('Refuser la demande', `${nomDe(d)} recevra votre message. Restez courtois : il reviendra peut-être.`, 'Refuser la demande', [['La raison, en une phrase', 'Bonjour, merci pour votre demande. Nous ne pouvons malheureusement pas la prendre en charge.', 3]], (v) => o.faire({ statut: suite }, v[0], 'message', 'Demande refusée.')), 'lien')
+  const paiement = (montant, patch) => A('Paiement reçu hors du site ?', M('Paiement reçu hors du site', `Par exemple, ${nomDe(d)} vous a payé par Wave en direct ou en espèces. Le dossier avance comme pour un paiement en ligne.`, 'Enregistrer le paiement', [['Montant reçu (FCFA)', montant, 1], ['Moyen de paiement', 'Wave', 1]], (v) => o.faire(patch, `Reçu : ${v[0]} FCFA par ${v[1]}.`, 'etape', 'Paiement enregistré.')), 'lien')
+  const lien = (titre, texte, ok, label, valeur, mot, patch, fait) => M(titre, texte, ok, [[label, valeur, 1], ['Mot au client', mot, 3]], (v) => o.faire(patch(enLien(v[0])), v[1], 'message', fait))
+  const maintenant = () => new Date().toISOString()
+  const attente = 'Rien à faire : le lien lui a été envoyé.'
+  const f = { texte: '', gros: '', note: '', actions: [] }
   switch (d.statut) {
-    case 'nouveau':
+    case 'nouveau': case 'question': case 'modif':
       f.texte = 'Répondez sous 24 h.'; f.gros = d.fourchette || ''; f.note = 'FCFA, fourchette vue par le client'
-      f.actions = [A('Préparer le devis', o.editer), A('Poser une question', question('question'), 'blanc'), A('Décliner la demande', M('Décliner cette demande ?', 'Elle reste visible dans « Demandes », filtre Déclinée.', 'Décliner et envoyer', [['Message au client', 'Bonjour, nous ne pouvons pas prendre ce projet pour le moment. Merci de votre confiance.', 3]], (v) => o.faire({ statut: 'declinee' }, v[0], 'message', 'Demande déclinée.')), 'lien')]
+      f.actions = [A('Préparer le devis', o.editer), question, refuser('declinee')]
       break
-    case 'question':
-      f.titre = attente; f.texte = 'Votre question est envoyée.'
-      f.actions = [A('Relancer', rappel(`${salut}, avez-vous vu ma question ?`), 'blanc'), A('Préparer le devis quand même', o.editer, 'blanc')]
-      break
-    case 'declinee':
-      f.titre = 'DEMANDE DÉCLINÉE'; f.texte = 'Rien à faire.'
-      f.actions = [A('Rouvrir la demande', () => o.faire({ statut: 'nouveau' }, 'Demande rouverte.', 'etape', 'Demande rouverte.'), 'blanc')]
-      break
-    case 'envoye':
-      f.titre = attente; f.texte = 'Devis envoyé, valable 7 jours.'; f.gros = `${fmt(d.total)} FCFA`
-      f.actions = [A('Relancer', rappel(`${salut}, avez-vous pu regarder le devis ?`), 'blanc')]
-      break
-    case 'modif':
-      f.texte = 'Le client veut un changement.'; f.gros = `${fmt(d.total)} FCFA`; f.note = 'Devis actuel'
-      f.actions = [A('Modifier le devis', o.editer), A('Répondre sans changer', M('Répondre au client', 'Le devis reste le même et repasse en attente.', 'Envoyer', [['Votre réponse', '', 3]], (v) => o.faire({ statut: 'envoye', envoye_le: new Date().toISOString() }, v[0], 'message', 'Réponse envoyée.')), 'blanc')]
-      break
-    case 'refuse':
-      f.texte = 'Le client a refusé.'; f.gros = `${fmt(d.total)} FCFA`
-      f.actions = [A('Proposer une version réduite', o.editer), A('Classer sans suite', classer, 'blanc')]
-      break
-    case 'expire':
-      f.texte = 'Le devis a expiré.'; f.gros = `${fmt(d.total)} FCFA`
-      f.actions = [A('Réactiver 7 jours', M('Réactiver le devis', 'Le client voit ce message dans son espace.', 'Réactiver et envoyer', [['Message', `${salut}, je réactive votre devis pour 7 jours.`, 3]], (v) => o.faire({ statut: 'envoye', envoye_le: new Date().toISOString() }, v[0], 'message', 'Devis réactivé.'))), A('Classer sans suite', classer, 'blanc')]
-      break
-    case 'classe':
-      f.titre = 'DOSSIER CLASSÉ'; f.texte = 'Rien à faire.'
-      f.actions = [A('Rouvrir', o.editer, 'blanc')]
-      break
-    case 'acompte':
-      f.titre = 'DEVIS ACCEPTÉ'; f.texte = 'Le projet démarre dès l’acompte reçu.'; f.gros = `${moitie} FCFA`; f.note = 'Acompte attendu'
-      f.actions = [A('J’ai reçu l’acompte', recu('Acompte reçu ?', moitie, 'demarrage', 'Projet créé.')), A('Rappeler', rappel(`${salut}, votre projet démarre dès l’acompte de ${moitie} FCFA.`), 'blanc')]
-      break
-    case 'demarrage':
-      f.texte = 'Annoncez une date et lancez le projet.'
-      f.actions = [A('Lancer le projet', M('Lancer le projet', 'Le client voit la date dans Mon espace.', 'Informer et commencer', [['Date de livraison prévue', dans(20), 1], ['Mot au client', `${salut}, on commence.`, 3]], (v) => o.faire({ statut: 'maquettes', livraison: v[0] }, `${v[1]} Livraison prévue : ${v[0]}.`, 'message', 'Projet lancé.')))]
-      break
-    case 'maquettes':
-      f.texte = d.question ? 'Le client doit d’abord trancher votre question.' : 'Envoyez les maquettes quand elles sont prêtes.'
-      f.actions = [A('Envoyer les maquettes', M('Envoyer les maquettes', 'Le client les commente et les valide dans Mon espace.', 'Envoyer au client', [['Lien du prototype Figma', '', 1], ['Ce qu’il faut regarder', 'Le parcours principal.', 3]], (v) => o.faire({ statut: 'chez', lien_maquettes: enLien(v[0]), commentaires: [] }, `Maquettes envoyées. ${v[1]}`, 'message', 'Maquettes envoyées.'))),
-        A('Point à décider', M('Point à décider', 'Une question avec deux choix évite les longs échanges.', 'Envoyer au client', [['Question', '', 2], ['Choix 1', 'Oui', 1], ['Choix 2', 'Non', 1]], (v) => o.faire({ question: v }, `À décider : ${v[0]} (${v[1]} / ${v[2]})`, 'message', 'Question envoyée.')), 'blanc', !!d.question)]
-      break
-    case 'chez':
-      f.titre = attente; f.texte = 'Les maquettes sont chez le client.'
-      f.actions = [A('Relancer', rappel(`${salut}, avez-vous pu regarder les maquettes ?`), 'blanc')]
-      break
-    case 'retours': {
-      const reste = d.commentaires.filter((c) => !c.done).length
-      f.texte = reste ? `Répondez à chaque commentaire (${reste} à traiter).` : 'Tout est traité. Renvoyez la nouvelle version.'
-      f.actions = [A('Envoyer la nouvelle version', M('Envoyer la nouvelle version', 'Le client la voit dans Mon espace.', 'Envoyer', [['Lien du prototype Figma', d.lien_maquettes || '', 1], ['Ce qui a changé', 'Vos remarques sont prises en compte.', 3]], (v) => o.faire({ statut: 'chez', commentaires: [], lien_maquettes: enLien(v[0]) }, `Nouvelle version. ${v[1]}`, 'message', 'Nouvelle version envoyée.')), 'plein', reste > 0)]
+    case 'envoye': {
+      const jours = d.envoye_le ? 7 - Math.floor((Date.now() - new Date(d.envoye_le)) / 86400000) : 7
+      f.texte = `${attente} ${jours > 0 ? `Le devis expire dans ${jours} jour${jours > 1 ? 's' : ''}.` : 'Le devis a expiré.'}`
+      f.actions = [relancer, paiement(moitie, { statut: 'maquettes', acompte_paye_le: maintenant() })]
       break
     }
-    case 'valide':
-      f.texte = 'Demandez le solde avant de livrer.'; f.gros = `${moitie} FCFA`; f.note = 'Solde'
-      f.actions = [A('Demander le solde', M('Demander le solde', 'Le message apparaît dans son espace.', 'Envoyer la demande', [['Message', `${salut}, il reste ${moitie} FCFA avant la livraison.`, 3]], (v) => o.faire({ statut: 'solde' }, v[0], 'message', 'Solde demandé.')))]
+    case 'acompte':
+      f.texte = 'Devis accepté. Le projet démarre dès l’acompte.'; f.gros = `${moitie} FCFA`
+      f.actions = [relancer, paiement(moitie, { statut: 'maquettes', acompte_paye_le: maintenant() })]
       break
-    case 'solde':
-      f.titre = attente; f.texte = 'Les fichiers partent après le solde.'; f.gros = `${moitie} FCFA`
-      f.actions = [A('J’ai reçu le solde', recu('Solde reçu ?', moitie, 'livraison', 'Solde enregistré.')), A('Rappeler', rappel(`${salut}, il reste le solde de ${moitie} FCFA.`), 'blanc')]
+    case 'demarrage': case 'maquettes':
+      f.texte = `Acompte reçu : ${moitie} FCFA.`
+      f.actions = [A('Envoyer les maquettes', lien('Envoyer les maquettes', `${nomDe(d)} les verra dans son espace, écran par écran.`, 'Envoyer les maquettes', 'Lien Figma', '', `${salut}, vos maquettes sont prêtes. Dites-moi ce que vous en pensez.`, (u) => ({ statut: 'chez', lien_maquettes: u, commentaires: [] }), 'Maquettes envoyées.'))]
+      break
+    case 'chez':
+      f.texte = attente; f.actions = [relancer]
+      break
+    case 'retours': {
+      const n = d.commentaires.length
+      f.texte = `${n} commentaire${n > 1 ? 's' : ''} à traiter.`
+      f.actions = [A('Envoyer la nouvelle version', lien('Envoyer la nouvelle version', 'Ses commentaires sont marqués comme traités.', 'Envoyer la nouvelle version', 'Lien Figma', d.lien_maquettes || '', `${salut}, la nouvelle version de vos maquettes est prête.`, (u) => ({ statut: 'chez', lien_maquettes: u, commentaires: [] }), 'Nouvelle version envoyée.'))]
+      break
+    }
+    case 'valide': case 'solde':
+      f.texte = attente; f.gros = `${reste} FCFA`
+      f.actions = [relancer, paiement(reste, { statut: 'livraison', solde_paye_le: maintenant() })]
       break
     case 'livraison':
-      f.texte = 'Tout est payé. Livrez les fichiers.'
-      f.actions = [A('Livrer les fichiers', M('Livrer le projet', 'Le client reçoit le lien dans Mon espace.', 'Livrer', [['Lien des fichiers Figma', '', 1], ['Message', 'Voici vos fichiers. Vos développeurs peuvent les utiliser.', 3]], (v) => o.faire({ statut: 'livre', lien_fichiers: enLien(v[0]) }, v[1], 'message', 'Projet livré.')))]
+      f.texte = 'Tout est payé et les maquettes sont validées.'
+      f.actions = [A('Livrer les fichiers', lien('Livrer les fichiers', `${nomDe(d)} les trouvera dans son espace.`, 'Livrer', 'Lien des fichiers', '', `${salut}, vos fichiers sont prêts.`, (u) => ({ statut: 'livre', lien_fichiers: u }), 'Fichiers livrés.'))]
       break
     case 'livre':
-      f.titre = 'PROJET TERMINÉ'; f.texte = 'Payé et livré.'
-      f.actions = [A('Publier en étude de cas', () => o.etude(nomDe(d), d.quoi), 'blanc')]
+      f.texte = 'Payé et livré.'
+      f.actions = [A('Publier une étude de cas', () => o.etude(nomDe(d), d.quoi))]
       break
     case 'a_nouveau':
       f.texte = 'Envoyez le devis de l’audit.'; f.gros = `${fmt(prixAudit)} FCFA`
-      f.actions = [A('Envoyer le devis', M('Envoyer le devis d’audit', `Acompte : ${moitieAudit} FCFA, solde avant le rapport.`, 'Envoyer', [], () => o.faire({ statut: 'a_devis', total: prixAudit, version: d.version + 1, envoye_le: new Date().toISOString() }, `Devis d’audit envoyé : ${fmt(prixAudit)} FCFA.`, 'etape', 'Devis envoyé.'))), A('Poser une question', question(), 'blanc')]
+      f.actions = [A('Envoyer le devis', M('Envoyer le devis d’audit', `Acompte : ${fmt(prixAudit / 2)} FCFA, le solde avant le rapport.`, 'Envoyer', [['Mot au client', `${salut}, voici le devis de votre audit.`, 3]], (v) => o.faire({ statut: 'a_devis', total: prixAudit, version: d.version + 1, envoye_le: maintenant() }, v[0], 'message', 'Devis envoyé.'))), question, refuser('a_refuse')]
       break
-    case 'a_devis':
-      f.titre = attente; f.texte = 'Devis d’audit envoyé.'; f.gros = `${fmt(d.total)} FCFA`
-      f.actions = [A('Relancer', rappel(`${salut}, avez-vous vu le devis ?`), 'blanc')]
+    case 'a_devis': case 'a_acompte':
+      f.texte = attente; f.gros = `${fmt(d.total)} FCFA`
+      f.actions = [relancer, paiement(moitie, { statut: 'a_cours', acompte_paye_le: maintenant() })]
       break
-    case 'a_refuse':
-      f.titre = 'DEVIS REFUSÉ'; f.texte = 'Rien à faire.'
-      f.actions = [A('Renvoyer un devis', () => o.faire({ statut: 'a_nouveau' }, 'Dossier rouvert.', 'etape', 'Dossier rouvert.'), 'blanc')]
+    case 'a_cours':
+      f.texte = `Acompte reçu : ${moitie} FCFA.`
+      f.actions = [A('Envoyer le rapport', lien('Envoyer le rapport', `${nomDe(d)} le voit tout de suite, et l’ouvre après le solde.`, 'Envoyer le rapport', 'Lien du rapport', '', `${salut}, votre rapport d’audit est prêt. Il reste le solde de ${reste} FCFA pour l’ouvrir.`, (u) => ({ statut: 'a_solde', lien_rapport: u }), 'Rapport envoyé.'))]
       break
-    case 'a_acompte':
-      f.titre = attente; f.texte = 'L’audit commence après l’acompte.'; f.gros = `${moitie} FCFA`
-      f.actions = [A('J’ai reçu l’acompte', recu('Acompte reçu ?', moitie, 'a_cours', 'L’audit peut commencer.')), A('Rappeler', rappel(`${salut}, l’audit commence dès l’acompte.`), 'blanc')]
-      break
-    case 'a_cours': {
-      const pret = d.points.every((p) => p.trim())
-      f.texte = pret ? 'Le rapport peut être marqué prêt.' : 'Notez les 3 points à corriger.'
-      f.actions = [A('Rapport prêt', () => o.faire({ statut: 'a_solde', points: d.points }, `Rapport prêt. Solde de ${moitie} FCFA demandé.`, 'etape', 'Solde demandé.'), 'plein', !pret)]
-      break
-    }
     case 'a_solde':
-      f.titre = attente; f.texte = 'Le rapport reste bloqué jusqu’au solde.'; f.gros = `${moitie} FCFA`
-      f.actions = [A('J’ai reçu le solde', recu('Solde reçu ?', moitie, 'a_rapport', 'Solde enregistré.')), A('Rappeler', rappel(`${salut}, votre rapport est prêt, il reste le solde.`), 'blanc')]
-      break
-    case 'a_rapport':
-      f.texte = 'Tout est payé. Envoyez le rapport.'
-      f.actions = [A('Envoyer le rapport', M('Envoyer le rapport', 'Le client pourra poser des questions.', 'Envoyer', [['Lien du rapport (PDF sur Drive, par exemple)', '', 1], ['Mot au client', 'Voici votre rapport.', 3]], (v) => o.faire({ statut: 'a_envoye', lien_rapport: enLien(v[0]) }, v[1], 'message', 'Rapport envoyé.')))]
-      break
-    case 'a_envoye':
-      f.titre = 'AUDIT TERMINÉ'; f.texte = 'Rapport remis.'
-      break
-    case 'a_question':
-      f.texte = 'Le client a une question sur le rapport.'
-      f.actions = [A('Répondre', M('Répondre au client', 'La réponse s’ajoute à l’échange.', 'Envoyer', [['Votre réponse', '', 3]], (v) => o.faire({ statut: 'a_envoye' }, v[0], 'message', 'Réponse envoyée.')))]
+      f.texte = attente; f.gros = `${reste} FCFA`
+      f.actions = [relancer, paiement(reste, { statut: 'a_envoye', solde_paye_le: maintenant() })]
       break
     default:
+      f.texte = 'Rien à faire.'
   }
   return f
 }
