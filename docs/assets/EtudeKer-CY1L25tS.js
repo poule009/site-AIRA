@@ -1,1 +1,0 @@
-import{j as r}from"./index-DTqJNAJ1.js";import{E as t}from"./EtudeCas-DFNNiJYx.js";import"./7e0f02ab02-DmKxPuvf.js";function m(){return r.jsx(t,{cle:"ker"})}export{m as default};
