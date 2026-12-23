@@ -34,7 +34,7 @@ const Ligne = ({ gauche, droite }) => (
 function Ticket({ r, etape, etat, onCalcul }) {
   const fin = {
     1: 'Elle se précise à chaque étape.',
-    2: 'Les créations demandées entrent dans le périmètre.',
+    2: aCreer(etat) ? 'Les créations demandées entrent dans le périmètre.' : 'Elle se précise à chaque étape.',
     3: 'Estimation indicative. Un devis définitif vous sera transmis après étude de votre demande.',
   }[etape]
   return (
@@ -167,7 +167,7 @@ export default function TunnelBureau({ page }) {
                   {[['creerLogo', 'Un logo', AJOUTS.logo], ['creerCharte', 'Une charte graphique', AJOUTS.charte], ['creerDS', 'Un design system', AJOUTS.designSystem]].filter(([k]) => !(r.dsSeul && k === 'creerDS')).map(([k, nom, prix]) => <Option key={k} className="tnb-option--haute" actif={etat[k]} onClick={() => maj({ [k]: !etat[k] })}><span className="tnb-option__titre">{nom}</span><span className="tnb-option__detail">+ {fcfa(prix)} FCFA</span></Option>)}
                 </div>
                 <Question>Décrivez votre besoin</Question>
-                <textarea className="tnb-zone" aria-label="Décrivez votre besoin" rows={3} placeholder="Ex. une application web pour suivre nos commandes et nos livraisons, avec un espace pour chaque client." value={etat.besoin} onChange={(ev) => maj({ besoin: ev.target.value })} />
+                <textarea className="tnb-zone" aria-label="Décrivez votre besoin" rows={3} placeholder={r.dsSeul ? 'Ex. nos écrans n’ont pas tous les mêmes boutons ni les mêmes couleurs.' : etat.prestation === 'refonte' ? 'Ex. les clients ne trouvent pas le bouton pour commander.' : 'Ex. une application web pour suivre nos commandes et nos livraisons, avec un espace pour chaque client.'} value={etat.besoin} onChange={(ev) => maj({ besoin: ev.target.value })} />
                 <p className="tnb-facultatif">Cahier des charges ou lien de référence <span>(facultatif)</span></p>
                 <div className="tnb-ligne-saisie">
                   <input className="tnb-saisie" aria-label="Lien de référence" placeholder="Coller un lien (Figma, Drive, site existant)" value={etat.lien} onChange={(ev) => maj({ lien: ev.target.value })} />
