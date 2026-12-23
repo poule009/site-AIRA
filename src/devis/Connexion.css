@@ -261,3 +261,5 @@
 .connexion__77-123-45-67-1 { font-size:17px; line-height:24px; }
 .connexion__bouton-1 { margin-top:8px; }
 .connexion__je-n-ai-plus-acces-a-ce-code-1 { align-self:center; padding:10px 0; font-size:15px; font-weight:600; }
+
+.connexion__erreur, .codeacces__erreur { margin: 0; font-family: var(--font-sans); font-size: 14px; line-height: 20px; color: #d81e5b; text-align: center; }

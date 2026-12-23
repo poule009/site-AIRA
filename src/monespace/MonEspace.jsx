@@ -6,6 +6,8 @@ import MonEspaceMobile from './Mobile.jsx'
 import MenuBlanc from '../bureau/MenuBlanc.jsx'
 import { mesure } from '../bureau/mesure.js'
 import { ecrire, lire } from '../stockage.js'
+import { deconnecter, synchroniser } from '../devis/compte.js'
+import { messageDePaiement, payer, retourDePaiement } from '../devis/paiement.js'
 import { NavCtx } from './nav.jsx'
 import { ETATS, ETAT_DE_PAGE, TITRES, TEXTES_AUDIT } from './etats.jsx'
 import * as Ecrans from './Ecrans.jsx'
@@ -30,7 +32,7 @@ function Aside({ etat, page }) {
           <>
             <A to="main" aria-current="true" className="me-demande me-demande--actif">
               <span className="me-demande__titre">{(donnees().demande || {}).prestation || 'Ma demande'}</span>
-              <span className="me-demande__sous">{!donnees().demande ? 'Votre demande' : donnees().demande.audit ? donnees().demande.appareil || 'Audit' : donnees().demande.volume + ' écrans · ' + donnees().demande.complexite}</span>
+              <span className="me-demande__sous">{!donnees().demande ? 'Votre demande' : donnees().demande.audit ? donnees().demande.appareil || 'Audit' : donnees().demande.volume ? donnees().demande.volume + ' écrans · ' + donnees().demande.complexite : 'Votre demande'}</span>
               <span className="me-pastille" style={{ background: e.bg, color: e.couleur }}>{e.icone}{e.texte}</span>
             </A>
             {!donnees().demande && (<A to="mesDemandes" className="me-demande me-demande--fin">
@@ -47,7 +49,7 @@ function Aside({ etat, page }) {
         </A>
         <p className="me-note">Sans repasser par le site : vos coordonnées sont déjà connues.</p>
       </section>
-      <button type="button" className="me-deco" onClick={() => { ecrire('session', false); window.location.assign(import.meta.env.BASE_URL) }}>Se déconnecter</button>
+      <button type="button" className="me-deco" onClick={() => { deconnecter(); window.location.assign(import.meta.env.BASE_URL) }}>Se déconnecter</button>
       <section className="me-carte">
         <h2 className="me-question">Une question ?</h2>
         <p className="me-texte">Écrivez-nous, une vraie personne vous répond.</p>
@@ -62,14 +64,17 @@ function MonEspaceBureau() {
   const { page: param } = useParams()
   const [etat, setEtat] = useState(() => (ETATS[lire(CLE, 'envoyee')] ? lire(CLE, 'envoyee') : 'envoyee'))
   const D = useMemo(donnees, [])
-  const [toast, setToast] = useState('')
+  const [toast, setToast] = useState(messageDePaiement)
+  const reel = !!D.demande?.dossier
   const [haut, setHaut] = useState(110)
 
-  const page = param && PAGES.includes(param) ? param : D.demande ? ETATS[etat].page : 'nouveau'
+  let page = param && PAGES.includes(param) ? param : D.demande ? ETATS[etat].page : 'nouveau'
+  // avec un vrai dossier, seule la base fixe l'étape, et le paiement ne passe que par la page de paiement
+  if (reel && ((ETAT_DE_PAGE[page] && ETAT_DE_PAGE[page] !== etat) || page.startsWith('paiement'))) page = ETATS[etat].page
   // l'écran affiché fixe l'état de la demande quand il en représente un
   useEffect(() => {
     const e = ETAT_DE_PAGE[page]
-    if (e && e !== etat) { setEtat(e); ecrire(CLE, e) }
+    if (!reel && e && e !== etat) { setEtat(e); ecrire(CLE, e) }
   }, [page]) // eslint-disable-line react-hooks/exhaustive-deps
   useLayoutEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }) }, [page])
   useEffect(() => {
@@ -82,9 +87,10 @@ function MonEspaceBureau() {
   const cible = useCallback((to) => (to === 'main' ? ETATS[etat].page : to), [etat])
   const urlDe = useCallback((to) => (to === '#' ? '#' : to.startsWith('/') ? to : `/mon-espace/${cible(to)}`), [cible])
   const aller = useCallback((to, externe) => {
-    if (externe || to.startsWith('/')) navigate(to)
+    if (reel && (to === 'paiementAcompte' || to === 'paiementSolde')) payer(setToast)
+    else if (externe || to.startsWith('/')) navigate(to)
     else navigate(`/mon-espace/${cible(to)}`)
-  }, [navigate, cible])
+  }, [navigate, cible, reel])
   const prevenir = useCallback((t) => setToast(t ? `« ${t} » sera actif quand le site sera relié au serveur.` : 'Action disponible bientôt.'), [])
   const ctx = useMemo(() => ({ aller, etat, page, prevenir, urlDe }), [aller, etat, page, prevenir, urlDe])
 
@@ -127,6 +133,10 @@ function useClair() {
 export default function MonEspace() {
   useClair()
   const bureau = useBureau()
-  if (!lire('session', false)) return <Navigate to="/connexion" replace />
+  // on relit le dossier à chaque visite, avant d'afficher la page
+  const [pret, setPret] = useState(() => !lire('compte', null))
+  useEffect(() => { if (!pret) synchroniser().then(retourDePaiement).finally(() => setPret(true)) }, [pret])
+  if (!lire('session', false) || !lire('compte', null)) return <Navigate to="/connexion" replace />
+  if (!pret) return <div style={{ minHeight: '100vh' }} />
   return bureau ? <MonEspaceBureau /> : <MonEspaceMobile />
 }

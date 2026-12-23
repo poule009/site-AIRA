@@ -1,3 +1,4 @@
+import { demanderCode, verifierCode } from '../devis/compte.js'
 import { sansBase } from '../base.js'
 import { avecInteractions } from './interactions.jsx'
 import { lire, ecrire } from '../stockage.js'
@@ -56,8 +57,14 @@ function installerSaisie(racine, nav, canal) {
     if (!a) return
     ev.preventDefault(); ev.stopPropagation()
     if (!valide(champ.value)) { messageErreur(champ, message); champ.focus(); return }
-    ecrire('connexion.contact', { canal, valeur: champ.value.trim() })
-    nav('/connexion/code')
+    if (canal !== 'email' || a.dataset.envoi) return
+    a.dataset.envoi = '1'
+    demanderCode(champ.value).then((probleme) => {
+      delete a.dataset.envoi
+      if (probleme) { messageErreur(champ, probleme); return }
+      ecrire('connexion.contact', { canal, valeur: champ.value.trim() })
+      nav('/connexion/code')
+    })
   }, true))
   return () => fin.forEach((f) => f())
 }
@@ -123,13 +130,20 @@ function installerCode(racine, nav, mode = 'connexion') {
       else { const m = messageErreur(saisie, 'Code incorrect. Réessayez ou demandez un nouveau code.'); m.style.top = cases[0].offsetTop - 22 + 'px'; saisie.focus() }
       return
     }
-    if (v.length === 6 && v !== '000000') { ecrire('session', true); nav('/mon-espace') }
-    else if (sansBase(location.pathname) === '/connexion/code-incorrect') { saisie.value = ''; rendre(); saisie.focus() }
-    else nav('/connexion/code-incorrect')
+    if (!contact?.valeur) { nav('/connexion/email'); return }
+    if (v.length !== 6 || saisie.disabled) return
+    saisie.disabled = true
+    verifierCode(contact.valeur, v).then((ok) => {
+      saisie.disabled = false
+      if (ok) nav('/mon-espace')
+      else if (sansBase(location.pathname) === '/connexion/code-incorrect') { saisie.value = ''; rendre(); saisie.focus() }
+      else nav('/connexion/code-incorrect')
+    })
   }
   fin.push(ecouteur(racine, 'click', (ev) => {
     const a = ev.target.closest && ev.target.closest('a[href]')
     if (!a || a.closest('.mb')) return
+    if (mode === 'connexion' && a.getAttribute('href').endsWith('/connexion/code-renvoye') && contact?.valeur) demanderCode(contact.valeur)
     if (!(mode === 'devis' ? /Accepter le devis/ : /Entrer/).test(a.textContent)) return
     ev.preventDefault(); ev.stopPropagation()
     entrer()

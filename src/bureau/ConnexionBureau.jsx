@@ -1,6 +1,5 @@
 import { MenuFixe } from './interactions.jsx'
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
-import ConnWhatsapp from './espace/ConnWhatsapp.jsx'
 import ConnEmail from './espace/ConnEmail.jsx'
 import ConnCode from './espace/ConnCode.jsx'
 import ConnCodeIncorrect from './espace/ConnCodeIncorrect.jsx'
@@ -10,15 +9,15 @@ import ConnAide from './espace/ConnAide.jsx'
 import ConnWhatsappOuvre from './espace/ConnWhatsappOuvre.jsx'
 import { connexionSaisie, connexionCode } from './espaceInter.jsx'
 
-const WhatsappDyn = connexionSaisie(ConnWhatsapp, 'whatsapp')
 const EmailDyn = connexionSaisie(ConnEmail, 'email')
 const CodeDyn = connexionCode(ConnCode)
 const CodeIncorrectDyn = connexionCode(ConnCodeIncorrect)
 const CodeRenvoyeDyn = connexionCode(ConnCodeRenvoye)
 
+// Le code part par e-mail : l'ancienne page WhatsApp renvoie vers la page e-mail.
 function Saisie() {
   const { state } = useLocation()
-  return state?.canal === 'email' ? <Navigate to="/connexion/email" replace state={state} /> : <WhatsappDyn />
+  return <Navigate to="/connexion/email" replace state={state} />
 }
 
 export default function ConnexionBureau() {

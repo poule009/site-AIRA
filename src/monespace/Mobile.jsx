@@ -2,6 +2,8 @@ import Icone from '../components/Icone.jsx'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { donnees, infos } from './donnees.js'
+import { deconnecter } from '../devis/compte.js'
+import { messageDePaiement, payer } from '../devis/paiement.js'
 import { ecrire, lire } from '../stockage.js'
 import './mobile.css'
 
@@ -78,14 +80,23 @@ export default function MonEspaceMobile() {
   const noms = audit ? ['Demande', 'Accord', 'Acompte', 'Audit', 'Rapport'] : NOMS
   const par = D.canal === 'E-mail' ? 'par e-mail' : 'sur WhatsApp'
   const fourch = R.fourchette || '425\u00a0000 – 575\u00a0000'
-  const [f, setF] = useState({ etat: ETATS[lu] ? lu : 'envoyee', vue: D.nbDemandes ? 'home' : 'nouveau', onglet: 'projet', draft: '', toast: '', filtre: 'Toutes', modSel: 'Le budget', mod: '', raison: 'Le prix est trop élevé', ref: '', moyen: 'Wave', num: '77 123 45 67', retSel: 'Accueil', ret: '', nom: D.nom, waNum: D.wa, mail: D.mail, canal: D.canal })
+  const reel = !!R.dossier
+  const [f, setF] = useState({ etat: ETATS[lu] ? lu : 'envoyee', vue: D.demande ? 'home' : 'nouveau', onglet: 'projet', draft: '', toast: messageDePaiement(), filtre: 'Toutes', modSel: 'Le budget', mod: '', raison: 'Le prix est trop élevé', ref: '', moyen: 'Wave', num: '77 123 45 67', retSel: 'Accueil', ret: '', nom: D.nom, waNum: D.wa, mail: D.mail, canal: D.canal })
   const [msgs, setMsgs] = useState([{ me: false, t: 'Bonjour' + (D.prenomCourt ? ' ' + D.prenomCourt : '') + ', votre demande est bien reçue. ' + (D.demande && D.demande.audit ? 'Nous vérifions que l’audit est faisable.' : 'Nous préparons votre devis.'), d: 'Aujourd’hui, 14 h 40' }, { me: true, t: 'Merci ! Pouvez-vous me dire quand je le reçois ?', d: 'Aujourd’hui, 14 h 52' }, { me: false, t: 'Sous 24 h, directement ici et sur WhatsApp.', d: 'Aujourd’hui, 14 h 55' }])
   const sc = useRef(null)
   const tm = useRef(0)
   const set = (o) => setF((p) => ({ ...p, ...o }))
   useEffect(() => { ecrire(CLE, f.etat) }, [f.etat])
-  useEffect(() => () => clearTimeout(tm.current), [])
+  useEffect(() => {
+    if (f.toast) tm.current = setTimeout(() => set({ toast: '' }), 4000)
+    return () => clearTimeout(tm.current)
+  }, []) // eslint-disable-line react-hooks/exhaustive-deps
   const act = useCallback((d) => () => {
+    // vrai dossier : on part sur la page de paiement
+    if (reel && d.v === 'paiement') {
+      payer((t) => { set({ toast: t }); clearTimeout(tm.current); tm.current = setTimeout(() => set({ toast: '' }), 6000) })
+      return
+    }
     const ns = { toast: d.dl ? DL : d.t || '', vue: d.v || (D.demande ? 'home' : 'nouveau') }
     if (d.o) ns.onglet = d.o; else if (!d.v) ns.onglet = 'projet'
     if (d.e) { ns.etat = d.e; ecrire(CLE, d.e) }
@@ -382,7 +393,7 @@ export default function MonEspaceMobile() {
         <div style={st('display:flex;gap:8px')}><Puces liste={['WhatsApp', 'E-mail']} val={f.canal} on={(t) => set({ canal: t })} flex /></div>
         {bouton('Enregistrer', () => { ecrire('espace.profil', { nom: f.nom, wa: f.waNum, mail: f.mail, canal: f.canal }); act({ t: 'Coordonnées enregistrées.' })() }, S.prim, { marginTop: 22 })}
         {bouton('Annuler', act({}), S.lien, { background: 'none', border: 0, width: 'auto' })}
-        <button type="button" onClick={() => { ecrire('session', false); navigate('/') }} style={st('display:block;margin:18px auto 0;min-height:48px;padding:0 12px;border:0;background:none;font-size:15px;font-weight:600;color:#b8174c;text-decoration:underline')}>Se déconnecter</button>
+        <button type="button" onClick={() => { deconnecter(); navigate('/') }} style={st('display:block;margin:18px auto 0;min-height:48px;padding:0 12px;border:0;background:none;font-size:15px;font-weight:600;color:#b8174c;text-decoration:underline')}>Se déconnecter</button>
       </>
     ),
     nouveau: (
@@ -431,7 +442,7 @@ export default function MonEspaceMobile() {
       <div ref={sc} className="me-m__corps">
         {!home && (D.demande || vue !== 'nouveau') && <Retour onClick={act(BACK[vue] || {})} label={BACK_LABEL[vue] || 'Retour'} />}
         {corps}
-        {home && onglet === 'projet' && (
+        {!reel && home && onglet === 'projet' && (
           <button type="button" onClick={() => { set({ etat: suite[(suite.indexOf(etat) + 1) % suite.length], toast: '' }) }} style={st('display:block;margin:10px auto 0;min-height:44px;padding:0 12px;border:0;background:none;font-size:14px;font-weight:600;color:#6e6470;text-decoration:underline')}>{i < 7 ? 'Démo : passer à l’étape suivante' : 'Démo : recommencer le parcours'}</button>
         )}
       </div>

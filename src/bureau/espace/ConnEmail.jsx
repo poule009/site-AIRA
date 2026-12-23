@@ -44,13 +44,6 @@ export default function BureauEspConnEmail() {
             <h2 className="bureauespconnemail__connectez-vous-sans-mot-de-p-1">{"Connectez-vous sans mot de passe."}</h2>
             <div className="bureauespconnemail__cadre-3">
               <Link className="bureauespconnemail__retour-1" to="/">{"‹ Retour"}</Link>
-              <p className="bureauespconnemail__recevoir-le-code-par-1">{"Recevoir le code par"}</p>
-              <Link className="bureauespconnemail__cadre-4" to="/connexion">
-                <span className="bureauespconnemail__whatsapp-1">{"WhatsApp"}</span>
-                <div className="bureauespconnemail__cadre-5">
-                  <span className="bureauespconnemail__e-mail-1">{"E-mail"}</span>
-                </div>
-              </Link>
               <p className="bureauespconnemail__adresse-e-mail-1">{"Adresse e-mail"}</p>
               <div className="bureauespconnemail__cadre-6">
                 <input className="bureauespconnemail__nom-exemple-com-1" name="connexion.email" aria-label="nom@exemple.com" placeholder="nom@exemple.com" defaultValue={lire("champ.connexion.email", '')} onChange={(e) => ecrire("champ.connexion.email", e.target.value)} />

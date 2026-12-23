@@ -24,7 +24,11 @@ export function donnees() {
   const audits = liste.filter((d) => d && d.type === 'audit')
   // la demande affichée est la dernière envoyée, devis ou audit
   const derniere = [...devis, ...audits].sort((a, b) => String(a.recue).localeCompare(String(b.recue))).pop() || null
-  const demande = derniere && derniere.type === 'audit' ? ficheAudit(derniere) : derniere
+  // client connecté avec un dossier : c'est la base qui fait foi
+  const dossier = lire('dossier', null)
+  const demande = dossier
+    ? { type: 'devis', dossier: true, prestation: dossier.prestation || 'Ma demande', montant: dossier.montant, recue: dossier.date_demande, contact: { prenom: dossier.prenom || '', canal: 'email', email: dossier.email } }
+    : derniere && derniere.type === 'audit' ? ficheAudit(derniere) : derniere
   const profil = lire('espace.profil', null)
   const contact = (demande && demande.contact) || {}
   const prenom = (profil && profil.nom) || (contact.prenom || (audits.length && audits[audits.length - 1].prenom) || '').trim()
@@ -39,7 +43,7 @@ export function donnees() {
     mail: (profil && profil.mail) || contact.email || '',
     canal: (profil && profil.canal) || (contact.canal === 'email' ? 'E-mail' : 'WhatsApp'),
     jour: demande ? jour(demande.recue) : '',
-    nbDemandes: devis.length + audits.length,
+    nbDemandes: dossier ? 1 : devis.length + audits.length,
   }
 }
 
@@ -50,7 +54,7 @@ export function infos() {
   const audit = !!R.audit
   const n = String(R.fourchette || '').replace(/[^\d–-]/g, '').split(/[–-]/).map(Number).filter(Boolean)
   // montant de démonstration du devis : le milieu de la fourchette
-  const total = audit ? n[0] : n.length === 2 ? Math.round((n[0] + n[1]) / 50000) * 25000 : 650000
+  const total = R.montant ? R.montant : audit ? n[0] : n.length === 2 ? Math.round((n[0] + n[1]) / 50000) * 25000 : 650000
   const suite = audit ? R.appareil : R.volume ? R.volume + ' écrans' : ''
   return {
     audit,

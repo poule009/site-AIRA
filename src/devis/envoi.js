@@ -3,8 +3,8 @@
 // personne ne peut relire les demandes depuis le site. Ne jamais mettre ici la clé « secret ».
 import { ecrire, lire } from '../stockage.js'
 
-const BASE_URL = import.meta.env.VITE_SUPABASE_URL || 'https://rdpxyzbnfyopnoezhryr.supabase.co'
-const CLE_PUBLIQUE = import.meta.env.VITE_SUPABASE_KEY || 'sb_publishable_QnkGFVJ1kOABceQs-HG6hw_C2B0Sly-'
+export const BASE_URL = import.meta.env.VITE_SUPABASE_URL || 'https://rdpxyzbnfyopnoezhryr.supabase.co'
+export const CLE_PUBLIQUE = import.meta.env.VITE_SUPABASE_KEY || 'sb_publishable_QnkGFVJ1kOABceQs-HG6hw_C2B0Sly-'
 
 async function deposer({ type, donnees }) {
   try {
