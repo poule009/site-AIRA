@@ -79,3 +79,17 @@
 .preuve--bureau .preuve__points{margin-top:20px}
 .preuve--bureau .preuve__carte{opacity:.6;transition:opacity .5s ease,transform .5s ease,box-shadow .5s ease}
 .preuve--bureau .preuve__carte.est-actif{opacity:1;transform:translateY(-8px);box-shadow:0 22px 48px rgba(28,18,32,.14)}
+
+/* La liste des entreprises a sa propre bande, pour respirer et ressortir */
+.preuve .preuve__defile{flex:none;position:relative;margin-top:40px;padding:40px 0;background:var(--neutres-surface);-webkit-mask-image:none;mask-image:none}
+.preuve .preuve__defile::before,.preuve .preuve__defile::after{content:'';position:absolute;top:0;bottom:0;width:12%;z-index:1;pointer-events:none;background:linear-gradient(90deg,var(--neutres-surface),transparent)}
+.preuve .preuve__defile::before{left:0}
+.preuve .preuve__defile::after{right:0;transform:scaleX(-1)}
+.preuve .preuve__lg path[stroke^="var"]{stroke:var(--neutres-surface)}
+.preuve:not(.preuve--bureau) .preuve__avis{margin-top:40px}
+.preuve--bureau .preuve__defile{margin-top:48px;padding:48px 0;background:#f3f2f7}
+.preuve--bureau .preuve__defile::before,.preuve--bureau .preuve__defile::after{background:linear-gradient(90deg,#f3f2f7,transparent)}
+.preuve--bureau .preuve__lg path[stroke^="var"]{stroke:#f3f2f7}
+html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile{background:#251a2a}
+html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile::before,html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile::after{background:linear-gradient(90deg,#251a2a,transparent)}
+html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__lg path[stroke^="var"]{stroke:#251a2a}
