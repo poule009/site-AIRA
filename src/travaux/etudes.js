@@ -1,15 +1,15 @@
 import jangParler from '../assets/img/27efb4bfa9.webp'
 import jangCarte from '../assets/img/3768609ee9.webp'
-import jangCours from '../assets/img/ff7442b3f1.png'
+import jangCours from '../assets/img/ff7442b3f1.webp'
 import kerAccueil from '../assets/img/7e0f02ab02.webp'
 import kerBienvenue from '../assets/img/7e18b13813.webp'
 import kerProduit from '../assets/img/8fea62dd96.webp'
-import werImg from '../assets/img/067f4cf2cb.png'
-import yoonSuivi from '../assets/img/32a078127b.png'
-import yoonColis from '../assets/img/a1499c79f3.png'
-import ndawalImg from '../assets/img/19bfd5481f.png'
-import nattGroupe from '../assets/img/e1ec4af1f9.png'
-import nattNouveau from '../assets/img/1674f3053d.png'
+import werImg from '../assets/img/067f4cf2cb.webp'
+import yoonSuivi from '../assets/img/32a078127b.webp'
+import yoonColis from '../assets/img/a1499c79f3.webp'
+import ndawalImg from '../assets/img/19bfd5481f.webp'
+import nattGroupe from '../assets/img/e1ec4af1f9.webp'
+import nattNouveau from '../assets/img/1674f3053d.webp'
 
 // [fichier, largeur, hauteur]
 const JP = [jangParler, 640, 1392], JC = [jangCarte, 640, 1392], JQ = [jangCours, 640, 1392]

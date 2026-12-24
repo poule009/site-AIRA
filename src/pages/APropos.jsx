@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import moi from '../assets/img/a49811b113.jpg'
+import moi from '../assets/img/a49811b113.webp'
 import svg0019d0b8 from '../assets/svg/vector-0019d0b8.svg'
 import svg3d1e9c81 from '../assets/svg/vector-3d1e9c81.svg'
 import svgcc6accde from '../assets/svg/vector-cc6accde.svg'
