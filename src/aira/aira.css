@@ -1,0 +1,64 @@
+/* Aira : couleurs du site. Rose côté client, noir côté administration. */
+.aa, .aa-bouton { --ink: #1c1220; --rose: #d81e5b; --rose2: #b8174c; --bord: #e6e0d8; --gris: #6e6470; --gris2: #8c8290; --tel: #f3f2f7; --fort: var(--rose); font-family: 'Instrument Sans', system-ui, sans-serif; color: var(--ink); text-align: left; }
+.aa.aa-admin, .aa-bouton.aa-admin { --fort: var(--ink); }
+.aa *, .aa *::before, .aa *::after { box-sizing: border-box; }
+.aa button, .aa input { font-family: inherit; }
+.aa button { cursor: pointer; }
+.aa button:disabled { opacity: .5; cursor: default; }
+.aa :focus-visible, .aa-bouton:focus-visible { outline: 2px solid var(--rose); outline-offset: 2px; }
+
+.aa-bouton { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 40; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 18px 0 8px; border: 1px solid var(--bord); border-radius: 999px; background: #fff; font-size: 15px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 24px rgba(28, 18, 32, .16); }
+.aa-bouton:hover { border-color: var(--gris2); }
+
+.aa { display: flex; flex-direction: column; background: #fff; z-index: 45; }
+.aa-flottant { position: fixed; right: 16px; bottom: 16px; width: 392px; height: min(620px, calc(100dvh - 32px)); border: 1px solid var(--bord); border-radius: 20px; overflow: hidden; box-shadow: 0 16px 48px rgba(28, 18, 32, .18); }
+.aa-colonne { flex: 0 0 360px; position: sticky; top: 0; height: 100vh; border-left: 1px solid var(--bord); }
+.aa-plein { position: fixed; inset: 0; height: 100dvh; padding-bottom: env(safe-area-inset-bottom); }
+
+.aa-tete { display: flex; align-items: center; gap: 12px; padding: 12px 16px; border-bottom: 1px solid var(--bord); }
+.aa-tete div { flex: 1; min-width: 0; }
+.aa-tete strong { display: block; font: 400 20px/1.2 Kalnia, Georgia, serif; }
+.aa-tete span { display: block; font-size: 12px; color: var(--gris); }
+.aa .aa-fermer { flex: none; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; margin: 0; border: 0; border-radius: 50%; background: var(--tel); color: var(--ink); font-size: 22px; line-height: 1; }
+
+.aa-fil { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 16px; display: flex; flex-direction: column; }
+.aa-bas { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+.aa-client .aa-fil { background: var(--tel); }
+.aa-tour { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.aa-de-moi { align-items: flex-end; }
+.aa .aa-msg { margin: 0; max-width: 90%; padding: 10px 14px; border-radius: 16px 16px 16px 6px; background: var(--tel); font-size: 14px; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere; }
+.aa-client .aa-msg { background: #fff; font-size: 15px; }
+.aa .aa-de-moi .aa-msg { background: var(--ink); color: #fff; border-radius: 16px 16px 6px 16px; }
+
+.aa-action, .aa .aa-action { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border: 1px solid var(--bord); border-radius: 999px; background: #fff; color: var(--ink); font-size: 14px; font-weight: 600; text-decoration: none; }
+.aa .aa-forte { background: var(--fort); border-color: var(--fort); color: #fff; }
+.aa-client .aa-tour > .aa-action { align-self: stretch; }
+.aa-rangee { display: flex; flex-wrap: wrap; gap: 8px; }
+.aa-brouillon { align-self: stretch; border: 1px solid var(--bord); border-radius: 14px; padding: 14px 16px; }
+.aa-brouillon small { display: block; font-size: 12px; font-weight: 600; color: var(--gris); }
+.aa .aa-brouillon p { margin: 8px 0 12px; font-size: 14px; }
+
+.aa-pied { border-top: 1px solid var(--bord); padding: 10px 16px; }
+.aa-puces { display: flex; flex-wrap: wrap; gap: 8px; }
+.aa .aa-puces button { min-height: 40px; padding: 0 14px; border: 1px solid var(--bord); border-radius: 999px; background: #fff; color: var(--ink); font-size: 13px; font-weight: 600; }
+.aa-saisie { display: flex; gap: 8px; margin-top: 10px; }
+.aa-saisie input { flex: 1; min-width: 0; height: 46px; padding: 0 16px; border: 1px solid var(--gris2); border-radius: 999px; background: #fff; color: var(--ink); font-size: 16px; }
+.aa .aa-saisie button { flex: none; width: 46px; height: 46px; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--fort); color: #fff; }
+.aa .aa-note { margin: 6px 0 0; font-size: 12px; color: var(--gris); text-align: center; }
+
+/* mode sombre des pages publiques : les gris déjà utilisés par le site */
+html[data-theme="dark"] .aa, html[data-theme="dark"] .aa-bouton { --ink: #f5f5f7; --bord: #3f3f46; --gris: #a1a1a6; --gris2: #71717a; --tel: #2a2a2e; }
+html[data-theme="dark"] .aa, html[data-theme="dark"] .aa-bouton, html[data-theme="dark"] .aa .aa-puces button, html[data-theme="dark"] .aa-saisie input, html[data-theme="dark"] .aa .aa-action:not(.aa-forte) { background: #1c1c1f; color: #f5f5f7; }
+html[data-theme="dark"] .aa-client .aa-fil { background: #111113; }
+html[data-theme="dark"] .aa-client .aa-msg { background: #2a2a2e; }
+html[data-theme="dark"] .aa .aa-de-moi .aa-msg { background: #f5f5f7; color: #111113; }
+
+/* pages publiques : rien ne doit rester caché sous le bouton */
+.aa-bouton.aa-public { transition: bottom .2s; }
+.aa-bouton.aa-public.aa-haut { bottom: calc(96px + env(safe-area-inset-bottom)); }
+@media (prefers-reduced-motion: reduce) { .aa-bouton.aa-public { transition: none; } }
+@media (max-width: 699px) {
+  .aa-bouton.aa-public { padding: 0; width: 52px; height: 52px; justify-content: center; }
+  .aa-bouton.aa-public > span:last-child { display: none; }
+  body:has(.offreaudit__barre-fixe-1) .aa-bouton.aa-public { bottom: calc(112px + env(safe-area-inset-bottom)); }
+}

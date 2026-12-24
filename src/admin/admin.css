@@ -62,7 +62,7 @@
 .ad-barre { height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 28px; border-bottom: 1px solid var(--bord); background: #fff; font-size: 13px; color: var(--gris); }
 .ad-barre b { color: var(--ink); font-weight: 600; }
 .ad-barre > span:last-child::first-letter { text-transform: uppercase; }
-.ad-contenu { padding: 24px 28px 56px; max-width: 1180px; }
+.ad-contenu { padding: 24px 28px 88px; max-width: 1180px; }
 .ad-entre { animation: ad-eau .5s cubic-bezier(.2, .8, .2, 1) both; }
 @keyframes ad-eau { from { opacity: 0; transform: translateY(14px); filter: blur(5px); } to { opacity: 1; transform: none; filter: none; } }
 .ad .ad-retour { border: 0; background: none; padding: 0; min-height: 28px; color: var(--gris); font-size: 14px; font-weight: 500; margin-bottom: 6px; }
@@ -241,7 +241,7 @@
   .adn-goo i:first-child { border-radius: 24px; }
   .adn-calque { overflow: hidden; }
   .ad-barre { display: none; }
-  .ad-contenu { padding: 16px 14px 48px; }
+  .ad-contenu { padding: 16px 14px 88px; }
   .ad-champs { grid-template-columns: 1fr; }
   .ad-hbar { grid-template-columns: 110px 1fr 24px; } .ad-hbar > .ad-gris { display: none; }
   .ad-histo { gap: 6px; }

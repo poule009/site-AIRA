@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { useLocation, useNavigate } from 'react-router-dom'
 import { lire } from '../stockage.js'
 import { deconnecter, demanderCode, verifierCode } from '../devis/compte.js'
+import AiraAdmin from '../aira/AiraAdmin.jsx'
 import FiltreLiquide from '../travaux/FiltreLiquide.jsx'
 import NavLiquide from './NavLiquide.jsx'
 import * as api from './api.js'
@@ -408,6 +409,7 @@ export default function Admin() {
   const [panne, setPanne] = useState(false)
   const [fenetre, setFenetre] = useState(null)
   const [avis, setAvis] = useState(null)
+  const [airaOuverte, setAiraOuverte] = useState(false)
   const [filtres, setFiltres] = useState({ dossiers: 'tous', clients: 'tous', paiements: 'tous', etudes: 'tous', stats: '6' })
   const [recherches, setRecherches] = useState({ dossiers: '', clients: '', paiements: '' })
   const filtrer = (p) => (v) => setFiltres((f) => ({ ...f, [p]: v }))
@@ -781,6 +783,7 @@ export default function Admin() {
           {corps}
         </div>
       </main>
+      <AiraAdmin dossiers={dossiers} aller={aller} ouvert={airaOuverte} setOuvert={setAiraOuverte} modifier={(x, texte) => setFenetre({ genre: 'prevenir', d: x, texte })} />
       {fenetre?.genre === 'palette' && <Palette dossiers={dossiers} aller={aller} fermer={fermer} />}
       {fenetre?.genre === 'prevenir' && <Prevenir cfg={fenetre} fermer={fermer} />}
       {fenetre?.genre === 'recu' && <Recu p={fenetre.p} fermer={fermer} />}

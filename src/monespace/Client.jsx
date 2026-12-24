@@ -2,6 +2,7 @@
 // Ordinateur : « Mes projets » et « Une question ? » à gauche, le projet à droite. Téléphone : une page à la fois.
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom'
+import AiraClient from '../aira/AiraClient.jsx'
 import Icone from '../components/Icone.jsx'
 import MenuBlanc from '../bureau/MenuBlanc.jsx'
 import { mesure } from '../bureau/mesure.js'
@@ -260,6 +261,8 @@ export default function Client({ bureau }) {
 
   const avis = toast && <div className="mc-toast" role="status">{toast}</div>
 
+  const aira = donnees && <AiraClient d={d} dossiers={dossiers} bureau={bureau} wa={wa} />
+
   if (bureau) {
     return (
       <div className="mc mc-pc" style={{ paddingTop: haut }}>
@@ -288,6 +291,7 @@ export default function Client({ bureau }) {
             <main className="mc-corps">{corps}</main>
           </div>
         </div>
+        {aira}
         {avis}
       </div>
     )
@@ -300,6 +304,7 @@ export default function Client({ bureau }) {
         <button type="button" className="mc-lien" onClick={sortir}>Se déconnecter</button>
       </div>
       <div className="mc-corps">{corps}</div>
+      {aira}
       {avis}
     </div>
   )

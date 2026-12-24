@@ -23,6 +23,7 @@ const CodeAcces = lazy(() => import('./devis/CodeAcces.jsx'))
 const ConnexionBureau = lazy(() => import('./bureau/ConnexionBureau.jsx'))
 const AideWhatsApp = lazy(() => import('./devis/AideWhatsApp.jsx'))
 const Admin = lazy(() => import('./admin/Admin.jsx'))
+const AiraPublic = lazy(() => import('./aira/AiraPublic.jsx'))
 
 const TITRES = {
   '/': 'AIRA',
@@ -111,6 +112,9 @@ export default function App() {
   const pageBureau = bureau && (CHEMINS_BUREAU.includes(pathname) || pathname === '/devis' || pathname.startsWith('/devis/') || pathname === '/audit' || pathname.startsWith('/audit/') || pathname === '/mon-espace' || pathname.startsWith('/mon-espace/') || pathname === '/connexion' || pathname.startsWith('/connexion/'))
   const parcoursDevis = pageBureau || pathname === '/devis' || pathname.startsWith('/devis/') || pathname === '/audit' || pathname.startsWith('/audit/') || pathname === '/mon-espace' || pathname.startsWith('/mon-espace/') || pathname.startsWith('/projet/') || pathname === '/aide' || pathname === '/connexion' || pathname.startsWith('/connexion/')
 
+  // Aira : sur les pages qu'on visite, pas pendant qu'on remplit un formulaire
+  const publique = ['/', '/offres', '/a-propos', '/audit'].includes(pathname) || pathname === '/travaux' || pathname.startsWith('/travaux/')
+
   return (
     <div className={pageBureau ? "app app--bureau" : "app"}>
       <CurseurAira />
@@ -148,6 +152,7 @@ export default function App() {
       {/* Placé ici pour démarrer les animations une fois la page arrivée */}
       <Animations pathname={pathname} />
       </Suspense>
+      {publique && !menuOuvert && <Suspense fallback={null}><AiraPublic /></Suspense>}
       {menuOuvert && <MenuOverlay onClose={() => setMenuOuvert(false)} demandes={pathname === '/mon-espace' ? () => { setMenuOuvert(false); navigate('/mon-espace/demandes') } : undefined} />}
     </div>
   )

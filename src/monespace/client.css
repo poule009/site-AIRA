@@ -86,7 +86,7 @@
 .mc-barre { display: flex; align-items: center; justify-content: space-between; height: 56px; padding: 0 14px; background: #fff; border-bottom: 1px solid var(--bord); }
 .mc-icone { display: inline-flex; width: 32px; height: 32px; }
 .mc-icone svg { width: 100%; height: 100%; }
-.mc-tel .mc-corps { padding: 14px 14px 32px; }
+.mc-tel .mc-corps { padding: 14px 14px 88px; }
 .mc-tel .mc-carte { border-radius: 20px; padding: 18px; margin-bottom: 12px; }
 .mc-tel .mc-carte h2 { font-size: 23px; }
 .mc-tel .mc-texte { font-size: 15px; }
