@@ -272,6 +272,6 @@
 .apv-rail>.apv-carte{flex:0 0 240px;scroll-snap-align:start;align-self:auto;padding:20px}
 .apv-carte i{width:28px;height:28px;border-radius:50%;background:#d81e5b;color:#fff;font:600 14px/28px var(--font-sans);text-align:center;margin-bottom:8px}
 
-html[data-theme="dark"] .apv-moi figcaption{background:#261c2c;color:#f2eef1}
-html[data-theme="dark"] .apv-moi span,html[data-theme="dark"] .apv-chiffres small{color:#bfb5c2}
-html[data-theme="dark"] .apv-chiffres span{color:#f2eef1}
+html[data-theme="dark"] .apv-moi figcaption{background:#1c1c1f;color:#f5f5f7}
+html[data-theme="dark"] .apv-moi span,html[data-theme="dark"] .apv-chiffres small{color:#a1a1a6}
+html[data-theme="dark"] .apv-chiffres span{color:#f5f5f7}

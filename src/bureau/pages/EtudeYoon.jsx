@@ -22,7 +22,7 @@ import './EtudeYoon.css'
 
 export default function BureauEtudeYoon() {
   return (
-    <Bureau hauteur={5038}>
+    <Bureau hauteur={4900}>
       <div className="bureauetudeyoon__racine">
         <div className="bureauetudeyoon__en-tete-1">
           <Link className="bureauetudeyoon__icone-aira-1" to="/">
@@ -236,7 +236,7 @@ export default function BureauEtudeYoon() {
           </div>
         </div>
         <div className="bureauetudeyoon__pied-de-page-1">
-          <h2 className="bureauetudeyoon__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
+          <h2 className="bureauetudeyoon__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 56}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 56}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauetudeyoon__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauetudeyoon__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

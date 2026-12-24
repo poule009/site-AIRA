@@ -62,7 +62,7 @@
 .preuve--bureau .preuve__chiffres{margin:0}
 .preuve--bureau .preuve__marque img{width:30px;height:30px}
 .preuve--bureau .preuve__sur-titre{font-size:13px}
-.preuve--bureau .preuve__titre{font-size:52px;line-height:1.08;letter-spacing:-.015em}
+.preuve--bureau .preuve__titre{font-size:44px;line-height:1.08;letter-spacing:-.015em}
 .preuve--bureau .preuve__intro{font-size:18px;line-height:1.55;max-width:520px}
 .preuve--bureau .preuve__chiffres{gap:16px}
 .preuve--bureau .preuve__chiffre{width:230px;flex:none;border-radius:24px;padding:24px 22px;gap:8px}
@@ -90,6 +90,6 @@
 .preuve--bureau .preuve__defile{margin-top:48px;padding:48px 0;background:#f3f2f7}
 .preuve--bureau .preuve__defile::before,.preuve--bureau .preuve__defile::after{background:linear-gradient(90deg,#f3f2f7,transparent)}
 .preuve--bureau .preuve__lg path[stroke^="var"]{stroke:#f3f2f7}
-html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile{background:#251a2a}
-html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile::before,html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile::after{background:linear-gradient(90deg,#251a2a,transparent)}
-html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__lg path[stroke^="var"]{stroke:#251a2a}
+html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile{background:#1c1c1f}
+html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile::before,html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile::after{background:linear-gradient(90deg,#1c1c1f,transparent)}
+html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__lg path[stroke^="var"]{stroke:#1c1c1f}

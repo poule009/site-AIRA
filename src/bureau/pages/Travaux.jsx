@@ -29,8 +29,8 @@ export default function BureauTravaux() {
   const choisir = (cle) => { if (cle !== choix) { memoriser(); setChoix(cle) } }
 
   return (
-    <Bureau hauteur={2610}>
-      <div className="bureautravaux__racine" style={{ height: 2610 + ecart }}>
+    <Bureau hauteur={2526}>
+      <div className="bureautravaux__racine" style={{ height: 2526 + ecart }}>
         <Link className="bureautravaux__icone-aira-1" to="/">
           <div className="bureautravaux__group-1">
             <img className="bureautravaux__vector-1" src={svg5c8f0be8} alt="" aria-hidden="true" />

@@ -2,6 +2,6 @@
 .barretunnel .barretunnel__retour { justify-self:start; appearance:none; border:0; cursor:pointer; width:44px; height:44px; padding:0; display:flex; align-items:center; justify-content:center; border-radius:50%; background:#f2f2f7; }
 .barretunnel__menu { justify-self:end; }
 .barretunnel__vague { width:120px; height:12px; }
-html[data-theme="dark"] :is(.produitaudit__racine,.contactaudit__racine) .barretunnel { background:#1c1220; }
+html[data-theme="dark"] :is(.produitaudit__racine,.contactaudit__racine) .barretunnel { background:#111113; }
 html[data-theme="dark"] :is(.produitaudit__racine,.contactaudit__racine) .barretunnel__retour { background:#f2f2f7; }
 .produitaudit__racine > .barretunnel, .contactaudit__racine > .barretunnel { position:sticky; top:0; z-index:20; }

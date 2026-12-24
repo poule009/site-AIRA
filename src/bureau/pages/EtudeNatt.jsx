@@ -24,7 +24,7 @@ import './EtudeNatt.css'
 
 export default function BureauEtudeNatt() {
   return (
-    <Bureau hauteur={5083}>
+    <Bureau hauteur={4945}>
       <div className="bureauetudenatt__racine">
         <div className="bureauetudenatt__en-tete-1">
           <Link className="bureauetudenatt__icone-aira-1" to="/">
@@ -240,7 +240,7 @@ export default function BureauEtudeNatt() {
           </div>
         </div>
         <div className="bureauetudenatt__pied-de-page-1">
-          <h2 className="bureauetudenatt__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
+          <h2 className="bureauetudenatt__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 56}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 56}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauetudenatt__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauetudenatt__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

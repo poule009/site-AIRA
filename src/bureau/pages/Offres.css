@@ -1,7 +1,7 @@
 .bureauoffres__racine {
   position:relative;
   width:1440px;
-  height:2863px;
+  height:2691px;
   overflow:hidden;
   background:var(--neutres-encre);
 }
@@ -890,9 +890,9 @@
   top:52px;
   width:580px;
   font-family:var(--font-serif);
-  font-size:56px;
+  font-size:44px;
   font-weight:400;
-  line-height:75px;
+  line-height:59px;
   letter-spacing:-0.02em;
   text-align:center;
   color:var(--neutres-encre);
@@ -1338,7 +1338,7 @@
 .bureauoffres__votre-estimation-1 {
   position:absolute;
   left:287px;
-  top:44px;
+  top:34.0px;
   width:111px;
   font-family:'Chakra Petch', sans-serif;
   font-size:11px;
@@ -1860,7 +1860,7 @@
   top:1767px;
   width:447px;
   font-family:var(--font-serif);
-  font-size:64px;
+  font-size:44px;
   font-weight:400;
   line-height:1;
   letter-spacing:-0.02em;
@@ -1871,7 +1871,7 @@
 .bureauoffres__fiche-question-01-1 {
   position:absolute;
   left:105.45px;
-  top:1948.06px;
+  top:1914.06px;
   width:384px;
   height:200px;
   background:#ffffff;
@@ -1924,7 +1924,7 @@
 .bureauoffres__fiche-question-02-1 {
   position:absolute;
   left:529.77px;
-  top:1939.66px;
+  top:1905.66px;
   width:384px;
   height:200px;
   background:#ffffff;
@@ -1977,7 +1977,7 @@
 .bureauoffres__fiche-question-03-1 {
   position:absolute;
   left:946.62px;
-  top:1945.69px;
+  top:1911.69px;
   width:384px;
   height:200px;
   background:#ffffff;
@@ -2030,10 +2030,10 @@
 .bureauoffres__titre-pied-1 {
   position:absolute;
   left:108px;
-  top:2279px;
+  top:2245.0px;
   width:711px;
   font-family:var(--font-serif);
-  font-size:120px;
+  font-size:56px;
   font-weight:400;
   line-height:0.95;
   letter-spacing:-0.02em;
@@ -2044,7 +2044,7 @@
 .bureauoffres__bouton-demarrer-mon-projet-2 {
   position:absolute;
   left:108px;
-  top:2555px;
+  top:2383.0px;
   width:219px;
   height:58px;
   background:#ffffff;
@@ -2070,7 +2070,7 @@
 .bureauoffres__bouton-ecrire-sur-whatsapp-1 {
   position:absolute;
   left:341px;
-  top:2555px;
+  top:2383.0px;
   width:212px;
   height:56px;
   border-radius:999px;
@@ -2093,7 +2093,7 @@
 .bureauoffres__filet-4 {
   position:absolute;
   left:108px;
-  top:2733px;
+  top:2561.0px;
   width:1224px;
   height:1px;
   background:#3a2f40;
@@ -2102,7 +2102,7 @@
 .bureauoffres__aira-3 {
   position:absolute;
   left:108px;
-  top:2761px;
+  top:2589.0px;
   width:62px;
   font-family:var(--font-serif);
   font-size:24px;
@@ -2122,7 +2122,7 @@
 .bureauoffres__design-ui-et-ux-a-dakar-1 {
   position:absolute;
   left:108px;
-  top:2795px;
+  top:2623.0px;
   width:151px;
   font-family:var(--font-sans);
   font-size:14px;
@@ -2135,7 +2135,7 @@
 .bureauoffres__menu-pied-1 {
   position:absolute;
   left:1126px;
-  top:2800px;
+  top:2628.0px;
   width:206px;
   height:17px;
   display:flex;
@@ -2193,7 +2193,7 @@
 .bureauoffres__vague-pied-1 {
   position:absolute;
   left:0;
-  top:2169px;
+  top:2135.0px;
   width:1440px;
   height:16px;
   flex-shrink:0;

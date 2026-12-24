@@ -17,7 +17,7 @@ function depuis({ h, s, l }) {
   return { r: f(0) * 255, g: f(8) * 255, b: f(4) * 255 }
 }
 const rose = (c) => { const { h, s } = hsl(c); return s > 0.55 && (h > 320 || h < 5) }
-const PAGE = '#1c1220', REHAUT = '#261c2c', CARTE = '#31263a', HAUT = '#3c3046', TRAIT = '#4b3e52', CONTOUR = '#7d7083', TEXTE = '#f2eef1'
+const PAGE = '#111113', REHAUT = '#1c1c1f', CARTE = '#2a2a2e', HAUT = '#38383d', TRAIT = '#3f3f46', CONTOUR = '#71717a', TEXTE = '#f5f5f7'
 const NEUTRES = new Set(['#faf8f5', '#f1eee9', '#ede6dc', '#fbf3ef', '#e6e0d8'])
 
 function fond(h6, c) {
@@ -26,7 +26,7 @@ function fond(h6, c) {
   if (l < 0.62) return h6
   const palier = l >= 0.985 || h6 === '#faf8f5' ? 0 : l >= 0.93 ? 1 : l >= 0.86 ? 2 : 3
   const chroma = (Math.max(c.r, c.g, c.b) - Math.min(c.r, c.g, c.b)) / 255
-  if (chroma <= 0.06 || NEUTRES.has(h6)) return palier === 0 && h6 === '#ffffff' ? CARTE : [PAGE, REHAUT, HAUT, TRAIT][palier]
+  if (chroma <= 0.06 || NEUTRES.has(h6) || s < 0.35 || (h > 250 && h < 345)) return palier === 0 && h6 === '#ffffff' ? CARTE : [PAGE, REHAUT, HAUT, TRAIT][palier]
   return rgb2hex(depuis({ h, s: Math.min(s, 0.5) * 0.7, l: [0.115, 0.14, 0.17, 0.22][palier] }))
 }
 function trait(h6, c) {
@@ -38,7 +38,7 @@ function trait(h6, c) {
   return h6
 }
 // Un aplat d'encre est un « bloc » (pastille, onglet, vague du pied de page) : il reste sombre, un cran plus profond que la page.
-function aplatEncre(large) { return large ? '#120b15' : HAUT }
+function aplatEncre(large) { return large ? '#09090b' : HAUT }
 
 export function recolorerSvg(txt) {
   const large = /\bwidth=["']?(\d+(?:\.\d+)?)/.exec(txt)?.[1] >= 200

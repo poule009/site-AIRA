@@ -23,7 +23,7 @@ import './Offres.css'
 
 export default function BureauOffres() {
   return (
-    <Bureau hauteur={2863}>
+    <Bureau hauteur={2691}>
       <div className="bureauoffres__racine">
         <Link className="bureauoffres__icone-aira-1" to="/">
           <div className="bureauoffres__group-1">
@@ -230,7 +230,7 @@ export default function BureauOffres() {
           <h2 className="bureauoffres__et-apres-le-tour-de-retours-1">{"Et après le tour de retours ?"}</h2>
           <p className="bureauoffres__lire-3">{"+ Lire"}</p>
         </div>
-        <h2 className="bureauoffres__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
+        <h2 className="bureauoffres__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 56}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 56}}><Sig>{"projet."}</Sig></span></h2>
         <Link className="bureauoffres__bouton-demarrer-mon-projet-2" to="/devis">
           <span className="bureauoffres__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
         </Link>

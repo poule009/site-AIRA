@@ -23,7 +23,7 @@ import './EtudeNdawal.css'
 
 export default function BureauEtudeNdawal() {
   return (
-    <Bureau hauteur={5038}>
+    <Bureau hauteur={4900}>
       <div className="bureauetudendawal__racine">
         <div className="bureauetudendawal__en-tete-1">
           <Link className="bureauetudendawal__icone-aira-1" to="/">
@@ -238,7 +238,7 @@ export default function BureauEtudeNdawal() {
           </div>
         </div>
         <div className="bureauetudendawal__pied-de-page-1">
-          <h2 className="bureauetudendawal__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
+          <h2 className="bureauetudendawal__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 56}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 56}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauetudendawal__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauetudendawal__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

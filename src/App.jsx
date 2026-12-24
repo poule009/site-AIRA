@@ -9,7 +9,7 @@ import { AccueilA, OffresA, TravauxA, EtudeJangIAA, EtudeKerA, EtudeNattA, Etude
 import { useBureau } from './bureau/useBureau.jsx'
 import Animations from './animations/Animations.jsx'
 import { allerEnHaut } from './animations/defilement.js'
-import CurseurEau from './curseur/CurseurEau.jsx'
+import CurseurAira from './curseur/CurseurAira.jsx'
 import { useGlisse } from './glisse.js'
 
 // Ces parties ne sont téléchargées que lorsqu'on les ouvre.
@@ -98,7 +98,7 @@ export default function App() {
 
   return (
     <div className={pageBureau ? "app app--bureau" : "app"}>
-      <CurseurEau />
+      <CurseurAira />
       {(!parcoursDevis || (!bureau && (pathname === '/devis/verification' || pathname === '/connexion' || pathname.startsWith('/connexion/') || pathname === '/aide'))) && <Header onMenu={() => setMenuOuvert(true)} />}
       <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>
       <Routes location={location}>

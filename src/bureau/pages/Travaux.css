@@ -1,7 +1,7 @@
 .bureautravaux__racine {
   position:relative;
   width:1440px;
-  height:2610px;
+  height:2526px;
   overflow:hidden;
   background:var(--neutres-encre);
 }
@@ -1663,7 +1663,7 @@
   top:2082px;
   width:816px;
   font-family:var(--font-serif);
-  font-size:96px;
+  font-size:56px;
   font-weight:400;
   line-height:0.95;
   letter-spacing:-0.02em;
@@ -1674,7 +1674,7 @@
 .bureautravaux__bouton-demarrer-mon-projet-2 {
   position:absolute;
   left:108px;
-  top:2304px;
+  top:2220.0px;
   width:219px;
   height:58px;
   background:#ffffff;
@@ -1700,7 +1700,7 @@
 .bureautravaux__bouton-whatsapp-1 {
   position:absolute;
   left:341px;
-  top:2304px;
+  top:2220.0px;
   width:212px;
   height:56px;
   border-radius:999px;
@@ -1723,7 +1723,7 @@
 .bureautravaux__filet-bas-1 {
   position:absolute;
   left:108px;
-  top:2458px;
+  top:2374.0px;
   width:1224px;
   height:1px;
   background:#3a2f40;
@@ -1732,7 +1732,7 @@
 .bureautravaux__aira-2 {
   position:absolute;
   left:108px;
-  top:2486px;
+  top:2402.0px;
   width:62px;
   font-family:var(--font-serif);
   font-size:24px;
@@ -1752,7 +1752,7 @@
 .bureautravaux__design-ui-et-ux-a-dakar-1 {
   position:absolute;
   left:108px;
-  top:2522px;
+  top:2438.0px;
   width:151px;
   font-family:var(--font-sans);
   font-size:14px;
@@ -1765,7 +1765,7 @@
 .bureautravaux__menu-pied-1 {
   position:absolute;
   left:1126px;
-  top:2522px;
+  top:2438.0px;
   width:206px;
   height:17px;
   display:flex;

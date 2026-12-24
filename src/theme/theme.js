@@ -10,7 +10,7 @@ export const themeActuel = () => (document.documentElement.getAttribute('data-th
 function poser(t) {
   document.documentElement.setAttribute('data-theme', t === 'sombre' ? 'dark' : 'light')
   const meta = document.querySelector('meta[name="theme-color"]')
-  if (meta) meta.setAttribute('content', t === 'sombre' ? '#1c1220' : '#ffffff')
+  if (meta) meta.setAttribute('content', t === 'sombre' ? '#111113' : '#ffffff')
   window.dispatchEvent(new CustomEvent(EVT, { detail: t }))
 }
 

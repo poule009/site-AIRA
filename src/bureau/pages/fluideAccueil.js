@@ -1,5 +1,10 @@
 // Règles d'extension de l'accueil (ordinateur) : voir bureau/fluide.js.
-const regle = (nom, L, T0, W, H, E) => {
+// Les titres de section ont été réduits : la page a remonté. On retrouve la position d'origine d'un bloc
+// pour garder les mêmes règles ([position actuelle à partir de laquelle, décalage]).
+const REMONTE = [[2230.0, 34.0], [4481.0, 68.0], [4808.0, 102.0], [5680.0, 240.0]]
+const avant = (T) => T + REMONTE.reduce((s, [p, d]) => (T >= p ? Math.max(s, d) : s), 0)
+const regle = (nom, L, Tn, W, H, E) => {
+  const T0 = avant(Tn)
   if (/^preuve/.test(nom)) return { etire: 1, dedans: 0 }
   const T = T0 >= 3013 + 1020 ? T0 - 1020 : T0 // l'ajout de la section « preuve sociale » décale tout ce qui est dessous
   if (T < 100) return null // le menu est géré à part (menu fixe)

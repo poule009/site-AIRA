@@ -6,6 +6,6 @@
 [data-gris] > * { filter:grayscale(1) opacity(.5); }
 .travaux__section-2 [class*="__bloc-"] { padding-bottom:20px; }
 .tv-voir { align-self:stretch; display:flex; align-items:center; justify-content:center; height:46px; margin-top:12px; border-radius:999px; background:var(--neutres-encre); color:#ffffff; font-family:var(--font-sans); font-size:14px; font-weight:600; }
-html[data-theme="dark"] .travaux__section-2 .tv-colle { background:#261c2c; }
-html[data-theme="dark"] .tv-autres { color:#b7adbb; }
-html[data-theme="dark"] .tv-voir { background:#f2eef1; color:#1c1220; }
+html[data-theme="dark"] .travaux__section-2 .tv-colle { background:#1c1c1f; }
+html[data-theme="dark"] .tv-autres { color:#a1a1a6; }
+html[data-theme="dark"] .tv-voir { background:#f5f5f7; color:#111113; }

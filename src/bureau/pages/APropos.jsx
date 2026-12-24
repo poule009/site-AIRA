@@ -24,7 +24,7 @@ import './APropos.css'
 
 export default function BureauAPropos() {
   return (
-    <Bureau hauteur={8804}>
+    <Bureau hauteur={8323}>
       <div className="bureauapropos__racine">
         <div className="bureauapropos__en-tete-1">
           <Link className="bureauapropos__icone-aira-1" to="/">
@@ -131,7 +131,7 @@ export default function BureauAPropos() {
         </div>
         <div className="bureauapropos__section-3-1">
           <p className="bureauapropos__pourquoi-aira-1">{"POURQUOI AIRA."}</p>
-          <h2 className="bureauapropos__derriere-chaque-ecran-il-y-a-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 56}}>{"Derrière chaque écran, il y a quelqu'un qui s'en sert. Au Sénégal, ils sont "}</span><span style={{color: "#d81e5b", fontWeight: 400, fontSize: 56}}>{"12,1 millions"}</span><span style={{color: "#ffffff", fontWeight: 400, fontSize: 56}}>{" à être en ligne."}</span></h2>
+          <h2 className="bureauapropos__derriere-chaque-ecran-il-y-a-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 40}}>{"Derrière chaque écran, il y a quelqu'un qui s'en sert. Au Sénégal, ils sont "}</span><span style={{color: "#d81e5b", fontWeight: 400, fontSize: 40}}>{"12,1 millions"}</span><span style={{color: "#ffffff", fontWeight: 400, fontSize: 40}}>{" à être en ligne."}</span></h2>
           <p className="bureauapropos__quand-un-ecran-est-mal-pense-1">{"Quand un écran est mal pensé, ce n'est pas le développeur qui renonce, c'est celui qui l'utilise. Nous voulons que les agences puissent confier cette partie à des gens dont c'est le métier."}</p>
           <div className="bureauapropos__cadre-18">
             <h2 className="bureauapropos__8-1">{"8"}</h2>
@@ -216,7 +216,7 @@ export default function BureauAPropos() {
               <p className="bureauapropos__une-charte-de-base-1">{"Votre charte appliquée"}</p>
               <p className="bureauapropos__x-5">{"✓"}</p>
             </div>
-            <h2 className="bureauapropos__vous-recevez-des-ecrans-pret-1"><span style={{color: "#1c1220", fontWeight: 400, fontSize: 54}}>{"Vous recevez des écrans "}</span><span style={{color: "#d81e5b", fontWeight: 400, fontSize: 54}}>{"prêts à développer"}</span><span style={{color: "#1c1220", fontWeight: 400, fontSize: 54}}>{", pas une image à deviner."}</span></h2>
+            <h2 className="bureauapropos__vous-recevez-des-ecrans-pret-1"><span style={{color: "#1c1220", fontWeight: 400, fontSize: 40}}>{"Vous recevez des écrans "}</span><span style={{color: "#d81e5b", fontWeight: 400, fontSize: 40}}>{"prêts à développer"}</span><span style={{color: "#1c1220", fontWeight: 400, fontSize: 40}}>{", pas une image à deviner."}</span></h2>
             <p className="bureauapropos__nous-travaillons-dans-figma--1">{"Nous travaillons dans Figma pour les maquettes et les prototypes, dans Miro pour réfléchir ensemble, et dans Illustrator pour les illustrations."}</p>
           </div>
         </div>
@@ -299,7 +299,7 @@ export default function BureauAPropos() {
           </div>
         </div>
         <div className="bureauapropos__pied-de-page-1">
-          <h2 className="bureauapropos__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
+          <h2 className="bureauapropos__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 56}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 56}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauapropos__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauapropos__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

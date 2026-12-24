@@ -24,7 +24,7 @@ import './EtudeKer.css'
 
 export default function BureauEtudeKer() {
   return (
-    <Bureau hauteur={5140}>
+    <Bureau hauteur={5002}>
       <div className="bureauetudeker__racine">
         <div className="bureauetudeker__en-tete-1">
           <Link className="bureauetudeker__icone-aira-1" to="/">
@@ -236,7 +236,7 @@ export default function BureauEtudeKer() {
           </div>
         </div>
         <div className="bureauetudeker__pied-de-page-1">
-          <h2 className="bureauetudeker__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
+          <h2 className="bureauetudeker__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 56}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 56}}><Sig>{"projet."}</Sig></span></h2>
           <Link className="bureauetudeker__bouton-demarrer-mon-projet-2" to="/devis">
             <span className="bureauetudeker__demarrer-mon-projet-2">{"Démarrer mon projet"}</span>
           </Link>

@@ -1,7 +1,7 @@
 .bureauapropos__racine {
   position:relative;
   width:1440px;
-  height:8804px;
+  height:8323px;
   overflow:hidden;
   background:#1c1220;
 }
@@ -305,7 +305,7 @@
   left:0;
   top:354px;
   width:1440px;
-  height:2431.1px;
+  height:2342.3px;
 }
 
 .bureauapropos__table-lumineuse-1 {
@@ -313,7 +313,7 @@
   left:20px;
   top:0;
   width:1400px;
-  height:2375.1px;
+  height:2286.3px;
   overflow:hidden;
   background:radial-gradient(ellipse 63% 50% at 17% 46%, #ffffff 0%, #f7f7fa 50%, #e7e6ee 100%);
   border-radius:28px;
@@ -325,7 +325,7 @@
   left:0;
   top:-0.45px;
   width:1400px;
-  height:2376px;
+  height:2287.2px;
   flex-shrink:0;
   display:block;
 }
@@ -475,10 +475,10 @@
   top:831.2px;
   width:497.3px;
   font-family:var(--font-serif);
-  font-size:68px;
+  font-size:44px;
   font-weight:400;
-  line-height:68px;
-  letter-spacing:-1.36px;
+  line-height:44px;
+  letter-spacing:-0.88px;
   color:#1c1220;
 }
 
@@ -543,23 +543,23 @@
 .bureauapropos__ce-qui-nous-guide-1 {
   position:absolute;
   left:72px;
-  top:1430.1px;
+  top:1365.3px;
   width:620px;
   font-family:var(--font-serif);
-  font-size:68px;
+  font-size:44px;
   font-weight:400;
-  line-height:68px;
-  letter-spacing:-1.36px;
+  line-height:44px;
+  letter-spacing:-0.88px;
   color:#1c1220;
   white-space:nowrap;
 }
 
 .bureauapropos__trace-2 {
   position:absolute;
-  left:512.38px;
-  top:1503.92px;
-  width:161px;
-  height:9px;
+  left:357.09px;
+  top:1413.0px;
+  width:104.18px;
+  height:5.82px;
   flex-shrink:0;
   display:block;
 }
@@ -567,7 +567,7 @@
 .bureauapropos__cadre-6 {
   position:absolute;
   left:69.73px;
-  top:1557.56px;
+  top:1468.76px;
   width:394.7px;
   height:263.2px;
   background:#ffffff;
@@ -628,7 +628,7 @@
 .bureauapropos__cadre-8 {
   position:absolute;
   left:504.56px;
-  top:1587.36px;
+  top:1498.56px;
   width:394.7px;
   height:300.4px;
   background:#ffffff;
@@ -689,7 +689,7 @@
 .bureauapropos__cadre-10 {
   position:absolute;
   left:931.74px;
-  top:1556.17px;
+  top:1467.37px;
   width:394.7px;
   height:300.6px;
   background:#ffffff;
@@ -749,7 +749,7 @@
 .bureauapropos__cadre-12 {
   position:absolute;
   left:74.02px;
-  top:1888.3px;
+  top:1799.5px;
   width:394.7px;
   height:328.5px;
   background:#ffffff;
@@ -809,7 +809,7 @@
 .bureauapropos__cadre-14 {
   position:absolute;
   left:500.14px;
-  top:1929.82px;
+  top:1841.02px;
   width:394.7px;
   height:328.5px;
   background:#ffffff;
@@ -869,7 +869,7 @@
 .bureauapropos__cadre-16 {
   position:absolute;
   left:934.58px;
-  top:1888.98px;
+  top:1800.18px;
   width:394.7px;
   height:291.1px;
   background:#ffffff;
@@ -930,9 +930,9 @@
 .bureauapropos__section-3-1 {
   position:absolute;
   left:60px;
-  top:2785.1px;
+  top:2696.3px;
   width:1320px;
-  height:1767.1px;
+  height:1710.1px;
 }
 
 .bureauapropos__pourquoi-aira-1 {
@@ -955,17 +955,17 @@
   top:123px;
   width:1004px;
   font-family:var(--font-serif);
-  font-size:56px;
+  font-size:40px;
   font-weight:400;
-  line-height:61.6px;
-  letter-spacing:-1.12px;
+  line-height:44px;
+  letter-spacing:-0.8px;
   color:#ffffff;
 }
 
 .bureauapropos__quand-un-ecran-est-mal-pense-1 {
   position:absolute;
   left:48px;
-  top:343.8px;
+  top:286.8px;
   width:764px;
   font-family:var(--font-sans);
   font-size:21px;
@@ -977,7 +977,7 @@
 .bureauapropos__cadre-18 {
   position:absolute;
   left:48px;
-  top:524.6px;
+  top:467.6px;
   width:1224px;
   height:280px;
   
@@ -1084,7 +1084,7 @@
 .bureauapropos__cadre-21 {
   position:absolute;
   left:48px;
-  top:804.6px;
+  top:747.6px;
   width:1224px;
   height:280px;
   
@@ -1191,7 +1191,7 @@
 .bureauapropos__cadre-24 {
   position:absolute;
   left:48px;
-  top:1188.6px;
+  top:1131.6px;
   width:596px;
   height:378.5px;
   border-radius:20px;
@@ -1267,7 +1267,7 @@
 .bureauapropos__cadre-25 {
   position:absolute;
   left:676px;
-  top:1188.6px;
+  top:1131.6px;
   width:596px;
   height:378.5px;
   background:#2c2231;
@@ -1341,7 +1341,7 @@
 .bureauapropos__questionnaire-aira-28-octobr-1 {
   position:absolute;
   left:48px;
-  top:1631.1px;
+  top:1574.1px;
   width:741px;
   font-family:var(--font-sans);
   font-size:14px;
@@ -1354,9 +1354,9 @@
 .bureauapropos__section-4-1 {
   position:absolute;
   left:0;
-  top:4552.2px;
+  top:4406.4px;
   width:1440px;
-  height:1259.4px;
+  height:1179.6px;
 }
 
 .bureauapropos__table-lumineuse-2 {
@@ -1364,7 +1364,7 @@
   left:20px;
   top:0;
   width:1400px;
-  height:1203.4px;
+  height:1123.6px;
   overflow:hidden;
   background:radial-gradient(ellipse 63% 50% at 17% 46%, #ffffff 0%, #f7f7fa 50%, #e7e6ee 100%);
   border-radius:28px;
@@ -1376,7 +1376,7 @@
   left:0;
   top:-0.3px;
   width:1400px;
-  height:1204px;
+  height:1124.2px;
   flex-shrink:0;
   display:block;
 }
@@ -1387,20 +1387,20 @@
   top:110px;
   width:898px;
   font-family:var(--font-serif);
-  font-size:68px;
+  font-size:44px;
   font-weight:400;
-  line-height:68px;
-  letter-spacing:-1.36px;
+  line-height:44px;
+  letter-spacing:-0.88px;
   color:#1c1220;
   white-space:nowrap;
 }
 
 .bureauapropos__trace-3 {
   position:absolute;
-  left:601.93px;
-  top:185.73px;
-  width:288px;
-  height:9px;
+  left:414.87px;
+  top:158.91px;
+  width:186.35px;
+  height:5.82px;
   flex-shrink:0;
   display:block;
 }
@@ -1408,7 +1408,7 @@
 .bureauapropos__cadre-26 {
   position:absolute;
   left:68.06px;
-  top:237.11px;
+  top:213.11px;
   width:293px;
   height:417px;
   background:#ffffff;
@@ -1469,7 +1469,7 @@
 .bureauapropos__cadre-27 {
   position:absolute;
   left:396.11px;
-  top:271.47px;
+  top:247.47px;
   width:293px;
   height:353.4px;
   background:#ffffff;
@@ -1530,7 +1530,7 @@
 .bureauapropos__cadre-28 {
   position:absolute;
   left:711.55px;
-  top:236.06px;
+  top:212.06px;
   width:293px;
   height:353.4px;
   background:#ffffff;
@@ -1591,7 +1591,7 @@
 .bureauapropos__cadre-29 {
   position:absolute;
   left:1038.66px;
-  top:270.97px;
+  top:246.97px;
   width:293px;
   height:346.7px;
   background:#ffffff;
@@ -1653,7 +1653,7 @@
 .bureauapropos__cadre-30 {
   position:absolute;
   left:69.02px;
-  top:741.73px;
+  top:717.73px;
   width:493.3px;
   height:346px;
   background:#ffffff;
@@ -1819,20 +1819,20 @@
 .bureauapropos__vous-recevez-des-ecrans-pret-1 {
   position:absolute;
   left:637.3px;
-  top:761.7px;
+  top:737.7px;
   width:694.7px;
   font-family:var(--font-serif);
-  font-size:54px;
+  font-size:40px;
   font-weight:400;
-  line-height:59.4px;
-  letter-spacing:-1.08px;
+  line-height:44px;
+  letter-spacing:-0.8px;
   color:#1c1220;
 }
 
 .bureauapropos__nous-travaillons-dans-figma--1 {
   position:absolute;
   left:637.3px;
-  top:967.9px;
+  top:897.9px;
   width:564px;
   font-family:var(--font-sans);
   font-size:19px;
@@ -2115,9 +2115,9 @@
 .bureauapropos__section-6-1 {
   position:absolute;
   left:0;
-  top:5811.6px;
+  top:5586.0px;
   width:1440px;
-  height:1387.5px;
+  height:1292.5px;
 }
 
 .bureauapropos__table-lumineuse-3 {
@@ -2125,7 +2125,7 @@
   left:20px;
   top:0;
   width:1400px;
-  height:1331.5px;
+  height:1236.5px;
   overflow:hidden;
   background:radial-gradient(ellipse 63% 50% at 17% 46%, #ffffff 0%, #f7f7fa 50%, #e7e6ee 100%);
   border-radius:28px;
@@ -2137,7 +2137,7 @@
   left:0;
   top:-0.25px;
   width:1400px;
-  height:1332px;
+  height:1237.0px;
   flex-shrink:0;
   display:block;
 }
@@ -2148,20 +2148,20 @@
   top:110px;
   width:735px;
   font-family:var(--font-serif);
-  font-size:68px;
+  font-size:44px;
   font-weight:400;
-  line-height:68px;
-  letter-spacing:-1.36px;
+  line-height:44px;
+  letter-spacing:-0.88px;
   color:#1c1220;
   white-space:nowrap;
 }
 
 .bureauapropos__trace-4 {
   position:absolute;
-  left:514.02px;
-  top:184.83px;
-  width:178px;
-  height:9px;
+  left:358.02px;
+  top:158.36px;
+  width:115.18px;
+  height:5.82px;
   flex-shrink:0;
   display:block;
 }
@@ -2169,7 +2169,7 @@
 .bureauapropos__cadre-36 {
   position:absolute;
   left:61.06px;
-  top:242.8px;
+  top:218.8px;
   width:493.3px;
   height:635.7px;
   background:#ffffff;
@@ -2200,7 +2200,7 @@
 .bureauapropos__cadre-38 {
   position:absolute;
   left:641.68px;
-  top:297.71px;
+  top:273.71px;
   width:690.7px;
   height:496.2px;
   background:#ffffff;
@@ -2239,17 +2239,17 @@
   top:91px;
   width:582.7px;
   font-family:var(--font-serif);
-  font-size:52px;
+  font-size:36px;
   font-weight:400;
-  line-height:54.6px;
-  letter-spacing:-1.04px;
+  line-height:38px;
+  letter-spacing:-0.72px;
   color:#1c1220;
 }
 
 .bureauapropos__designer-ui-ux-et-graphique--1 {
   position:absolute;
   left:56px;
-  top:224.2px;
+  top:153.2px;
   width:582.7px;
   font-family:var(--font-sans);
   font-size:20px;
@@ -2261,7 +2261,7 @@
 .bureauapropos__cadre-39 {
   position:absolute;
   left:56px;
-  top:352.2px;
+  top:281.2px;
   width:101.5px;
   height:37px;
   border-radius:18.5px;
@@ -2284,7 +2284,7 @@
 .bureauapropos__cadre-40 {
   position:absolute;
   left:167.5px;
-  top:352.2px;
+  top:281.2px;
   width:107.4px;
   height:37px;
   border-radius:18.5px;
@@ -2307,7 +2307,7 @@
 .bureauapropos__cadre-41 {
   position:absolute;
   left:284.9px;
-  top:352.2px;
+  top:281.2px;
   width:112.4px;
   height:37px;
   border-radius:18.5px;
@@ -2330,7 +2330,7 @@
 .bureauapropos__cadre-42 {
   position:absolute;
   left:407.3px;
-  top:352.2px;
+  top:281.2px;
   width:78.2px;
   height:37px;
   border-radius:18.5px;
@@ -2353,7 +2353,7 @@
 .bureauapropos__cadre-43 {
   position:absolute;
   left:495.4px;
-  top:352.2px;
+  top:281.2px;
   width:65.7px;
   height:37px;
   border-radius:18.5px;
@@ -2376,7 +2376,7 @@
 .bureauapropos__cadre-44 {
   position:absolute;
   left:56px;
-  top:399.2px;
+  top:328.2px;
   width:103.2px;
   height:37px;
   border-radius:18.5px;
@@ -2399,7 +2399,7 @@
 .bureauapropos__cadre-45 {
   position:absolute;
   left:70.61px;
-  top:982.47px;
+  top:887.47px;
   width:394.7px;
   height:201.9px;
   background:#ffffff;
@@ -2451,7 +2451,7 @@
 .bureauapropos__cadre-46 {
   position:absolute;
   left:503.95px;
-  top:1007.3px;
+  top:912.3px;
   width:394.7px;
   height:201.9px;
   background:#ffffff;
@@ -2503,7 +2503,7 @@
 .bureauapropos__cadre-47 {
   position:absolute;
   left:932.43px;
-  top:981.43px;
+  top:886.43px;
   width:394.7px;
   height:201.9px;
   background:#ffffff;
@@ -2555,9 +2555,9 @@
 .bureauapropos__section-7-1 {
   position:absolute;
   left:60px;
-  top:7199.1px;
+  top:6878.5px;
   width:1320px;
-  height:923.5px;
+  height:901.1px;
 }
 
 .bureauapropos__vos-questions-1 {
@@ -2580,10 +2580,10 @@
   top:91px;
   width:883px;
   font-family:var(--font-serif);
-  font-size:56px;
+  font-size:44px;
   font-weight:400;
-  line-height:61.6px;
-  letter-spacing:-1.12px;
+  line-height:48px;
+  letter-spacing:-0.88px;
   color:#ffffff;
   white-space:nowrap;
 }
@@ -2591,7 +2591,7 @@
 .bureauapropos__cadre-48 {
   position:absolute;
   left:48px;
-  top:216.6px;
+  top:194.2px;
   width:576px;
   height:240.7px;
   box-shadow:inset 0 0 0 1px #3a2f40;
@@ -2626,7 +2626,7 @@
 .bureauapropos__cadre-49 {
   position:absolute;
   left:696px;
-  top:216.6px;
+  top:194.2px;
   width:576px;
   height:240.7px;
   box-shadow:inset 0 0 0 1px #3a2f40;
@@ -2661,7 +2661,7 @@
 .bureauapropos__cadre-50 {
   position:absolute;
   left:48px;
-  top:457.3px;
+  top:434.9px;
   width:576px;
   height:183.1px;
   box-shadow:inset 0 0 0 1px #3a2f40;
@@ -2696,7 +2696,7 @@
 .bureauapropos__cadre-51 {
   position:absolute;
   left:696px;
-  top:457.3px;
+  top:434.9px;
   width:576px;
   height:183.1px;
   box-shadow:inset 0 0 0 1px #3a2f40;
@@ -2731,7 +2731,7 @@
 .bureauapropos__cadre-52 {
   position:absolute;
   left:48px;
-  top:640.4px;
+  top:618.0px;
   width:576px;
   height:183.1px;
   box-shadow:inset 0 0 0 1px #3a2f40;
@@ -2766,7 +2766,7 @@
 .bureauapropos__cadre-53 {
   position:absolute;
   left:696px;
-  top:640.4px;
+  top:618.0px;
   width:576px;
   height:183.1px;
   box-shadow:inset 0 0 0 1px #3a2f40;
@@ -3176,9 +3176,9 @@
 .bureauapropos__pied-de-page-1 {
   position:absolute;
   left:0;
-  top:8122.9px;
+  top:7779.9px;
   width:1440px;
-  height:681px;
+  height:543.0px;
   overflow:hidden;
 }
 
@@ -3188,7 +3188,7 @@
   top:97px;
   width:711px;
   font-family:var(--font-serif);
-  font-size:120px;
+  font-size:56px;
   font-weight:400;
   line-height:0.95;
   letter-spacing:-0.02em;
@@ -3199,7 +3199,7 @@
 .bureauapropos__bouton-demarrer-mon-projet-2 {
   position:absolute;
   left:108px;
-  top:373px;
+  top:235.0px;
   width:219px;
   height:58px;
   background:#ffffff;
@@ -3225,7 +3225,7 @@
 .bureauapropos__bouton-ecrire-sur-whatsapp-1 {
   position:absolute;
   left:341px;
-  top:373px;
+  top:235.0px;
   width:212px;
   height:56px;
   border-radius:999px;
@@ -3248,7 +3248,7 @@
 .bureauapropos__filet-1 {
   position:absolute;
   left:108px;
-  top:551px;
+  top:413.0px;
   width:1224px;
   height:1px;
   background:#3a2f40;
@@ -3257,7 +3257,7 @@
 .bureauapropos__aira-2 {
   position:absolute;
   left:108px;
-  top:579px;
+  top:441.0px;
   width:62px;
   font-family:var(--font-serif);
   font-size:24px;
@@ -3277,7 +3277,7 @@
 .bureauapropos__design-ui-et-ux-a-dakar-1 {
   position:absolute;
   left:108px;
-  top:613px;
+  top:475.0px;
   width:151px;
   font-family:var(--font-sans);
   font-size:14px;
@@ -3290,7 +3290,7 @@
 .bureauapropos__menu-pied-1 {
   position:absolute;
   left:1126px;
-  top:618px;
+  top:480.0px;
   width:206px;
   height:17px;
   display:flex;
@@ -3348,7 +3348,7 @@
 .bureauapropos__vague-pied-1 {
   position:absolute;
   left:0;
-  top:8109.9px;
+  top:7766.9px;
   width:1440px;
   height:16px;
   flex-shrink:0;

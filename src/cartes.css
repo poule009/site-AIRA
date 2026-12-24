@@ -2,7 +2,7 @@
 .carte-projet__bloc { padding-bottom:20px; }
 .voisins { align-self:stretch; display:flex; flex-direction:column; gap:14px; margin-top:24px; }
 .voisins__titre { margin:6px 0 0; font-family:var(--font-sans); font-size:11px; font-weight:600; letter-spacing:.08em; text-transform:uppercase; color:var(--neutres-texte-secondaire); }
-html[data-theme="dark"] .voisins__titre { color:#b7adbb; }
+html[data-theme="dark"] .voisins__titre { color:#a1a1a6; }
 
 /* Téléphone et tablette : carte blanche, arrondie, ombre douce */
 @media (max-width:1099px) {
@@ -29,8 +29,8 @@ html[data-theme="dark"] .voisins__titre { color:#b7adbb; }
 .app--bureau [class*="__projet-precedent-1"] ~ h2 span, .app--bureau [class*="__projet-suivant-1"] ~ h2 span { color:var(--neutres-encre) !important; }
 .app--bureau [class*="bureauetude"][class*="__projet-precedent-1"] { left:14px; top:246px; }
 .app--bureau [class*="bureauetude"][class*="__projet-suivant-1"] { left:auto; right:14px; top:246px; }
-html[data-theme="dark"] .app--bureau [class*="bureauetude"]:has(> [class*="__projet-precedent-1"], > [class*="__projet-suivant-1"]) { background:#31263a; }
-html[data-theme="dark"] .app--bureau [class*="bureauetude"]:has(> [class*="__projet-precedent-1"], > [class*="__projet-suivant-1"])::after { background:#f2eef1; color:#1c1220; }
-html[data-theme="dark"] .app--bureau [class*="__projet-precedent-1"] ~ h2 span, html[data-theme="dark"] .app--bureau [class*="__projet-suivant-1"] ~ h2 span { color:#f2eef1 !important; }
+html[data-theme="dark"] .app--bureau [class*="bureauetude"]:has(> [class*="__projet-precedent-1"], > [class*="__projet-suivant-1"]) { background:#2a2a2e; }
+html[data-theme="dark"] .app--bureau [class*="bureauetude"]:has(> [class*="__projet-precedent-1"], > [class*="__projet-suivant-1"])::after { background:#f5f5f7; color:#111113; }
+html[data-theme="dark"] .app--bureau [class*="__projet-precedent-1"] ~ h2 span, html[data-theme="dark"] .app--bureau [class*="__projet-suivant-1"] ~ h2 span { color:#f5f5f7 !important; }
 .app--bureau [class*="__projet-precedent-1"] ~ h2 { left:14px !important; right:auto !important; }
 .app--bureau [class*="__projet-suivant-1"] ~ h2 { left:auto !important; right:14px !important; }

@@ -62,13 +62,13 @@
 .bureauauditauditsoldeorange__votre-rapport-est-pret-1 {
   position:absolute;
   left:0;
-  top:31px;
+  top:35.0px;
   width:503px;
   font-family:var(--font-serif);
-  font-size:48px;
+  font-size:40px;
   font-weight:400;
-  line-height:54px;
-  letter-spacing:-1.9px;
+  line-height:46px;
+  letter-spacing:-1.58px;
   color:var(--neutres-surface);
   white-space:nowrap;
 }

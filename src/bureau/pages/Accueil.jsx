@@ -46,7 +46,7 @@ import './Accueil.css'
 
 export default function BureauAccueil() {
   return (
-    <Bureau hauteur={6276} fluide={FLUIDE_ACCUEIL}>
+    <Bureau hauteur={6036} fluide={FLUIDE_ACCUEIL}>
       <div className="bureauaccueil__racine">
         <Link className="bureauaccueil__icone-aira-1" to="/">
           <div className="bureauaccueil__group-1">
@@ -454,7 +454,7 @@ export default function BureauAccueil() {
         <div className="bureauaccueil__pied-de-page-1">
           <img className="bureauaccueil__vague-pied-1" src={svg353bcd4b} alt="" aria-hidden="true" />
         </div>
-        <h2 className="bureauaccueil__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 120}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 120}}><Sig>{"projet."}</Sig></span></h2>
+        <h2 className="bureauaccueil__titre-pied-1"><span style={{color: "#ffffff", fontWeight: 400, fontSize: 56}}>{"Parlons de"}<br />{"votre "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 56}}><Sig>{"projet."}</Sig></span></h2>
         <Link className="bureauaccueil__bouton-demarrer-mon-projet-3" to="/devis">
           <span className="bureauaccueil__demarrer-mon-projet-3">{"Démarrer mon projet"}</span>
         </Link>

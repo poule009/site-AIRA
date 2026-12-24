@@ -1,7 +1,7 @@
 .bureauetudeker__racine {
   position:relative;
   width:1440px;
-  height:5140px;
+  height:5002px;
   overflow:hidden;
   background:#1c1220;
 }
@@ -1830,7 +1830,7 @@
   left:0;
   top:4459px;
   width:1440px;
-  height:681px;
+  height:543.0px;
   overflow:hidden;
 }
 
@@ -1840,7 +1840,7 @@
   top:97px;
   width:711px;
   font-family:var(--font-serif);
-  font-size:120px;
+  font-size:56px;
   font-weight:400;
   line-height:0.95;
   letter-spacing:-0.02em;
@@ -1851,7 +1851,7 @@
 .bureauetudeker__bouton-demarrer-mon-projet-2 {
   position:absolute;
   left:108px;
-  top:373px;
+  top:235.0px;
   width:219px;
   height:58px;
   background:#ffffff;
@@ -1877,7 +1877,7 @@
 .bureauetudeker__bouton-ecrire-sur-whatsapp-1 {
   position:absolute;
   left:341px;
-  top:373px;
+  top:235.0px;
   width:212px;
   height:56px;
   border-radius:999px;
@@ -1900,7 +1900,7 @@
 .bureauetudeker__filet-1 {
   position:absolute;
   left:108px;
-  top:551px;
+  top:413.0px;
   width:1224px;
   height:1px;
   background:#3a2f40;
@@ -1909,7 +1909,7 @@
 .bureauetudeker__aira-2 {
   position:absolute;
   left:108px;
-  top:579px;
+  top:441.0px;
   width:62px;
   font-family:var(--font-serif);
   font-size:24px;
@@ -1929,7 +1929,7 @@
 .bureauetudeker__design-ui-et-ux-a-dakar-1 {
   position:absolute;
   left:108px;
-  top:613px;
+  top:475.0px;
   width:151px;
   font-family:var(--font-sans);
   font-size:14px;
@@ -1942,7 +1942,7 @@
 .bureauetudeker__menu-pied-1 {
   position:absolute;
   left:1126px;
-  top:618px;
+  top:480.0px;
   width:206px;
   height:17px;
   display:flex;

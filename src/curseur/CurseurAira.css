@@ -1,0 +1,43 @@
+/* La flèche n'est cachée qu'une fois l'anneau prêt (classe posée au premier mouvement de souris) */
+html.curseur-aira-actif, html.curseur-aira-actif * { cursor: none !important; }
+html.curseur-aira-actif.curseur-aira-texte, html.curseur-aira-actif.curseur-aira-texte * { cursor: text !important; }
+html.curseur-aira-actif input, html.curseur-aira-actif textarea, html.curseur-aira-actif [contenteditable="true"] { cursor: text !important; }
+html.curseur-aira-actif select { cursor: default !important; }
+
+.curseur-aira { position: fixed; inset: 0; pointer-events: none; z-index: 2147483000; }
+
+/* l'anneau : encre sur fond clair, blanc sur fond sombre */
+.curseur-aira__anneau {
+  position: absolute; left: 0; top: 0;
+  width: 30px; height: 30px; margin: -15px 0 0 -15px;
+  border-radius: 50%;
+  border: 1.2px solid #1c1220;
+  opacity: 0;
+  will-change: transform;
+  transition: width .3s, height .3s, margin .3s, background-color .3s, border-color .2s, opacity .2s;
+}
+.curseur-aira__anneau--clair { border-color: #f5f5f7; }
+.curseur-aira__anneau--vu { opacity: 1; }
+.curseur-aira__anneau[data-mode="bouton"] { width: 54px; height: 54px; margin: -27px 0 0 -27px; background: rgba(28,18,32,.14); }
+.curseur-aira__anneau--clair[data-mode="bouton"] { background: rgba(245,245,247,.18); }
+.curseur-aira__anneau[data-mode="texte"], .curseur-aira__anneau[data-mode="loupe"] { opacity: 0; }
+
+/* la loupe : elle s'ouvre comme une paupière qui se lève */
+.curseur-aira__loupe {
+  position: absolute; left: 0; top: 0;
+  width: 118px; height: 118px; margin: -59px 0 0 -59px;
+  border-radius: 50%;
+  background-color: #faf8f5;
+  background-repeat: no-repeat;
+  box-shadow: 0 0 0 1.5px #1c1220, 0 10px 24px -8px rgba(28,18,32,.45);
+  opacity: 0;
+  visibility: hidden;
+  will-change: transform;
+}
+.curseur-aira__loupe--vue { opacity: 1; visibility: visible; animation: curseur-aira-paupiere .45s cubic-bezier(.3,.7,.2,1); }
+html[data-theme="dark"] .curseur-aira__loupe { background-color: #111113; box-shadow: 0 0 0 1.5px #f5f5f7, 0 10px 24px -8px rgba(0,0,0,.6); }
+@keyframes curseur-aira-paupiere {
+  0%   { clip-path: ellipse(50% 2% at 50% 50%); }
+  55%  { clip-path: ellipse(50% 30% at 50% 50%); }
+  100% { clip-path: ellipse(80% 80% at 50% 50%); }
+}

@@ -1728,8 +1728,8 @@
 /* Les avis ont leur propre bloc gris, entre deux vagues, pour ne pas se mélanger aux sections voisines */
 .accueil__confiance { align-self:stretch; }
 .accueil__confiance .preuve { background:var(--mobile-v2-gris-fond); padding:8px 0 32px; }
-html[data-theme="dark"] .accueil__confiance .preuve { background:#261c2c; color:#f2eef1; }
-html[data-theme="dark"] .accueil__confiance :is(.preuve__intro, .preuve__lg, .preuve__role) { color:#c9bfcb; }
+html[data-theme="dark"] .accueil__confiance .preuve { background:#1c1c1f; color:#f5f5f7; }
+html[data-theme="dark"] .accueil__confiance :is(.preuve__intro, .preuve__lg, .preuve__role) { color:#a1a1a6; }
 html[data-theme="dark"] .accueil__confiance :is(.preuve__sur-titre, .preuve__projet) { color:#f3a6c0; }
-html[data-theme="dark"] .accueil__confiance .preuve__carte { background:#31263a; border-color:#3d3042; }
-html[data-theme="dark"] .accueil__confiance :is(.preuve__chiffre--sombre, .preuve__avatar--encre) { background:#31263a; color:#fff; }
+html[data-theme="dark"] .accueil__confiance .preuve__carte { background:#2a2a2e; border-color:#3f3f46; }
+html[data-theme="dark"] .accueil__confiance :is(.preuve__chiffre--sombre, .preuve__avatar--encre) { background:#2a2a2e; color:#fff; }
