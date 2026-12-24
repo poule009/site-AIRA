@@ -1,0 +1,1 @@
+import{j as e,L as r}from"./index-BXSVsOCh.js";function a(){return e.jsxs("main",{className:"a-prevoir",children:[e.jsx("p",{children:"Cette page n’existe pas."}),e.jsx(r,{className:"a-prevoir__retour",to:"/",children:"Retour à l’accueil"})]})}export{a as default};
