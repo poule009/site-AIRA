@@ -648,7 +648,7 @@ export default function Admin() {
             <tbody>{lignes.map((g) => (
               <tr key={g.der.email} onClick={() => aller(`client/${encodeURIComponent(g.der.email)}`)}>
                 <td><span className="ad-nom"><span className="ad-av">{(R.nomDe(g.der)[0] || '?').toUpperCase()}</span><b>{R.nomDe(g.der)}</b></span></td>
-                <td>{g.der.telephone || '—'}</td><td>{g.L.length}</td><td>{g.der.quoi || g.der.prestation}</td><td><Puce d={g.der} /></td><td className="d">{F(g.paye)}</td>
+                <td>{g.der.telephone || '—'}</td><td data-l="Projets : ">{g.L.length}</td><td>{g.der.quoi || g.der.prestation}</td><td><Puce d={g.der} /></td><td className="d" data-l="Payé : ">{F(g.paye)}</td>
                 <td className="d"><button type="button" className="ad-b ad-petitb" onClick={(e) => { e.stopPropagation(); aller(`client/${encodeURIComponent(g.der.email)}`) }}>Voir la fiche</button></td>
               </tr>))}
             </tbody>

@@ -17,7 +17,7 @@
 
 .bureauauditauditoffre__bloc-1 {
   position:absolute;
-  left:48px;
+  left:96px;
   top:48px;
   width:880px;
   height:385px;
@@ -46,7 +46,7 @@
   font-family:var(--font-serif);
   font-size:48px;
   font-weight:400;
-  line-height:84px;
+  line-height:56px;
   letter-spacing:-1.7px;
   color:var(--neutres-surface);
 }
@@ -54,7 +54,7 @@
 .bureauauditauditoffre__bloc-2 {
   position:absolute;
   left:0;
-  top:327px;
+  top:243px;
   width:880px;
   height:58px;
   color:inherit;
@@ -113,9 +113,9 @@
 
 .bureauauditauditoffre__nous-examinons-une-action-de-1 {
   position:absolute;
-  left:988px;
-  top:331px;
-  width:380px;
+  left:96px;
+  top:219px;
+  width:700px;
   font-family:var(--font-sans);
   font-size:16px;
   font-weight:400;
@@ -1424,7 +1424,7 @@
   top:41px;
   width:430px;
   font-family:'Chakra Petch', sans-serif;
-  font-size:11px;
+  font-size:12px;
   font-weight:500;
   line-height:14px;
   letter-spacing:0.9px;

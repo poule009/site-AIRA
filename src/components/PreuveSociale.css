@@ -94,3 +94,8 @@ html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile{background:
 html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile::before,html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile::after{background:linear-gradient(90deg,#1c1c1f,transparent)}
 html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__lg path[stroke^="var"]{stroke:#1c1c1f}
 .preuve__chiffre--rose .preuve__legende{color:#fff}
+
+/* Ordinateur : « 5 sur 8 » est déjà dit plus haut dans la page. */
+@media (min-width: 1100px) {
+  .preuve__chiffre--sombre { display: none; }
+}

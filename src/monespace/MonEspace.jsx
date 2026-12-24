@@ -7,18 +7,7 @@ import { synchroniser } from '../devis/compte.js'
 import { retourDePaiement } from '../devis/paiement.js'
 import Client from './Client.jsx'
 
-// Mon espace n'a pas encore de version sombre : il reste clair, puis le thème choisi par la personne revient en le quittant.
-function useClair() {
-  useEffect(() => {
-    const racine = document.documentElement
-    const avant = racine.getAttribute('data-theme')
-    racine.setAttribute('data-theme', 'light')
-    return () => { if (avant) racine.setAttribute('data-theme', avant) }
-  }, [])
-}
-
 export default function MonEspace() {
-  useClair()
   const bureau = useBureau()
   // au retour d'une page de paiement, on vérifie le versement avant d'afficher
   const [pret, setPret] = useState(() => !lire('compte', null))

@@ -122,3 +122,10 @@
 .aidewhatsapp__retour-2 { cursor:pointer; }
 
 .aidewhatsapp__barre-du-haut-1 { display:none; }
+
+/* Ordinateur : toute la largeur, contenu centré (la mise en page téléphone ne change pas). */
+@media (min-width: 1100px) {
+  .app:has(> .aidewhatsapp__racine) { max-width: none; }
+  .aidewhatsapp__contenu-1 { align-self: center; width: 100%; max-width: 440px; min-height: 0; justify-content: center; padding: 48px 24px; }
+  .aidewhatsapp__espace-flexible-1 { flex: 0 0 auto; min-height: 24px; }
+}
