@@ -55,7 +55,7 @@ export default function BureauAPropos() {
         </div>
         <div className="bureauapropos__section-1-1">
           <p className="bureauapropos__a-propos-2">{"À PROPOS"}</p>
-          <h2 className="bureauapropos__nous-sommes-aira-1">{"Nous sommes "}<Sig>{"AIRA."}</Sig></h2>
+          <h1 className="bureauapropos__nous-sommes-aira-1">{"Nous sommes "}<Sig>{"AIRA."}</Sig></h1>
           <p className="bureauapropos__l-equipe-design-externe-des--1">{"L'équipe design externe des agences tech au Sénégal."}</p>
         </div>
         <div className="bureauapropos__section-2-1">

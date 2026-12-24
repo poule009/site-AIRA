@@ -25,7 +25,7 @@ export default function BureauAuditAuditOffre() {
         <div className="bureauauditauditoffre__section-1">
           <div className="bureauauditauditoffre__bloc-1">
             <p className="bureauauditauditoffre__audit-ux-express-200-000-fcf-1">{"Audit UX express · 200 000 FCFA"}</p>
-            <h2 className="bureauauditauditoffre__vos-utilisateurs-bloquent-qu-1"><span style={{color: "var(--neutres-surface)", fontWeight: 400, fontSize: 48}}>{"Vos utilisateurs"}<br />{"bloquent "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 48}}>{"quelque part ?"}</span></h2>
+            <h1 className="bureauauditauditoffre__vos-utilisateurs-bloquent-qu-1"><span style={{color: "var(--neutres-surface)", fontWeight: 400, fontSize: 48}}>{"Vos utilisateurs"}<br />{"bloquent "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 48}}>{"quelque part ?"}</span></h1>
             <Link className="bureauauditauditoffre__bloc-2" to="/audit/produit">
               <Link className="bureauauditauditoffre__lien-1" to="/audit/produit">
                 <span className="bureauauditauditoffre__demander-cet-audit-1">{"Demander cet audit"}</span>

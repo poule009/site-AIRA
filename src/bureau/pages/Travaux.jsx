@@ -57,7 +57,7 @@ export default function BureauTravaux() {
           <Link className="bureautravaux__mon-espace-1" to="/connexion">{"Mon espace"}</Link>
         </div>
         <p className="bureautravaux__travaux-6-projets-2026-1">{"Travaux · 6 projets · 2026"}</p>
-        <h2 className="bureautravaux__sur-la-table-1">{"Sur la "}<Sig>{"table."}</Sig></h2>
+        <h1 className="bureautravaux__sur-la-table-1">{"Sur la "}<Sig>{"table."}</Sig></h1>
         <p className="bureautravaux__des-ecrans-a-juger-sur-piece-1">{"Des écrans à juger sur pièces."}</p>
         <div className="bureautravaux__filtre-liquide">
           <FiltreLiquide variante="sombre" options={optionsFiltre()} choix={choix} onChoix={choisir} />

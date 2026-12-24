@@ -5,7 +5,7 @@ import './APrevoir.css'
 export default function APrevoir() {
   return (
     <main className="a-prevoir">
-      <p>Cette partie du site arrive bientôt.</p>
+      <p>Cette page n’existe pas.</p>
     </main>
   )
 }

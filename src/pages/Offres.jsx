@@ -15,7 +15,7 @@ export default function Offres() {
   return (
     <main className="offres__racine">
       <div className="offres__section-1">
-        <h2 className="offres__nos-offres-1">{"Nos offres."}</h2>
+        <h1 className="offres__nos-offres-1">{"Nos offres."}</h1>
         <div className="offres__trait-en-vague-1">
           <img className="offres__vector-1" src={svg45f2c0c6} alt="" aria-hidden="true" />
         </div>

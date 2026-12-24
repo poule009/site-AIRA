@@ -47,7 +47,7 @@ export default function Travaux() {
     <main className="travaux__racine">
       <div className="travaux__section-1">
         <p className="travaux__travaux-1">{"Travaux"}</p>
-        <h2 className="travaux__des-ecrans-a-juger-sur-piece-1">{"Des écrans à juger sur pièces."}</h2>
+        <h1 className="travaux__des-ecrans-a-juger-sur-piece-1">{"Des écrans à juger sur pièces."}</h1>
       </div>
       <div className="travaux__section-2" ref={zone} style={{ '--tv-haut': barre + 'px' }}>
         <div className="tv-colle">

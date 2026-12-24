@@ -766,7 +766,7 @@ export default function Admin() {
     <div className="ad ad-page">
       <aside>
         <div className="ad-sb">
-          <button type="button" className="ad-marque" onClick={() => aller('')}><img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" /><span>AIRA</span><small>Studio</small></button>
+          <button type="button" className="ad-marque" aria-label="AIRA, tableau de bord" onClick={() => aller('')}><img src={`${import.meta.env.BASE_URL}favicon.svg`} alt="" /><span>AIRA</span><small>Studio</small></button>
           <button type="button" className="ad-cherche" onClick={() => setFenetre({ genre: 'palette' })}><Ic n="cherche" />Rechercher<kbd>Ctrl K</kbd></button>
           <NavLiquide groupes={GROUPES} choix={section} aller={aller} compte={compte} />
           <a className="ad-voir" href={import.meta.env.BASE_URL} target="_blank" rel="noreferrer"><Ic n="site" />Voir le site</a>

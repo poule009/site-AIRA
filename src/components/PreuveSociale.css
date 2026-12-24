@@ -93,3 +93,4 @@
 html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile{background:#1c1c1f}
 html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile::before,html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__defile::after{background:linear-gradient(90deg,#1c1c1f,transparent)}
 html[data-theme="dark"] .preuve:not(.preuve--bureau) .preuve__lg path[stroke^="var"]{stroke:#1c1c1f}
+.preuve__chiffre--rose .preuve__legende{color:#fff}

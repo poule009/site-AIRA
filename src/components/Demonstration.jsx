@@ -8,10 +8,10 @@ export default function Demonstration({ className }) {
     vue === 'avant' ? (
         <div className={'demonstration__vue-avant-1' + (className ? ' ' + className : '')}>
           <div className="demonstration__avant-ou-apres-1">
-            <button className="demonstration__avant-1" type="button" role="tab" aria-selected={vue === 'avant'} onClick={() => setVue('avant')}>
+            <button className="demonstration__avant-1" type="button" aria-pressed={vue === 'avant'} onClick={() => setVue('avant')}>
               <p className="demonstration__avant-2">{"Avant"}</p>
             </button>
-            <button className="demonstration__apres-1" type="button" role="tab" aria-selected={vue === 'apres'} onClick={() => setVue('apres')}>
+            <button className="demonstration__apres-1" type="button" aria-pressed={vue === 'apres'} onClick={() => setVue('apres')}>
               <p className="demonstration__apres-2">{"Après"}</p>
             </button>
           </div>
@@ -65,10 +65,10 @@ export default function Demonstration({ className }) {
     ) : (
         <div className={'demonstration__vue-apres-1' + (className ? ' ' + className : '')}>
           <div className="demonstration__avant-ou-apres-2">
-            <button className="demonstration__avant-3" type="button" role="tab" aria-selected={vue === 'avant'} onClick={() => setVue('avant')}>
+            <button className="demonstration__avant-3" type="button" aria-pressed={vue === 'avant'} onClick={() => setVue('avant')}>
               <p className="demonstration__avant-4">{"Avant"}</p>
             </button>
-            <button className="demonstration__apres-3" type="button" role="tab" aria-selected={vue === 'apres'} onClick={() => setVue('apres')}>
+            <button className="demonstration__apres-3" type="button" aria-pressed={vue === 'apres'} onClick={() => setVue('apres')}>
               <p className="demonstration__apres-4">{"Après"}</p>
             </button>
           </div>

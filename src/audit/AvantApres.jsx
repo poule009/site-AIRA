@@ -7,10 +7,10 @@ export default function AvantApres({ className }) {
     vue === 'avant' ? (
         <div className={'avantapres__vue-avant-1' + (className ? ' ' + className : '')}>
           <div className="avantapres__choix-avant-apres-1">
-            <button className="avantapres__onglet-avant-1" type="button" role="tab" aria-selected={vue === 'avant'} onClick={() => setVue('avant')}>
+            <button className="avantapres__onglet-avant-1" type="button" aria-pressed={vue === 'avant'} onClick={() => setVue('avant')}>
               <p className="avantapres__avant-1">{"Avant"}</p>
             </button>
-            <button className="avantapres__onglet-apres-1" type="button" role="tab" aria-selected={vue === 'apres'} onClick={() => setVue('apres')}>
+            <button className="avantapres__onglet-apres-1" type="button" aria-pressed={vue === 'apres'} onClick={() => setVue('apres')}>
               <p className="avantapres__apres-1">{"Après"}</p>
             </button>
           </div>
@@ -133,10 +133,10 @@ export default function AvantApres({ className }) {
     ) : (
         <div className={'avantapres__vue-apres-1' + (className ? ' ' + className : '')}>
           <div className="avantapres__choix-avant-apres-2">
-            <button className="avantapres__onglet-avant-2" type="button" role="tab" aria-selected={vue === 'avant'} onClick={() => setVue('avant')}>
+            <button className="avantapres__onglet-avant-2" type="button" aria-pressed={vue === 'avant'} onClick={() => setVue('avant')}>
               <p className="avantapres__avant-2">{"Avant"}</p>
             </button>
-            <button className="avantapres__onglet-apres-2" type="button" role="tab" aria-selected={vue === 'apres'} onClick={() => setVue('apres')}>
+            <button className="avantapres__onglet-apres-2" type="button" aria-pressed={vue === 'apres'} onClick={() => setVue('apres')}>
               <p className="avantapres__apres-2">{"Après"}</p>
             </button>
           </div>

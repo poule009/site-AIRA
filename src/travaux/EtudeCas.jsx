@@ -71,7 +71,7 @@ export default function EtudeCas({ cle }) {
           <Sur>Le parcours</Sur>
           <h2>{e.parcours[0]}</h2>
         </div>
-        <ol>
+        <ol tabIndex={0}>
           {e.parcours[1].map(([nom, image, zone], n) => (
             <li key={nom}>
               {zone ? <Detail image={image} zone={zone} nom={nom} /> : <img className="cas__vignette" src={image[0]} alt="" />}
@@ -113,7 +113,7 @@ export default function EtudeCas({ cle }) {
         <h2>{e.couleurs[0]}</h2>
         <ul className="cas__teintes">
           {e.couleurs[1].map(([fond, nom, usage, clair]) => (
-            <li key={fond} className={clair ? 'cas__teinte--foncee' : undefined} style={{ background: fond }}><strong>{nom}</strong><span>{usage}</span></li>
+            <li key={fond} className={clair ? 'cas__teinte--foncee' : undefined} style={{ '--teinte': fond }}><strong>{nom}</strong><span>{usage}</span></li>
           ))}
         </ul>
       </section>

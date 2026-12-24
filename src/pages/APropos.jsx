@@ -51,6 +51,7 @@ function Principes() {
     <>
       <div
         className="apv-rail"
+        tabIndex={0}
         ref={rail}
         onScroll={surDefilement}
         onTouchStart={() => { clearTimeout(enRoute.current); enRoute.current = 0; setPause(true) }}
@@ -77,7 +78,7 @@ export default function APropos() {
   return (
     <main className="apropos__racine">
       <div className="apropos__introduction-1">
-        <h2 className="apropos__nous-sommes-aira-1">{"Nous sommes AIRA."}</h2>
+        <h1 className="apropos__nous-sommes-aira-1">{"Nous sommes AIRA."}</h1>
         <div className="apropos__trait-en-vague-1">
           <img className="apropos__vector-1" src={svgcc6accde} alt="" aria-hidden="true" />
         </div>

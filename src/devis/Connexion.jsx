@@ -34,7 +34,7 @@ export default function Connexion() {
         </button>
       </div>
       <div className="connexion__contenu-1">
-        <h2 className="connexion__mon-espace-1">{"Mon espace."}</h2>
+        <h1 className="connexion__mon-espace-1">{"Mon espace."}</h1>
         <p className="connexion__connectez-vous-sans-mot-de-p-1">{"Connectez-vous sans mot de passe."}</p>
         <p className="connexion__numero-whatsapp-1">{"Adresse e-mail"}</p>
         <div className="connexion__champ-1">

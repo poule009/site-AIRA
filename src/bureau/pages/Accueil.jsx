@@ -74,7 +74,7 @@ export default function BureauAccueil() {
           <Link className="bureauaccueil__mon-espace-1" to="/connexion">{"Mon espace"}</Link>
         </div>
         <p className="bureauaccueil__design-ui-et-ux-a-dakar-pour-1">{"Design UI et UX à Dakar · pour les agences tech"}</p>
-        <h2 className="bureauaccueil__titre-1"><span style={{color: "var(--neutres-encre)", fontWeight: 400, fontSize: 94}}>{"Trouver ce qui bloque."}<br />{"Dessiner ce qui "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 94}}>{"coule."}</span></h2>
+        <h1 className="bureauaccueil__titre-1"><span style={{color: "var(--neutres-encre)", fontWeight: 400, fontSize: 94}}>{"Trouver ce qui bloque."}<br />{"Dessiner ce qui "}</span><span style={{color: "var(--marque-rose)", fontWeight: 400, fontSize: 94}}>{"coule."}</span></h1>
         <img className="bureauaccueil__vague-sous-coule-1" src={svgd8d6af4f} alt="" aria-hidden="true" />
         <p className="bureauaccueil__pour-les-agences-tech-concev-1">{"Pour les agences tech. Concevez, testez, corrigez."}</p>
         <Link className="bureauaccueil__bouton-demarrer-mon-projet-2" to="/devis">

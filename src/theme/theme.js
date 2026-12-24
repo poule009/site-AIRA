@@ -7,7 +7,9 @@ const systeme = () => (window.matchMedia && window.matchMedia('(prefers-color-sc
 
 export const themeActuel = () => (document.documentElement.getAttribute('data-theme') === 'dark' ? 'sombre' : 'clair')
 
-function poser(t) {
+function poser(voulu_) {
+  // L'administration n'a pas de version sombre : elle reste claire, même sur un appareil réglé en sombre.
+  const t = /\/admin(\/|$)/.test(window.location.pathname + window.location.hash) ? 'clair' : voulu_
   document.documentElement.setAttribute('data-theme', t === 'sombre' ? 'dark' : 'light')
   const meta = document.querySelector('meta[name="theme-color"]')
   if (meta) meta.setAttribute('content', t === 'sombre' ? '#111113' : '#ffffff')
@@ -23,6 +25,8 @@ function appliquer(t) {
   styles = styles || import('./sombre.css').catch((e) => { styles = null; throw e })
   return styles.then(() => { if (voulu === 'sombre') poser('sombre') })
 }
+
+export const rafraichirTheme = () => appliquer(lire() || systeme())
 
 export function initTheme() {
   const pret = appliquer(lire() || systeme())

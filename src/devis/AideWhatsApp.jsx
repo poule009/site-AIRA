@@ -15,7 +15,7 @@ export default function AideWhatsApp() {
         <Icone />
       </div>
       <div className="aidewhatsapp__contenu-1">
-        <h2 className="aidewhatsapp__besoin-d-aide-1">{"Besoin d’aide ?"}</h2>
+        <h1 className="aidewhatsapp__besoin-d-aide-1">{"Besoin d’aide ?"}</h1>
         <div className="aidewhatsapp__espace-1" aria-hidden="true" />
         <p className="aidewhatsapp__ecrivez-nous-sur-whatsapp-1">{"Écrivez-nous sur WhatsApp."}</p>
         <div className="aidewhatsapp__espace-flexible-1" />

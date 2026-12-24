@@ -71,7 +71,7 @@ function Avis() {
       onFocus={(e) => e.target.matches(':focus-visible') && setPause(true)}
       onBlur={() => setPause(false)}
     >
-      <div className="preuve__avis" ref={liste} onScroll={surDefilement}>
+      <div className="preuve__avis" tabIndex={0} role="group" aria-label="Avis" ref={liste} onScroll={surDefilement}>
         {AVIS.map((a, k) => (
           <article className={`preuve__carte${k === actif ? ' est-actif' : ''}`} key={a.nom}>
             <div className="preuve__qui">

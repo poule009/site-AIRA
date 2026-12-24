@@ -51,7 +51,7 @@ export default function BureauOffres() {
           <span className="bureauoffres__demarrer-mon-projet-1">{"Démarrer mon projet"}</span>
         </Link>
         <p className="bureauoffres__la-carte-prix-fixes-1">{"La carte · prix fixes"}</p>
-        <h2 className="bureauoffres__nos-offres-1">{"Nos "}<Sig>{"offres."}</Sig></h2>
+        <h1 className="bureauoffres__nos-offres-1">{"Nos "}<Sig>{"offres."}</Sig></h1>
         <p className="bureauoffres__voyez-votre-prix-avant-de-la-1">{"Voyez votre prix avant de laisser vos coordonnées."}</p>
         <div className="bureauoffres__cadre-table-1" />
         <div className="bureauoffres__table-lumineuse-1">

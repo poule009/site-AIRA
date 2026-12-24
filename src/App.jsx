@@ -1,4 +1,5 @@
 import { Suspense, lazy, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { rafraichirTheme } from './theme/theme.js'
 import { lire } from './stockage.js'
 import { Navigate, Route, Routes, useNavigate } from 'react-router-dom'
 import Header from './components/Header.jsx'
@@ -31,6 +32,18 @@ const TITRES = {
   '/travaux/applications': 'Travaux, applications · AIRA',
   '/a-propos': 'À propos · AIRA',
   '/devis': 'Demander un devis · AIRA',
+  '/travaux/jang-ia': 'Jàng IA, étude de cas · AIRA',
+  '/travaux/ker': 'Kër, étude de cas · AIRA',
+  '/travaux/natt': 'Natt, étude de cas · AIRA',
+  '/travaux/ndawal': 'Ndawal, étude de cas · AIRA',
+  '/travaux/wer': 'Wér, étude de cas · AIRA',
+  '/travaux/yoon': 'Yoon, étude de cas · AIRA',
+  '/audit': 'Audit UX express · AIRA',
+  '/connexion': 'Connexion · AIRA',
+  '/connexion/email': 'Connexion · AIRA',
+  '/connexion/code': 'Connexion · AIRA',
+  '/mon-espace': 'Mon espace · AIRA',
+  '/aide': 'Aide · AIRA',
 }
 
 // Écrans qui ne sont que des variantes d'une même fenêtre (WhatsApp ↔ e-mail, saisie, erreur…) :
@@ -54,6 +67,7 @@ export default function App() {
 
   // useLayoutEffect : on est déjà en haut quand la nouvelle page s'affiche, elle ne saute pas.
   useLayoutEffect(() => {
+    rafraichirTheme()
     setMenuOuvert(false)
     const meme = precedent.current !== null && precedent.current !== pathname && famille(precedent.current) === famille(pathname)
     precedent.current = pathname
@@ -86,13 +100,14 @@ export default function App() {
     return () => window.removeEventListener('keydown', surEchap)
   }, [menuOuvert])
 
+  const bureau = useBureau()
+
   // L'administration a sa propre mise en page : ni en-tête, ni menu, ni animations du site.
   if (pathname === '/admin' || pathname.startsWith('/admin/')) {
     return <Suspense fallback={<div style={{ minHeight: '100vh' }} />}><Admin /></Suspense>
   }
 
   // Le parcours « Demander un devis » a ses propres barres : ni en-tête ni pied de page du site.
-  const bureau = useBureau()
   const pageBureau = bureau && (CHEMINS_BUREAU.includes(pathname) || pathname === '/devis' || pathname.startsWith('/devis/') || pathname === '/audit' || pathname.startsWith('/audit/') || pathname === '/mon-espace' || pathname.startsWith('/mon-espace/') || pathname === '/connexion' || pathname.startsWith('/connexion/'))
   const parcoursDevis = pageBureau || pathname === '/devis' || pathname.startsWith('/devis/') || pathname === '/audit' || pathname.startsWith('/audit/') || pathname === '/mon-espace' || pathname.startsWith('/mon-espace/') || pathname.startsWith('/projet/') || pathname === '/aide' || pathname === '/connexion' || pathname.startsWith('/connexion/')
 

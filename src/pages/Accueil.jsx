@@ -21,7 +21,7 @@ export default function Accueil() {
   return (
     <main className="accueil__racine">
       <div className="accueil__section-1">
-        <h2 className="accueil__trouver-ce-qui-bloque-dessin-1">{"Trouver ce qui"}<br />{"bloque."}<br />{"Dessiner ce qui"}<br />{"coule."}</h2>
+        <h1 className="accueil__trouver-ce-qui-bloque-dessin-1">{"Trouver ce qui"}<br />{"bloque."}<br />{"Dessiner ce qui"}<br />{"coule."}</h1>
         <div className="accueil__trait-en-vague-1">
           <img className="accueil__vector-1" src={svg57de2e43} alt="" aria-hidden="true" />
         </div>

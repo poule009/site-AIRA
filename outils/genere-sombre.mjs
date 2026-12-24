@@ -52,35 +52,42 @@ const sortie = (c, a) => (a >= 0.999 ? hex(c) : `rgb(${Math.round(c.r)} ${Math.r
 const lum = (c) => versHsl(c).l
 const estRose = (c) => { const { h, s } = versHsl(c); return s > 0.55 && (h > 320 || h < 5) }
 
-// Palette sombre = couleurs du UI kit (encre, fond clair, bordure sombre, texte sur sombre, rose sur sombre)
+// Palette sombre classique : noir et gris neutres (aucune teinte), texte blanc cassé, rose de marque pour les accents
 const K = {
   // Niveaux de surface : plus c'est « haut », plus c'est clair (règle des design systems sombres)
-  page: '#1c1220', // 0 : fond de page (encre du kit)
-  rehaut: '#261c2c', // 1 : panneaux et bandes posés sur la page
-  carte: '#31263a', // 2 : cartes posées sur un panneau ou sur la page
-  haut: '#3c3046', // 3 : boutons, onglets, champs, survols
-  trait: '#4b3e52', // filets et bordures, lisibles sur les niveaux 1 et 2
-  contour: '#7d7083', // contours de champ
-  bloc: '#120b15', // anciens blocs d'encre : un cran plus profond que la page
-  texte: '#f2eef1', // texte principal (pas de blanc pur)
-  texte2: '#bfb5c2', // texte secondaire
-  rose: '#f3a6c0', // rose sur sombre du kit
+  page: '#111113', // 0 : fond de page
+  rehaut: '#1c1c1f', // 1 : panneaux et bandes posés sur la page
+  carte: '#2a2a2e', // 2 : cartes et papiers posés sur un panneau ou sur la page
+  haut: '#38383d', // 3 : boutons secondaires, onglets, champs, survols
+  trait: '#3f3f46', // filets et bordures, lisibles sur les niveaux 1 et 2
+  contour: '#71717a', // contours de champ
+  bloc: '#09090b', // anciennes sections encre : un cran plus profond que la page
+  texte: '#f5f5f7', // texte principal (pas de blanc pur)
+  texte2: '#a1a1a6', // texte secondaire
+  rose: '#f3a6c0', // rose pâle du kit, pour les petits textes roses sur fond sombre
 }
-const SPECIAL_TEXTE = { '#1c1220': K.texte, '#2c2231': K.texte, '#d81e5b': K.rose, '#b8174c': K.rose, '#6b6272': K.texte2, '#6e6878': K.texte2, '#6e6470': K.texte2, '#8c8290': '#a095a6', '#8f8698': '#a095a6', '#8a8494': '#a095a6' }
+// boutons encre (fond plein) : en sombre ils passent en blanc, texte noir
+const BOUTON_FOND = '#f5f5f7', BOUTON_TEXTE = '#111113'
+const SPECIAL_TEXTE = { '#1c1220': K.texte, '#2c2231': K.texte, '#d81e5b': K.rose, '#b8174c': K.rose, '#6b6272': K.texte2, '#6e6878': K.texte2, '#6e6470': K.texte2, '#8c8290': K.texte2, '#8f8698': K.texte2, '#8a8494': K.texte2 }
 
 const NEUTRES = new Set(['#faf8f5', '#f1eee9', '#ede6dc', '#fbf3ef', '#e6e0d8'])
 let CTX = { carte: false, bouton: false }
 function fondSombre(c) {
   const a = c.a, L = lum(c), { h, s } = versHsl(c), h6 = hex(c)
   if (estRose(c) && L < 0.6) return null // rose de marque : ne bouge pas
-  if (h6 === '#1c1220') return a >= 0.999 ? (CTX.bouton ? K.haut : K.bloc) : a <= 0.2 ? sortie({ r: 250, g: 248, b: 245 }, a * 1.7) : null
+  if (h6 === '#1c1220') return a >= 0.999 ? (CTX.bouton ? BOUTON_FOND : K.bloc) : a <= 0.2 ? sortie({ r: 250, g: 248, b: 245 }, a * 1.7) : null
   if (c.r === 0 && c.g === 0 && c.b === 0) return null
+  if (L < 0.62 && CTX.demarrer && a >= 0.999) return BOUTON_FOND
+  // blocs violet foncé du kit : même rôle, en gris neutre
+  if (L < 0.3 && s > 0.08 && h > 250 && h < 345) return sortie(lireCouleur(L < 0.1 ? K.bloc : K.carte), a)
   if (L < 0.62) return null // tons sombres ou moyens : inchangés
+  if (CTX.demarrer && a >= 0.999) return BOUTON_FOND
   if (h6 === '#ffffff' && a >= 0.999 && CTX.carte) return K.carte // blanc arrondi / avec ombre = carte
   const chroma = (Math.max(c.r, c.g, c.b) - Math.min(c.r, c.g, c.b)) / 255
   const palier = (L >= 0.985 || h6 === '#faf8f5') ? 0 : L >= 0.93 ? 1 : L >= 0.86 ? 2 : 3
   const neutre = chroma <= 0.06 || NEUTRES.has(h6)
   if (neutre) return sortie(lireCouleur([K.page, K.rehaut, K.haut, K.trait][palier]), a)
+  if (s < 0.35 || (h > 250 && h < 345)) return sortie(lireCouleur([K.page, K.rehaut, K.haut, K.trait][palier]), a)
   return sortie(depuisHsl({ h, s: Math.min(s, 0.45) * 0.6, l: [0.115, 0.15, 0.19, 0.24][palier] }), a)
 }
 function texteSombre(c) {
@@ -90,7 +97,7 @@ function texteSombre(c) {
   if (L >= 0.65) return null // texte déjà clair (sur blocs sombres)
   if (L <= 0.12) return sortie(lireCouleur(K.texte), a)
   const { h, s } = versHsl(c)
-  return sortie(depuisHsl({ h, s: s * 0.8, l: clamp(0.97 - (L - 0.098) * 0.8, 0.62, 0.95) }), a)
+  return sortie(depuisHsl({ h, s: s > 0.35 ? s * 0.8 : 0, l: clamp(0.97 - (L - 0.098) * 0.8, 0.66, 0.95) }), a)
 }
 function traitSombre(c) {
   const a = c.a, L = lum(c), h6 = hex(c)
@@ -179,10 +186,14 @@ for (const f of fichs) {
   const blocs = []
   racine.walkRules((rule) => {
     if (chaineAt(rule).some((a) => /keyframes|font-face/.test(a.name))) return
+    // rubans et scotchs : ils restent roses, comme en clair
+    // nuanciers : une palette montrée en exemple garde ses vraies couleurs
+    if (/__(couleurs|nuancier|palette)\b[^,]*\bspan|__(nuance|pastille-couleur)/.test(rule.selector)) return
+    if (/__(ruban|scotch)/.test(rule.selector) && !/__(ruban|scotch)[a-z0-9-]*\s+\S/.test(rule.selector)) return
     const decls = []
     let rond = false, ombre = false
     rule.each((n) => { if (n.type === 'decl') { if (n.prop === 'border-radius' && !/^\s*0(px)?\s*$/.test(n.value)) rond = true; if (n.prop === 'box-shadow' && !/^\s*none\s*$/.test(n.value)) ombre = true } })
-    CTX = { carte: rond || ombre, bouton: /bouton|button|btn|onglet|filtre|pastille|pilule|cta|tab\b|__lien/i.test(rule.selector) }
+    CTX = { carte: rond || ombre, bouton: /bouton|button|btn|onglet|filtre|pastille|pilule|cta|tab\b|__lien/i.test(rule.selector), demarrer: /bouton-demarrer-mon-projet/.test(rule.selector) && !/,/.test(rule.selector) }
     rule.each((n) => {
       if (n.type !== 'decl') return
       const g = groupe(n.prop)
@@ -190,9 +201,20 @@ for (const f of fichs) {
       const nv = transformerValeur(n.value, g)
       if (nv && nv !== n.value) decls.push(`${n.prop}:${nv}${n.important ? ' !important' : ''}`)
     })
+    let inverse = false
+    if (CTX.bouton && decls.some((d) => /^background(-color)?:/.test(d) && d.includes(BOUTON_FOND))) {
+      for (let i = decls.length - 1; i >= 0; i--) if (/^color:/.test(decls[i])) decls.splice(i, 1)
+      decls.push(`color:${BOUTON_TEXTE}`)
+      inverse = true
+    }
     if (!decls.length) return
     const chaine = chaineAt(rule).map((a) => `@${a.name} ${a.params}`).join(' | ')
     blocs.push({ chaine, decl: decls.join(';'), sels: rule.selectors.map(prefixer) })
+    // le texte posé dans un élément intérieur du bouton suit aussi
+    if (inverse) {
+      const dedans = rule.selectors.filter((x) => !x.includes('::')).map((x) => prefixer(x) + ' *')
+      if (dedans.length) blocs.push({ chaine, decl: `color:${BOUTON_TEXTE} !important`, sels: dedans })
+    }
     nbRegles++
   })
   if (blocs.length) tous.push({ f: path.relative(SRC, f).replaceAll('\\', '/'), blocs })
@@ -247,10 +269,10 @@ for (const { txt, c } of refs) {
   if (tr) for (const w of ['1px', '1.5px', '2px', '3px']) lignesInline.push(`${PRE} [style*="box-shadow: ${txt} 0px 0px 0px ${w} inset"]{box-shadow:${tr} 0px 0px 0px ${w} inset !important}`)
 }
 // pastille active du filtre « Travaux » : fond blanc posé par JavaScript, le texte reste encre
-lignesInline.push(`${PRE} [data-sb-garde]{color:#1c1220 !important}`)
-lignesInline.push(`${PRE} [data-sb-garde-fond]{background:#ffffff !important}`)
+lignesInline.push(`${PRE} [data-sb-garde]{color:${BOUTON_TEXTE} !important}`)
+lignesInline.push(`${PRE} [data-sb-garde-fond]{background:${BOUTON_FOND} !important}`)
 
-const entete = `/* GÉNÉRÉ par outils/genere-sombre.mjs : ne pas modifier à la main.\n   Version sombre du site : couleurs du UI kit, appliquées sous html[data-theme="dark"]. Le mode clair n'est pas touché. */\nhtml[data-theme="dark"]{color-scheme:dark}\n`
+const entete = `/* GÉNÉRÉ par outils/genere-sombre.mjs : ne pas modifier à la main.\n   Version sombre du site : noir, gris neutres, blanc et rose, appliqués sous html[data-theme="dark"]. Le mode clair n'est pas touché. */\nhtml[data-theme="dark"]{color-scheme:dark}\n`
 fs.mkdirSync(path.dirname(SORTIE), { recursive: true })
 fs.writeFileSync(SORTIE, entete + '\n' + sortiesTexte.join('\n\n') + '\n\n/* styles en ligne */\n' + lignesInline.join('\n') + '\n')
 console.log('fichiers lus', fichs.length, '| règles sombres', nbRegles, '| styles en ligne', lignesInline.length, '| taille', (fs.statSync(SORTIE).size / 1024).toFixed(0), 'Ko')

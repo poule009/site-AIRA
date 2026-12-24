@@ -47,6 +47,7 @@ export default function Client({ bureau }) {
   const [fait, setFait] = useState('')
   const [attente, setAttente] = useState(false)
   const [haut, setHaut] = useState(110)
+  const [aCommente, setACommente] = useState(false)
 
   const charger = useCallback(async () => {
     try {
@@ -65,7 +66,7 @@ export default function Client({ bureau }) {
     return () => { clearInterval(t); window.removeEventListener('focus', charger) }
   }, [charger])
   useEffect(() => { if (!toast) return undefined; const t = setTimeout(() => setToast(''), 5000); return () => clearTimeout(t) }, [toast])
-  useEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }) }, [page, params])
+  useEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' }); setACommente(false) }, [page, params])
   useEffect(() => {
     const m = () => setHaut(Math.round(86 * mesure().echelle))
     m(); window.addEventListener('resize', m)
@@ -197,7 +198,7 @@ export default function Client({ bureau }) {
         <h2 className="mc-h2">Vos maquettes</h2>
         <p className="mc-texte">Écrivez sous un écran ce qu’il faut changer. Laissez vide ce qui vous plaît.</p>
         {d.lien_maquettes && <a className="mc-b mc-contour" href={d.lien_maquettes} target="_blank" rel="noreferrer">Ouvrir les maquettes</a>}
-        <form onSubmit={envoyer}>
+        <form onSubmit={envoyer} onInput={(ev) => setACommente([...ev.currentTarget.querySelectorAll('textarea')].some((t) => t.value.trim()))}>
           <div className="mc-ecrans">
             {ecrans.map((e, k) => (
               <section className="mc-carte" key={k}>
@@ -207,7 +208,7 @@ export default function Client({ bureau }) {
               </section>
             ))}
           </div>
-          <div className="mc-bas"><button className="mc-b mc-rose" disabled={attente}>Tout me convient, valider</button></div>
+          <div className="mc-bas"><button className="mc-b mc-rose" disabled={attente}>{aCommente ? 'Envoyer mes commentaires' : 'Tout me convient, valider'}</button></div>
         </form>
       </>
     )

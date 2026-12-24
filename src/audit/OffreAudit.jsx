@@ -28,7 +28,7 @@ export default function OffreAudit({ onMenu }) {
       <div className="offreaudit__section-1">
         <p className="offreaudit__audit-ux-express-1">{"Audit UX express"}</p>
         <div className="offreaudit__espace-1" aria-hidden="true" />
-        <h2 className="offreaudit__vos-utilisateurs-bloquent-qu-1">{"Vos utilisateurs"}<br />{"bloquent quelque"}<br />{"part ?"}</h2>
+        <h1 className="offreaudit__vos-utilisateurs-bloquent-qu-1">{"Vos utilisateurs"}<br />{"bloquent quelque"}<br />{"part ?"}</h1>
         <img className="offreaudit__trait-en-vague-1" src={svg8767f7c4} alt="" aria-hidden="true" />
         <div className="offreaudit__espace-2" aria-hidden="true" />
         <p className="offreaudit__nous-examinons-une-action-de-1">{"Nous examinons une action de votre produit et vous disons quoi corriger en premier."}</p>
