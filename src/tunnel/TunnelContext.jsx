@@ -44,7 +44,9 @@ export const contactValide = (c) => c.prenom.trim().length > 0 && /^\S+@\S+\.\S+
 
 export const aCreer = (e) => [e.creerLogo && 'logo', e.creerCharte && 'charte', e.creerDS && e.prestation !== 'design-system' && 'design system'].filter(Boolean).join(', ')
 
+export const avecTests = (e) => Boolean(e.tests) && e.prestation !== 'design-system' && e.prestation !== 'audit'
+
 export function resumeTexte(e) {
   const r = estimer(e, 4)
-  return [r.prestation.nom, `${r.volume.libelle} écrans`, r.complexite.nom.toLowerCase()].join(' · ')
+  return [r.prestation.nom, `${r.volume.libelle} écrans`, r.complexite.nom.toLowerCase(), avecTests(e) && 'avec tests'].filter(Boolean).join(' · ')
 }

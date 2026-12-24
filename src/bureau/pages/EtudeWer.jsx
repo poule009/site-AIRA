@@ -55,7 +55,7 @@ export default function BureauEtudeWer() {
         <div className="bureauetudewer__section-1-1">
           <p className="bureauetudewer__travaux-wer-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"WÉR"}</span></p>
           <p className="bureauetudewer__etude-de-cas-n-03-site-web-2-1">{"ÉTUDE DE CAS · N°03 · SITE WEB · 2026"}</p>
-          <h2 className="bureauetudewer__wer-1"><Sig encre>{"Wér"}</Sig></h2>
+          <h1 className="bureauetudewer__wer-1"><Sig encre>{"Wér"}</Sig></h1>
           <p className="bureauetudewer__le-site-d-un-cabinet-de-sant-1">{"Le site d’un cabinet de santé, de la présentation à la prise de rendez-vous."}</p>
         </div>
         <div className="bureauetudewer__section-2-1">

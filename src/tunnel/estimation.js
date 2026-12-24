@@ -38,7 +38,7 @@ export const DELAIS = [
 ]
 
 // Ajouts fixes, comptés seulement si le client demande à l'agence de les créer.
-export const AJOUTS = { logo: 100000, charte: 150000, designSystem: 200000 }
+export const AJOUTS = { logo: 100000, charte: 150000, designSystem: 200000, tests: 160000 }
 export const SUPPLEMENT_URGENT = 0.2
 export const PRIX_AUDIT = 200000
 // Un design system seul ne descend jamais sous ce montant.
@@ -51,6 +51,7 @@ export const ETAT_INITIAL = {
   creerLogo: false,
   creerCharte: false,
   creerDS: false,
+  tests: false,
   delai: '2-3-mois',
   besoin: '',
   lien: '',
@@ -92,6 +93,11 @@ export function estimer(e, etape = 4) {
     } else {
       lignes.push({ cle: 'delai', libelle: `Délai · ${delai.libelle.toLowerCase()}`, valeur: 'Inclus', ajout: 0 })
     }
+  }
+  // Les tests sont une prestation à part : le supplément urgent ne s'y applique pas.
+  if (etape >= 2 && e.tests && !dsSeul) {
+    lignes.push({ cle: 'tests', libelle: 'Tests avec 5 utilisateurs', valeur: `+ ${fcfa(AJOUTS.tests)}`, ajout: AJOUTS.tests })
+    ajouts += AJOUTS.tests
   }
   const bas = base - (auMinimum ? 0 : marge) + ajouts + urgent
   const haut = base + marge + ajouts + urgent

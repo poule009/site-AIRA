@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
-import { envoyerDemande } from '../devis/envoi.js'
+import { envoyer as envoyerAvecRetour } from '../devis/envoyer.js'
 import { TAILLE_MAX, TROP_LOURD } from '../devis/pieces.js'
 import { ecrire, lire } from '../stockage.js'
 
@@ -19,8 +19,10 @@ export function AuditProvider({ children }) {
   const retirerCaptures = useCallback(() => setEtat((e) => ({ ...e, captures: [] })), [])
   const envoyer = useCallback(() => {
     const { captures, ...reste } = { ...etat, canal: 'email' }
-    ecrire('audit.brouillon', {})
-    return envoyerDemande('audit', { ...reste, nombreCaptures: captures.length }, captures.map((blob) => ({ genre: 'capture', blob })))
+    return envoyerAvecRetour('audit', { ...reste, nombreCaptures: captures.length }, captures.map((blob) => ({ genre: 'capture', blob }))).then((parti) => {
+      if (parti) ecrire('audit.brouillon', {}) // le brouillon n'est effacé qu'une fois la demande partie
+      return parti
+    })
   }, [etat])
   const valeur = useMemo(() => ({ ...etat, canal: 'email', maj, ajouterCaptures, retirerCaptures, envoyer }), [etat, maj, ajouterCaptures, retirerCaptures, envoyer])
   return <Ctx.Provider value={valeur}>{children}</Ctx.Provider>

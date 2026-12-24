@@ -3,9 +3,9 @@ import { Link, useNavigate } from 'react-router-dom'
 import { Confirmation } from '../audit/AuditEnvoyee.jsx'
 import Icone from '../components/Icone.jsx'
 import { useBureau } from '../bureau/useBureau.jsx'
-import { envoyerDemande } from '../devis/envoi.js'
+import { envoyer } from '../devis/envoyer.js'
 import { retrouver } from '../devis/pieces.js'
-import { contactValide, resumeTexte, useTunnel, aCreer } from './TunnelContext.jsx'
+import { contactValide, resumeTexte, useTunnel, aCreer, avecTests } from './TunnelContext.jsx'
 import { COMPLEXITES, estimer } from './estimation.js'
 
 // Fenêtre « Vos coordonnées » puis « Demande envoyée » : feuille du bas sur mobile, fenêtre centrée sur ordinateur.
@@ -18,10 +18,10 @@ export function FeuilleEnvoi({ onFermer }) {
   const pret = contactValide(c)
   const valeur = c.email.trim()
 
-  const valider = () => {
+  const valider = async () => {
     if (!pret) return
     const r = estimer(etat, 4)
-    envoyerDemande('devis', {
+    const parti = await envoyer('devis', {
       genre: 'tunnel',
       resume: resumeTexte(etat),
       fourchette: r.texte,
@@ -33,12 +33,13 @@ export function FeuilleEnvoi({ onFermer }) {
       lien: etat.lien,
       fichier: etat.fichier,
       existant: aCreer(etat),
+      tests: avecTests(etat),
       contact: c,
     }, [
       ...vocaux.map((v) => ({ genre: 'vocal', blob: v.blob })),
       { genre: 'fichier', blob: retrouver('tunnel', etat.fichier) },
-    ])
-    setEnvoyee(true)
+    ], `Bonjour, je voudrais un devis : ${resumeTexte(etat)} (${r.texte} FCFA).`)
+    if (parti) setEnvoyee(true)
   }
   const suivre = () => {
     const canal = c.canal
@@ -126,6 +127,7 @@ export function FeuilleCalcul({ onFermer }) {
           <li><strong>Une base de travail.</strong> Le nombre d’écrans multiplié par le prix d’un écran selon la complexité ({COMPLEXITES.map((c) => `${c.nom.toLowerCase()} : ${new Intl.NumberFormat('fr-FR').format(c.prix).replace(/\s/g, '\u00A0')}`).join(', ')}).</li>
           <li><strong>Une marge de ± 15 %</strong> sur cette base, parce que le nombre d’écrans exact se précise à l’étude.</li>
           <li><strong>Ce que vous nous demandez de créer</strong> (logo, charte graphique, design system) s’ajoute. Sinon, aucun supplément.</li>
+          <li><strong>Les tests avec 5 utilisateurs</strong>, si vous les cochez, ajoutent 160{'\u00a0'}000 FCFA, hors dédommagement des participants et corrections après les tests.</li>
           <li><strong>Un délai urgent</strong> ajoute 20 %.</li>
         </ol>
         <p className="tn-feuille__sous">Dans votre cas : base de travail {new Intl.NumberFormat('fr-FR').format(r.base).replace(/\s/g, '\u00A0')} FCFA, soit une fourchette de {r.texte} FCFA. Un devis définitif vous sera transmis après étude de votre demande.</p>

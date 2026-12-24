@@ -15,7 +15,7 @@ export default function ContactAudit() {
   const joignable = /^\S+@\S+\.\S+$/.test(d.email.trim())
   const pret = d.prenom.trim().length > 0 && joignable
   const retour = () => retourSur(navigate)
-  const envoyer = () => { if (!pret) { setErreur(true); return } d.envoyer().then(() => navigate('/audit/envoyee')) }
+  const envoyer = () => { if (!pret) { setErreur(true); return } d.envoyer().then((parti) => { if (parti) navigate('/audit/envoyee') }) }
   return (
     <main className="contactaudit__racine">
       <BarreTunnel etape={2} total={2} onRetour={retour} onAide={() => navigate('/aide')} />

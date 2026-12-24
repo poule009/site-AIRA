@@ -158,7 +158,7 @@ const APPAREILS = { telephone: 'Téléphone', ordinateur: 'Ordinateur', deux: 'L
 function demandeEnClair(d, j) {
   const paires = d.statut.startsWith('a_')
     ? [['Adresse à auditer', j.lien], ['Ce que l’utilisateur veut faire', j.tache === 'autre' ? j.autre : TACHES[j.tache] || j.tache || j.autre], ['Appareil', APPAREILS[j.appareil] || j.appareil], ['Captures jointes', j.nombreCaptures || '']]
-    : [['Projet', j.prestation || d.quoi], ['Taille estimée', j.volume && `${j.volume} écrans`], ['Complexité', j.complexite], ['À créer', j.existant], ['Délai souhaité', j.delai], ['Prix annoncé sur le site', j.fourchette && `${j.fourchette} FCFA`], ['Lien', j.lien]]
+    : [['Projet', j.prestation || d.quoi], ['Taille estimée', j.volume && `${j.volume} écrans`], ['Complexité', j.complexite], ['À créer', j.existant], ['En option', j.tests && 'Tests avec 5 utilisateurs'], ['Délai souhaité', j.delai], ['Prix annoncé sur le site', j.fourchette && `${j.fourchette} FCFA`], ['Lien', j.lien]]
   return paires.filter(([, v]) => v)
 }
 

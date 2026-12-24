@@ -56,7 +56,7 @@ export default function BureauEtudeNatt() {
         <div className="bureauetudenatt__section-1-1">
           <p className="bureauetudenatt__travaux-natt-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"NATT"}</span></p>
           <p className="bureauetudenatt__etude-de-cas-n-06-applicatio-1">{"ÉTUDE DE CAS · N°06 · APPLICATION MOBILE · 2026"}</p>
-          <h2 className="bureauetudenatt__natt-1"><Sig encre>{"Natt"}</Sig></h2>
+          <h1 className="bureauetudenatt__natt-1"><Sig encre>{"Natt"}</Sig></h1>
           <p className="bureauetudenatt__une-application-de-tontine-d-1">{"Une application de tontine, de la création du groupe au suivi des cotisations."}</p>
         </div>
         <div className="bureauetudenatt__section-2-1">

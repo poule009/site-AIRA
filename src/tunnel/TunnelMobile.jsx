@@ -1,7 +1,7 @@
 import PasDeSouci from './PasDeSouci.jsx'
 import { Fragment, useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { useTunnel, aCreer } from './TunnelContext.jsx'
+import { useTunnel, aCreer, avecTests } from './TunnelContext.jsx'
 import { FeuilleCalcul, FeuilleEnvoi } from './Feuilles.jsx'
 import Compteur from './Compteur.jsx'
 import BarreTunnel from './BarreTunnel.jsx'
@@ -178,6 +178,15 @@ export default function TunnelMobile({ page }) {
         <div className="tnm-pile">
           {plus.map(([k, nom, prix]) => <Carte key={k} actif={etat[k]} titre={nom} detail={`+ ${fcfa(prix)} FCFA`} onClick={() => maj({ [k]: !etat[k] })} />)}
         </div>
+        {!r.dsSeul && (
+          <>
+            <div style={{ height: 32 }} />
+            <p className="tnm-question">En option <span className="tnm-facultatif">(facultatif)</span></p>
+            <div className="tnm-pile">
+              <Carte actif={etat.tests} titre="Tests avec 5 utilisateurs" detail={`+ ${fcfa(AJOUTS.tests)} FCFA`} onClick={() => maj({ tests: !etat.tests })} />
+            </div>
+          </>
+        )}
       </Ecran>
     )
   }
@@ -206,7 +215,7 @@ export default function TunnelMobile({ page }) {
         </div>
         <div style={{ height: 8 }} />
         <Ligne titre="Nature du projet" detail={nature} onClick={() => navigate('/devis')} />
-        <Ligne titre="Délai et options" detail={`${r.delai.libelle} · ${existant.toLowerCase()}`} onClick={() => navigate('/devis/delai')} />
+        <Ligne titre="Délai et options" detail={`${r.delai.libelle} · ${existant.toLowerCase()}` + (avecTests(etat) ? ' · avec tests' : '')} onClick={() => navigate('/devis/delai')} />
         <Ligne titre="Votre besoin" detail={etat.besoin || (vocaux.length ? 'Message vocal' : 'Non précisé')} onClick={() => navigate('/devis/besoin')} />
         <div className="tnm__vocaux"><Vocaux /></div>
         <Ligne titre="Comment l’estimation est calculée" onClick={() => setFeuille('calcul')} />

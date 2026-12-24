@@ -2,7 +2,7 @@ import { demanderCode, verifierCode } from '../devis/compte.js'
 import { sansBase } from '../base.js'
 import { avecInteractions } from './interactions.jsx'
 import { lire, ecrire } from '../stockage.js'
-import { envoyerDemande } from '../devis/envoi.js'
+import { envoyer } from '../devis/envoyer.js'
 
 // Mon espace (ordinateur) : connexion réelle (saisie, code, session) et envois qui exigent une saisie.
 const q = (r, s) => r.querySelector(s)
@@ -176,8 +176,7 @@ function installerExigence(racine, nav, { bouton, type, valide = texteOk, messag
     if (!a || !liens.includes(a)) return
     ev.preventDefault(); ev.stopPropagation()
     if (!valide(champ.value)) { messageErreur(champ, message); champ.focus(); return }
-    envoyerDemande(type, { texte: champ.value.trim(), page: sansBase(location.pathname) })
-    nav(cible)
+    envoyer(type, { texte: champ.value.trim(), page: sansBase(location.pathname) }).then((parti) => { if (parti) nav(cible) })
   }, true))
   return () => fin.forEach((f) => f())
 }

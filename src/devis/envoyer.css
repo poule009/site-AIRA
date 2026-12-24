@@ -1,0 +1,12 @@
+.envoi { width: min(400px, calc(100vw - 40px)); padding: 28px 24px 20px; border: 0; border-radius: 24px; background: #fff; color: #1c1220; font-family: inherit; text-align: center; }
+.envoi::backdrop { background: rgba(28, 18, 32, .55); }
+.envoi__titre { margin: 0 0 10px; font-size: 20px; line-height: 1.3; }
+.envoi__texte { margin: 0; font-size: 15px; line-height: 1.5; }
+.envoi__actions { display: flex; flex-direction: column; gap: 10px; margin-top: 22px; }
+.envoi__actions[hidden] { display: none; }
+.envoi__bouton, .envoi__second { display: flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 999px; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer; text-decoration: none; }
+.envoi__bouton { border: 0; background: #c2184f; color: #fff; }
+.envoi__second { border: 1.5px solid #1c1220; color: #1c1220; }
+.envoi__fermer { min-height: 44px; border: 0; background: none; color: inherit; font: inherit; font-size: 14px; text-decoration: underline; cursor: pointer; }
+html[data-theme="dark"] .envoi { background: #1c1c1f; color: #fff; }
+html[data-theme="dark"] .envoi__second { border-color: #fff; color: #fff; }

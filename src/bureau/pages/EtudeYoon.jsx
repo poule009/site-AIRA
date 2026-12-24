@@ -54,7 +54,7 @@ export default function BureauEtudeYoon() {
         <div className="bureauetudeyoon__section-1-1">
           <p className="bureauetudeyoon__travaux-yoon-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"YOON"}</span></p>
           <p className="bureauetudeyoon__etude-de-cas-n-04-applicatio-1">{"ÉTUDE DE CAS · N°04 · APPLICATION MOBILE · 2026"}</p>
-          <h2 className="bureauetudeyoon__yoon-1"><Sig encre>{"Yoon"}</Sig></h2>
+          <h1 className="bureauetudeyoon__yoon-1"><Sig encre>{"Yoon"}</Sig></h1>
           <p className="bureauetudeyoon__une-application-de-suivi-de--1">{"Une application de suivi de livraison, de la commande à la réception."}</p>
         </div>
         <div className="bureauetudeyoon__section-2-1">

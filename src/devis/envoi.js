@@ -21,7 +21,7 @@ async function deposer({ type, donnees }) {
   }
 }
 
-// Les demandes qui n'ont pas pu partir (pas de réseau) sont gardées et renvoyées plus tard.
+// Demandes gardées par une ancienne version du site quand le réseau manquait : elles repartent ici.
 let enCours = false
 export async function renvoyerEnAttente() {
   if (enCours) return
@@ -73,18 +73,17 @@ if (typeof window !== 'undefined') {
   })
 }
 
+// Rien n'est noté comme envoyé tant que la base n'a pas répondu : en cas d'échec,
+// c'est devis/envoyer.js qui le dit au client et lui propose de réessayer.
 export async function envoyerDemande(type, donnees, pieces = []) {
   const jointes = preparer(pieces)
   if (jointes.length) donnees = { ...donnees, pieces: jointes.map(({ blob, ...p }) => p) }
+  if (!(await deposer({ type, donnees }))) return { ok: false, raison: 'reseau' }
   // Journal local : chaque demande est aussi gardée dans le navigateur (Mon espace le lit).
   ecrire('demandes', [...lire('demandes', []), { type, recue: new Date().toISOString(), ...donnees }])
   // une nouvelle demande repart de « En cours d’étude » dans Mon espace
   if (type === 'devis' || type === 'audit') ecrire('espace.etat', 'envoyee')
-  const demande = { cle: `${Date.now()}-${Math.random()}`, type, donnees }
-  // La demande part d'abord ; les fichiers, plus lourds, suivent.
-  const partie = await deposer(demande)
-  await deposerPieces(jointes)
-  if (partie) return { ok: true }
-  ecrire('aRenvoyer', [...lire('aRenvoyer', []), demande].slice(-20))
-  return { ok: false, raison: 'reseau' }
+  // La demande est partie ; les fichiers, plus lourds, suivent sans faire attendre.
+  deposerPieces(jointes)
+  return { ok: true }
 }

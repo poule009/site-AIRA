@@ -57,7 +57,7 @@ export default function BureauEtudeJangIA() {
         <div className="bureauetudejangia__section-1-1">
           <p className="bureauetudejangia__travaux-jang-ia-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"JÀNG IA"}</span></p>
           <p className="bureauetudejangia__etude-de-cas-n-01-applicatio-1">{"ÉTUDE DE CAS · N°01 · APPLICATION MOBILE · 2026"}</p>
-          <h2 className="bureauetudejangia__jang-ia-apprendre-l-ia-en-wo-1">{"Jàng IA, apprendre l’IA en "}<Sig>{"wolof"}</Sig>{" et en français"}</h2>
+          <h1 className="bureauetudejangia__jang-ia-apprendre-l-ia-en-wo-1">{"Jàng IA, apprendre l’IA en "}<Sig>{"wolof"}</Sig>{" et en français"}</h1>
           <p className="bureauetudejangia__une-application-pour-les-adu-1">{"Une application pour les adultes, de la première leçon à l’espace des formateurs."}</p>
         </div>
         <div className="bureauetudejangia__section-2-1">

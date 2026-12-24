@@ -55,7 +55,7 @@ export default function BureauEtudeNdawal() {
         <div className="bureauetudendawal__section-1-1">
           <p className="bureauetudendawal__travaux-ndawal-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"NDAWAL"}</span></p>
           <p className="bureauetudendawal__etude-de-cas-n-05-site-web-2-1">{"ÉTUDE DE CAS · N°05 · SITE WEB · 2026"}</p>
-          <h2 className="bureauetudendawal__ndawal-1"><Sig encre>{"Ndawal"}</Sig></h2>
+          <h1 className="bureauetudendawal__ndawal-1"><Sig encre>{"Ndawal"}</Sig></h1>
           <p className="bureauetudendawal__le-site-d-un-restaurant-de-l-1">{"Le site d’un restaurant, de la découverte du menu à la réservation."}</p>
         </div>
         <div className="bureauetudendawal__section-2-1">

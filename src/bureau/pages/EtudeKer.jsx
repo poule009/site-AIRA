@@ -56,7 +56,7 @@ export default function BureauEtudeKer() {
         <div className="bureauetudeker__section-1-1">
           <p className="bureauetudeker__travaux-ker-1"><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"← TRAVAUX"}</span><span style={{color: "#8f8698", fontWeight: 500, fontSize: 12}}>{" / "}</span><span style={{color: "#ffffff", fontWeight: 500, fontSize: 12}}>{"KËR"}</span></p>
           <p className="bureauetudeker__etude-de-cas-n-02-concept-ui-1">{"ÉTUDE DE CAS · N°02 · CONCEPT UI · 2026"}</p>
-          <h2 className="bureauetudeker__ker-une-boutique-de-meubles--1">{"Kër, une boutique de meubles à "}<Sig>{"Dakar"}</Sig></h2>
+          <h1 className="bureauetudeker__ker-une-boutique-de-meubles--1">{"Kër, une boutique de meubles à "}<Sig>{"Dakar"}</Sig></h1>
           <p className="bureauetudeker__un-concept-d-application-mob-1">{"Un concept d’application mobile, du catalogue au panier."}</p>
         </div>
         <div className="bureauetudeker__section-2-1">

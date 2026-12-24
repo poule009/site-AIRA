@@ -265,7 +265,7 @@
 .apv-guide>h2{padding:0 24px}
 .apv-rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 24px;padding:8px 24px 16px;scrollbar-width:none}
 .apv-points{display:flex;justify-content:center}
-.apv-points button{border:0;background:none;padding:10px 4px;cursor:pointer;display:flex}
+.apv-points button{border:0;background:none;padding:10px 8px;cursor:pointer;display:flex}
 .apv-points i{display:block;width:8px;height:8px;border-radius:4px;background:var(--neutres-texte-secondaire);opacity:.35;transition:width .35s ease,background-color .35s ease,opacity .35s ease}
 .apv-points .est-actif i{width:26px;background:var(--marque-rose);opacity:1}
 @media (min-width:830px){.apv-points{display:none}}

@@ -14,7 +14,7 @@ export default function Connexion() {
   const [erreur, setErreur] = useState('')
   const [envoi, setEnvoi] = useState(false)
   const [popup, setPopup] = useState(false)
-  const titre = 'Plus accès à ce code ?'
+  const titre = 'Plus accès à cet e-mail ?'
   const pret = !envoi && /^\S+@\S+\.\S+$/.test(valeur.trim())
   const retour = () => retourSur(navigate)
   const recevoir = async () => {
@@ -42,7 +42,7 @@ export default function Connexion() {
         </div>
         {erreur && <p className="connexion__erreur" role="alert">{erreur}</p>}
         <Bouton className="connexion__bouton-1" inactif={!pret} onClick={recevoir}>Recevoir le code</Bouton>
-        <button className="connexion__je-n-ai-plus-acces-a-ce-code-1" type="button" onClick={() => setPopup(true)}>{"Je n’ai plus accès à ce code"}</button>
+        <button className="connexion__je-n-ai-plus-acces-a-ce-code-1" type="button" onClick={() => setPopup(true)}>{"Je n’ai plus accès à cet e-mail"}</button>
       </div>
       {popup && <FeuillePlusAcces onFermer={() => setPopup(false)} />}
     </main>

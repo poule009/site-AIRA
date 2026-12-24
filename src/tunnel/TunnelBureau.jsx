@@ -3,7 +3,7 @@ import { Fragment, useEffect, useState, useLayoutEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import MenuBlanc from '../bureau/MenuBlanc.jsx'
 import { mesure } from '../bureau/mesure.js'
-import { useTunnel, aCreer } from './TunnelContext.jsx'
+import { useTunnel, aCreer, avecTests } from './TunnelContext.jsx'
 import { FeuilleCalcul, FeuilleEnvoi } from './Feuilles.jsx'
 import Compteur from './Compteur.jsx'
 import { TAILLE_MAX, TROP_LOURD, garder } from '../devis/pieces.js'
@@ -99,7 +99,7 @@ export default function TunnelBureau({ page }) {
       <MenuBlanc />
       <header className="tnb__entete">
         <div className="tnb__entete-haut">
-          <button type="button" className="tnb__retour-haut" onClick={() => navigate(e.retour)}>‹ Offres</button>
+          <button type="button" className="tnb__retour-haut" onClick={() => navigate(e.retour)}>{e.n === 1 ? '‹ Offres' : '‹ Retour'}</button>
           <p className="tnb__pastille">Demande de devis · Étape {e.n} sur 3</p>
         </div>
         <div className="tnb__entete-bas">
@@ -167,6 +167,14 @@ export default function TunnelBureau({ page }) {
                 <div className="tnb-grille tnb-grille--3">
                   {[['creerLogo', 'Un logo', AJOUTS.logo], ['creerCharte', 'Une charte graphique', AJOUTS.charte], ['creerDS', 'Un design system', AJOUTS.designSystem]].filter(([k]) => !(r.dsSeul && k === 'creerDS')).map(([k, nom, prix]) => <Option key={k} className="tnb-option--haute" actif={etat[k]} onClick={() => maj({ [k]: !etat[k] })}><span className="tnb-option__titre">{nom}</span><span className="tnb-option__detail">+ {fcfa(prix)} FCFA</span></Option>)}
                 </div>
+                {!r.dsSeul && (
+                  <>
+                    <Question>En option (facultatif)</Question>
+                    <div className="tnb-grille tnb-grille--3">
+                      <Option className="tnb-option--haute" actif={etat.tests} onClick={() => maj({ tests: !etat.tests })}><span className="tnb-option__titre">Tests avec 5 utilisateurs</span><span className="tnb-option__detail">+ {fcfa(AJOUTS.tests)} FCFA</span></Option>
+                    </div>
+                  </>
+                )}
                 <Question>Décrivez votre besoin</Question>
                 <textarea className="tnb-zone" aria-label="Décrivez votre besoin" rows={3} placeholder={r.dsSeul ? 'Ex. nos écrans n’ont pas tous les mêmes boutons ni les mêmes couleurs.' : etat.prestation === 'refonte' ? 'Ex. les clients ne trouvent pas le bouton pour commander.' : 'Ex. une application web pour suivre nos commandes et nos livraisons, avec un espace pour chaque client.'} value={etat.besoin} onChange={(ev) => maj({ besoin: ev.target.value })} />
                 <p className="tnb-facultatif">Cahier des charges ou lien de référence <span>(facultatif)</span></p>
@@ -184,7 +192,7 @@ export default function TunnelBureau({ page }) {
               <>
                 <h2 className="tnb-titre-serif">Vérifiez votre demande.</h2>
                 <Bloc titre="Nature du projet" onModifier={() => navigate('/devis')} lignes={[['Prestation', r.prestation.nom], ...(etat.prestation === 'refonte' && etat.lien ? [['Site actuel', etat.lien]] : []), ['Volume', `${r.volume.libelle} écrans`], ['Complexité', r.complexite.nom]]} />
-                <Bloc dernier titre="Délai, options et contexte" onModifier={() => navigate('/devis/delai')} lignes={[['Délai', r.delai.libelle], ['À créer aussi', aCreer(etat) || 'Rien'], ['Besoin', etat.besoin || 'Non précisé'], ['Pièce jointe', etat.fichier || (etat.lien ? 'Lien joint' : 'Aucune')]]} />
+                <Bloc dernier titre="Délai, options et contexte" onModifier={() => navigate('/devis/delai')} lignes={[['Délai', r.delai.libelle], ['À créer aussi', aCreer(etat) || 'Rien'], ...(avecTests(etat) ? [['En option', 'Tests avec 5 utilisateurs']] : []), ['Besoin', etat.besoin || 'Non précisé'], ['Pièce jointe', etat.fichier || (etat.lien ? 'Lien joint' : 'Aucune')]]} />
               </>
             )}
 

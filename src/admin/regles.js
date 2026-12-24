@@ -66,7 +66,7 @@ export function lignesDeDepart(d, demande) {
   const lv = { Simple: 0, Intermédiaire: 1, Complexe: 2 }[j.complexite] ?? 1
   const lignes = Array.from({ length: nombre }, (_, i) => ({ n: `Écran ${i + 1}`, lv }))
   for (const [mot, n, prix] of A_CREER) if ((j.existant || '').includes(mot)) lignes.push({ n, prix })
-  return { lignes, terrain: false, tests: false }
+  return { lignes, terrain: false, tests: Boolean(j.tests) }
 }
 export const prixLigne = (l, tarifs) => l.prix ?? tarifs[NIVEAUX[l.lv]]
 export const totalDevis = (br, t) => br.lignes.reduce((s, l) => s + prixLigne(l, t), 0) + (br.terrain ? t.terrain : 0) + (br.tests ? t.tests : 0)

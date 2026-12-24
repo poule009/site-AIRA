@@ -20,7 +20,7 @@ const CONFETTIS = (() => {
 })()
 
 // Même confirmation sur téléphone et sur ordinateur ; seule la mise en page change (voir AuditEnvoyee.css).
-export function Confirmation({ prenom, canal, etapes, onSuivre, onSimulation, liens, bureau, children }) {
+export function Confirmation({ prenom, canal, etapes, onSuivre, liens, bureau, children }) {
   const suite = etapes || [
     ['Nous confirmons que c’est faisable', `Sous 24 h ouvrées, ${canal === 'email' ? 'par e-mail' : 'sur WhatsApp'}, au même prix`],
     ['Vous décidez', 'Rien à payer avant d’avoir accepté'],
@@ -46,7 +46,6 @@ export function Confirmation({ prenom, canal, etapes, onSuivre, onSimulation, li
             <li><b>{suite[1][0]}</b><span>{suite[1][1]}</span></li>
           </ol>
           <Bouton className="auditenvoyee__bouton" onClick={onSuivre}>Suivre ma demande</Bouton>
-          {onSimulation && <button className="auditenvoyee__simulation" type="button" onClick={onSimulation}>Simulation : réponse d’AIRA</button>}
           {liens && <div className="auditenvoyee__liens">{liens.map(([l, action]) => <button key={l} className="auditenvoyee__simulation" type="button" onClick={action}>{l}</button>)}</div>}
         </div>
       </div>
@@ -59,7 +58,7 @@ export default function AuditEnvoyee({ onMenu }) {
   const d = useAudit()
   const suivre = () => navigate('/connexion', { state: { canal: d.canal, valeur: d.canal === 'whatsapp' ? d.numero : d.email } })
   return (
-    <Confirmation prenom={(d.prenom || '').trim()} canal={d.canal} onSuivre={suivre} onSimulation={() => navigate('/audit/devis')}>
+    <Confirmation prenom={(d.prenom || '').trim()} canal={d.canal} onSuivre={suivre}>
       <HeaderAudit onMenu={onMenu} />
     </Confirmation>
   )
